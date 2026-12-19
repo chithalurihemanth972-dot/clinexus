@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P17-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Banjara Synthetic Hospital\n\nBanjara Hills, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Anusha Kumar Age/Sex: 61 / F Date of birth: 08-03-1962 Hospital No: BS-270462 Date: 10-10-2023 Consultant: Dr. S. Fathima Examination: MRI - Brain Clinical indication: Headache and dizziness. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size. Impression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9943,
+    "min": 0.981,
+    "scored_items": 18
+   }
+  }
+ ]
+}

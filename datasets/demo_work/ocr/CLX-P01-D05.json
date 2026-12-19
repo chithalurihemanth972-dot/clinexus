@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P01-D05",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nGolconda Synthetic Diagnostics Laboratory\nMadhapur, Hyderabad, Telangana\nLABORATORY REPORT\nPatient: Venkatesh Verma Age/Sex: 68 / M\nDate of birth: 28-Jul-1956 Hospital No: GS-470889\nDate: 18-Jun-2025 Consultant: Dr. N. Deepthi\nSample collected: 18-Jun-2025 Report status: Final\nTest\nResult\nUnits\nReference range\nFlag\nHbA1c\n5.8\n%\n4.0 - 5.6\nH\nGlucose (fasting)\n87.6\nmg/dL\n70 - 100\nTotal cholesterol\n177.0\nmg/dL\n< 200\nLDL cholesterol\n73.0\nmg/dL\n< 100\nHDL cholesterol\n74.2\nmg/dL\n> 40\nTriglycerides\n148.7\nmg/dL\n< 150\neGFR\n132.5\nmL/min/1.73m2\n> 60\nVerified by: Lab-in-charge (synthetic)\nCLX-P01-D05  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

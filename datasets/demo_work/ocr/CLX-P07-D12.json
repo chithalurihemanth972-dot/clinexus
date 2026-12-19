@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D12",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Kiran Reddy Age/Sex: 52 / M Date of birth: 07 Aug 1972 Hospital No: KS-487675 Date: 09 Oct 2024 Consultant: Dr. V. Sowmya\n\nExamination: MRI - Brain Clinical indication: Tinnitus and headache. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size.\n\nImpression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9926,
+    "min": 0.985,
+    "scored_items": 18
+   }
+  }
+ ]
+}

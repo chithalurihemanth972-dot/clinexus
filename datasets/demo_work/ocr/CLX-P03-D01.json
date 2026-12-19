@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P03-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nNALLAMALA SYNTHETIC FAMILY CLINIC\n\nUPPAL, HYDERABAD (A.P./TELANGANA)\n\nWt d a\n\nPT0\n\n# OUTPATIENT CONSULTATION\n\nPatient: Jyothi Iyer Age/Sex: 47 / F Date of birth: 06/11/70 Hospital No: NS-584493 Date: 16/06/18 Consultant: Dr. P. Lavanya Reason for visit: Routine review and medication check. Past medical history:\n\nHypertension (Since 1988)\n\n- Prediabetes (since 2017) -No history of asthma or COPD. Family history: Mother: type 2 diabetes mellitus. Father: hypertension.\n\nAllergies:\n\n- Aspirin - abdominal pain\n- Penicillin V - eruption of skin\n- Latex (hon-drug) Mold (non-drug) Current medications:\n- Inh. Fluticasone Propionate 0.044 mg 1-0-0 Tab. Lisinopril 10 mg 1-0-0\n- Inh. Albuterol 0.09 mg 1-0-0 Tab. Amlodipine 2.5 mg 1-0-0 Vitals: BP 153/97 mmHg, BMI 27.6 kg/m2\n\nPlan: Continue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9375,
+    "min": 0.21,
+    "scored_items": 31
+   }
+  }
+ ]
+}

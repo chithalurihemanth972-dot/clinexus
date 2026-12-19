@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test datia, not a real patient record\n\nKRISHNA SYNTHETIC MULTISPECIALITY CLINIC\n\nAMEERPET, HYDERABAD (A.P./TELANGANA)\n\n20 00\n\nPRESCRIPTION Patient: Madhavi Raju Age/Sex: 51 1 F Date of birth: 23 Dec 1966 Hospital No: KS-913956 Date: 30 Mar 2018 Consultant: Dr, K. Srinivasa Rao Diagnosis: Type 2 diabetes mellitus\n\nRx\n\n1. Inj. Insulin Human Isophane 70 units as directed (units per chart) - 30 days\n2. Tab. Amlodipine 5 mg - 1-0-0 - 30 days\n\nSignature:\n\n# DUPLICATE COPY",
+   "confidence": {
+    "mean": 0.9339,
+    "min": 0.269,
+    "scored_items": 17
+   }
+  }
+ ]
+}

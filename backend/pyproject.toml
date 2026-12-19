@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinexus-backend"
+version = "0.1.0"
+description = "CLINEXUS clinical-intelligence backend"
+requires-python = ">=3.10"
+# Pinned to the versions resolved and tested on Python 3.10.11 (2026-12-19).
+dependencies = [
+  "fastapi==0.162.5",
+  "uvicorn[standard]==0.54.0",
+  "pydantic==2.14.4",
+  "pydantic-settings==2.15.0",
+  # Document text extraction. PyMuPDF: AGPL-3.0 or Artifex commercial licence.
+  # pymupdf 2.x needs Python >= 3.11; 1.28.2 is the newest release for Python 3.10.
+  "pymupdf==1.28.2",
+  # LiteParse (Apache-2.0). Its OCRia-nano model is licensed separately and is
+  # installed by scripts/setup_ocr_model.py, never by pip.
+  "liteparse==2.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "httpx==0.29.0",
+]
+# Demo dataset generator (devtools/demo_dataset.py): reads the Synthea parquet tables.
+datagen = [
+  "pyarrow==22.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+markers = [
+  "ocr_model: needs the installed OCRia-nano model package (skipped when it is absent)",
+]

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Jyothi Goud Age/Sex: 29 / F Date of birth: 28/10/1994 Hospital No: HS-963798 Date: 13/04/2024 Consultant: Dr. N. Deepthi Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia. Findings: Lung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9902,
+    "min": 0.972,
+    "scored_items": 15
+   }
+  }
+ ]
+}

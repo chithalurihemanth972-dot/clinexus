@@ -1,0 +1,781 @@
+{
+ "patient": {
+  "patient_code": "CLX-P05",
+  "name": "Jyothi Goud",
+  "birth_date": "1994-10-28",
+  "gender": "F"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P05-D01",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "consultation_note",
+   "document_date": "2018-01-20",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P05-D02",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "prescription",
+   "document_date": "2018-01-20",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P05-D03",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "prescription",
+   "document_date": "2018-12-08",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P05-D04",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2025-03-01",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P05-D05",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "discharge_summary",
+   "document_date": "2024-04-13",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P05-D06",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2024-04-13",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P05-D07",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2022-02-27",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P05-D08",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2022-04-10",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P05-D09",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2022-02-27",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P05-D10",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2024-10-19",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P05-D11",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2024-10-19",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P05-D12",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "follow_up_note",
+   "document_date": "2025-11-15",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "2012",
+    "last_seen": "2025-11-15",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D01",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2018-01-20",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension (since 2012)",
+      "wording": "Hypertension (since 2012)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D05",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2024-04-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Hypertension (since 2012)",
+      "wording": "Hypertension (since 2012)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D12",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2025-11-15",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "HTN (since 2012)",
+      "wording": "HTN (since 2012)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D02",
+      "page": 1,
+      "date": "2018-01-20",
+      "document_date": "2018-01-20",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension",
+      "wording": "Hypertension",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREGNANCY",
+    "display": "Pregnancy",
+    "first_seen": "2024-04-13",
+    "last_seen": "2025-11-15",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D05",
+      "page": 1,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Normal pregnancy",
+      "wording": "Normal pregnancy",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D12",
+      "page": 1,
+      "date": "2025-11-15",
+      "document_date": "2025-11-15",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Normal pregnancy.",
+      "wording": "Normal pregnancy",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "PENICILLINV",
+    "display": "Penicillin V",
+    "first_seen": "2018-01-20",
+    "last_seen": "2024-04-13",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D01",
+      "page": 1,
+      "date": "2018-01-20",
+      "document_date": "2018-01-20",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Penicillin V - eruption of skin",
+      "wording": "Penicillin V - eruption of skin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D05",
+      "page": 2,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Penicillin V - eruption of skin",
+      "wording": "Penicillin V - eruption of skin",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "ALG_SHELLFISH",
+    "display": "Shellfish",
+    "first_seen": "2018-01-20",
+    "last_seen": "2025-11-15",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D01",
+      "page": 1,
+      "date": "2018-01-20",
+      "document_date": "2018-01-20",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Shellfish (non-drug)",
+      "wording": "Shellfish (non-drug)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D05",
+      "page": 2,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Shellfish (non-drug)",
+      "wording": "Shellfish (non-drug)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D12",
+      "page": 1,
+      "date": "2025-11-15",
+      "document_date": "2025-11-15",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Shellfish (non-drug)",
+      "wording": "Shellfish (non-drug)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2025-11-15",
+    "last_seen": "2025-11-15",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D12",
+      "page": 1,
+      "date": "2025-11-15",
+      "document_date": "2025-11-15",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "LISINOPRIL",
+    "display": "Lisinopril",
+    "first_seen": "2018-01-20",
+    "last_seen": "2025-11-15",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D01",
+      "page": 1,
+      "date": "2018-01-20",
+      "document_date": "2018-01-20",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril 10 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D02",
+      "page": 1,
+      "date": "2018-01-20",
+      "document_date": "2018-01-20",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Lisinopril 10 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Lisinopril 10 mg - 1-0-0 - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D03",
+      "page": 1,
+      "date": "2018-12-08",
+      "document_date": "2018-12-08",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Lisinopril 10 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Lisinopril 10 mg - 1-0-0 - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D05",
+      "page": 2,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril 10 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D12",
+      "page": 1,
+      "date": "2025-11-15",
+      "document_date": "2025-11-15",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril 10 mg 1-0-0",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "ace_inhibitor"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2025-03-01",
+    "last_seen": "2025-03-01",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D04",
+      "page": 1,
+      "date": "2025-03-01",
+      "document_date": "2025-03-01",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "LD%, cholesteral Resuit\n\n78.2",
+      "wording": "LD%, cholesteral Resuit 78.2",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2025-03-01",
+      "value": "78.2",
+      "unit": null,
+      "flag": null,
+      "doc_id": "CLX-P05-D04"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2025-03-01",
+    "last_seen": "2025-03-01",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D04",
+      "page": 1,
+      "date": "2025-03-01",
+      "document_date": "2025-03-01",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Trogpcendes 98.4 menlom RECdRDI\n\nmget PHE gt D100 mg/st",
+      "wording": "Trogpcendes 98.4",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2025-03-01",
+      "value": "98.4",
+      "unit": "mg/st",
+      "flag": null,
+      "doc_id": "CLX-P05-D04"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P05-D07",
+    "display": "CT Chest",
+    "first_seen": "2022-02-27",
+    "last_seen": "2022-02-27",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D07",
+      "page": 1,
+      "date": "2022-02-27",
+      "document_date": "2022-02-27",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D07",
+      "page": 1,
+      "date": "2022-02-27",
+      "document_date": "2022-02-27",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Consolidation in the right lower lobe with air bronchograms.",
+      "wording": "Consolidation in the right lower lobe with air bronchograms.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D07",
+      "page": 1,
+      "date": "2022-02-27",
+      "document_date": "2022-02-27",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Right lower lobe pneumonia.",
+      "wording": "Right lower lobe pneumonia.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2022-02-27",
+    "findings": [
+     "Consolidation in the right lower lobe with air bronchograms.",
+     "Right lower lobe pneumonia."
+    ]
+   },
+   {
+    "key": "CLX-P05-D09",
+    "display": "CT Chest",
+    "first_seen": "2022-02-27",
+    "last_seen": "2022-02-27",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D09",
+      "page": 1,
+      "date": "2022-02-27",
+      "document_date": "2022-02-27",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "CT CHEST 27-FEB-2022",
+      "wording": "CT CHEST 27-FEB-2022",
+      "verification": "exact"
+     }
+    ],
+    "date": "2022-02-27",
+    "findings": []
+   },
+   {
+    "key": "CLX-P05-D08",
+    "display": "CT Chest",
+    "first_seen": "2022-04-10",
+    "last_seen": "2022-04-10",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D08",
+      "page": 1,
+      "date": "2022-04-10",
+      "document_date": "2022-04-10",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D08",
+      "page": 1,
+      "date": "2022-04-10",
+      "document_date": "2022-04-10",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Previously seen right lower lobe consolidation has resolved.",
+      "wording": "Previously seen right lower lobe consolidation has resolved.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D08",
+      "page": 1,
+      "date": "2022-04-10",
+      "document_date": "2022-04-10",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Resolved right lower lobe pneumonia.",
+      "wording": "Resolved right lower lobe pneumonia.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2022-04-10",
+    "findings": [
+     "Previously seen right lower lobe consolidation has resolved.",
+     "Resolved right lower lobe pneumonia."
+    ]
+   },
+   {
+    "key": "CLX-P05-D06",
+    "display": "DIGITAL RADIOGRAPHY Chest",
+    "first_seen": "2024-04-13",
+    "last_seen": "2024-04-13",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D06",
+      "page": 1,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Digital Radiography - Chest",
+      "wording": "Digital Radiography - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D06",
+      "page": 1,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Lung fields are clear.",
+      "wording": "Lung fields are clear",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D06",
+      "page": 1,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation or effusion.",
+      "wording": "No consolidation",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D06",
+      "page": 1,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation or effusion.",
+      "wording": "No effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D06",
+      "page": 1,
+      "date": "2024-04-13",
+      "document_date": "2024-04-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No radiological evidence of pneumonia.",
+      "wording": "No radiological evidence of pneumonia.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-04-13",
+    "findings": [
+     "Lung fields are clear",
+     "No consolidation",
+     "No effusion",
+     "No radiological evidence of pneumonia."
+    ]
+   },
+   {
+    "key": "CLX-P05-D10",
+    "display": "MRI Brain",
+    "first_seen": "2024-10-19",
+    "last_seen": "2024-10-19",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D10",
+      "page": 1,
+      "date": "2024-10-19",
+      "document_date": "2024-10-19",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D10",
+      "page": 1,
+      "date": "2024-10-19",
+      "document_date": "2024-10-19",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D10",
+      "page": 1,
+      "date": "2024-10-19",
+      "document_date": "2024-10-19",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D10",
+      "page": 1,
+      "date": "2024-10-19",
+      "document_date": "2024-10-19",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P05-D10",
+      "page": 1,
+      "date": "2024-10-19",
+      "document_date": "2024-10-19",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-10-19",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+     "No diffusion restriction on DWI.",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+     "No acute infarct."
+    ]
+   },
+   {
+    "key": "CLX-P05-D11",
+    "display": "MRI Brain",
+    "first_seen": "2024-10-19",
+    "last_seen": "2024-10-19",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P05-D11",
+      "page": 1,
+      "date": "2024-10-19",
+      "document_date": "2024-10-19",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "MRI BRAIN AX DWI 19-OCT-2024",
+      "wording": "MRI BRAIN AX DWI 19-OCT-2024",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-10-19",
+    "findings": []
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "allergy_status_conflict",
+   "severity": "high",
+   "title": "Allergy records disagree: Penicillin V vs NKDA",
+   "detail": "One record documents a drug allergy; another says no known drug allergies. Both shown with sources.",
+   "sources": [
+    {
+     "doc_id": "CLX-P05-D01",
+     "page": 1,
+     "date": "2018-01-20",
+     "document_date": "2018-01-20",
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "Penicillin V - eruption of skin",
+     "wording": "Penicillin V - eruption of skin",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P05-D05",
+     "page": 2,
+     "date": "2024-04-13",
+     "document_date": "2024-04-13",
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "Penicillin V - eruption of skin",
+     "wording": "Penicillin V - eruption of skin",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P05-D12",
+     "page": 1,
+     "date": "2025-11-15",
+     "document_date": "2025-11-15",
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "NKDA (no known drug allergies)",
+     "wording": "NKDA (no known drug allergies)",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P05-D04",
+     "page": 1,
+     "date": "2025-03-01",
+     "document_date": null,
+     "hospital": "Golconda Synthetic Diagnostics Laboratory",
+     "quote": "01-Mar-2025",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.685,
+    "min_chars": 545
+   }
+  }
+ ],
+ "unmapped": []
+}

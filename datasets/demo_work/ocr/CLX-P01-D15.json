@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D15",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\n# PRESCRIPTION\n\nPatient: Venkatesh Varma Age/Sex: 65 / M Date of birth: 28 Jul 1956 Hospital No: KS-505701 Date: 16 Jul 2022 Consultant: Dr. S. Fathima Diagnosis: Acid peptic disease\n\nRx\n\n1. Cap. Omeprazole 20 mg - 1-0-0 before food - 60 days\n2. Syr. Antacid 10 ml - 0-0-1 - 15 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.9866,
+    "min": 0.949,
+    "scored_items": 13
+   }
+  }
+ ]
+}

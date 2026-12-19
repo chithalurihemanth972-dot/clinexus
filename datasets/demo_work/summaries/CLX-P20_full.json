@@ -1,0 +1,39 @@
+{
+ "sheet_hash": "a9871eb37babeba9",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 51-year-old woman has 10 documents from 4 hospitals/centres covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1991, diabetes mellitus type 2 since 2010, diabetic retinopathy since 2013, diabetic neuropathy since 2015, chronic kidney disease stage 1 since 2019, and hyperlipidaemia since 2021.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "text": "Documented allergies are House dust mite and Mold, and records show Salbutamol listed after it was stopped.",
+   "cites": [
+    "A1",
+    "A2",
+    "X1"
+   ]
+  },
+  {
+   "text": "Notable test values include total cholesterol at 222.1 mg/dL and LDL cholesterol at 146.4 mg/dL.",
+   "cites": [
+    "L3",
+    "L2"
+   ]
+  }
+ ]
+}

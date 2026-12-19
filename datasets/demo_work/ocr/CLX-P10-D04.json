@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Godavari Synthetic General Hospital\n\nKukatpally, Hyderabad, Telangana\n\n## LABORATORY REPORT\n\nPatient: Srinivas Chowdary Age/Sex: 68 / M Date of birth: 20/09/1955 Hospital No: GS-165828 Date: 17/07/2024 Consultant: Dr. S. Fathima\n\nSample collected: 17/07/2024 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 7.0 | % | 4.0 - 5.6 | H |\n| Glucose (fasting) | 101.7 | mg/dL | 70 - 100 | H |\n| Total cholesterol | 209.4 | mg/dL | < 200 | H |\n| LDL cholesterol | 130.7 | mg/dL | < 100 | H |\n| HDL cholesterol | 43.2 | mg/dL | > 40 |  |\n| Triglycerides | 177.4 | mg/dL | < 150 | H |\n| eGFR | 140.5 | mL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.988,
+    "min": 0.933,
+    "scored_items": 48
+   }
+  }
+ ]
+}

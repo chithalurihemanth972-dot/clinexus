@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P14-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - CT CHEST\n\nPatient: Kavitha Iyer Age/Sex: 60 / F\n\nDate of birth: 01 Jun 1963 Hospital No: KS-587758 Date: 26 Mar 2024 Consultant: Dr. N. Deepthi Examination: CT - Chest Clinical indication: Breathlessness. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nLungs are clear. No pleural effusion.\n\nImpression: No abnormality detected.\n\nReported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9931,
+    "min": 0.981,
+    "scored_items": 16
+   }
+  }
+ ]
+}

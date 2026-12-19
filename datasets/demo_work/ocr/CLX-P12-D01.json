@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P12-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## DECCAN SYNTHETIC MEDICAL CENTRE\n\nSECUNDERABAD, HYDERABAD (A.P./TELANGANA)\n\ndemi 2u2 can mn if\n\nOUTPATIENT CONSULTATION\n\nPatient: Rajesh Varma Age/Sex:.51 / M Date of birth: 1966-08-15 Hospital No: DS-201596 Date: 2018-01-09 Consultant: Dr. M. Harsha Värdhan\n\nReason for visit: Routine review and medication check. Past medical history:\n\n- Hypertension (since 1984)\n- Type II Diabetes Mellitus (since 1991)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 1994) Neuropathy due to type 2 diabetes mellitus (since 2002) Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2005\n\n- Prediabetes (since 2012)\n- Chronic Kidney Disease Stage I (since 2013)\n- No. history of asthma or COPD. Family history:\n- Mother: type 2 diabetes mellitus. Father: hypertension.\n\n# Allergies: DUPLICATE COPY\n\n-„NKDA (no known drug allergies)\n\n- Latex allergy (non-drug) Allergy to tree pollen (non-drug)\n\nCurrent medications:\n\nInj. Insulin Human Isophane 70 units as directed (units per chart)\n\n- Tab. Atenolol 50 mg 1-0-0\n- Tab. Metformin 500 mg 1-0-1 after food\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.951,
+    "min": 0.423,
+    "scored_items": 35
+   }
+  }
+ ]
+}

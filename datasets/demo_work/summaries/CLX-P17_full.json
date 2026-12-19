@@ -1,0 +1,34 @@
+{
+ "sheet_hash": "4722e6f64b04c566",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "A 62-year-old woman has 9 documents from 5 hospitals/centres covering 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1980, diabetes mellitus type 2 since 1993, and key events include past episode of sinusitis in Jun 2018.",
+   "cites": [
+    "C1",
+    "C2",
+    "H1"
+   ]
+  },
+  {
+   "text": "No allergy is documented in these records, and records show no high-priority alerts.",
+   "cites": [
+    "A1"
+   ]
+  },
+  {
+   "text": "Notable test values include HbA1c at 8.8 % and Glucose at 151.4 mg/dL.",
+   "cites": [
+    "L1",
+    "L2"
+   ]
+  }
+ ]
+}

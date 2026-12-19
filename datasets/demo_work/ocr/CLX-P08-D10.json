@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Deccan Synthetic Medical Centre\n\nSecunderabad, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Mahesh Yadav Age/Sex: 65 / M Date of birth: 1955-09-18 Hospital No: DS-633036 Date: 2021-07-03 Consultant: Dr. A. Mohan Krishna Examination: MRI - Brain Clinical indication: Headache and dizziness. Comparison: No prior imaging available for comparison. Findings: Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size. Impression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9941,
+    "min": 0.978,
+    "scored_items": 18
+   }
+  }
+ ]
+}

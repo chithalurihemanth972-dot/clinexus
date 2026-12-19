@@ -1,0 +1,37 @@
+{
+ "sheet_hash": "66a747f46c85224b",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 53-year-old woman has 9 documents from 4 hospitals/centres covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Conditions include Hypertension since 1989, Prediabetes since 2005, Diabetes mellitus type 2 since 2009, Diabetic retinopathy since 2013, Diabetic macular oedema since 2014, and Chronic kidney disease stage 1 since 2024.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "text": "No allergy is documented in these records, and records show no high-priority alerts.",
+   "cites": [
+    "A1"
+   ]
+  },
+  {
+   "text": "HbA1c changed from 7.2 % to 4.2 %, and eGFR changed from 131.0 mL/min/1.73m2 to 76.0 mL/min/1.73m2.",
+   "cites": [
+    "L1",
+    "L5"
+   ]
+  }
+ ]
+}

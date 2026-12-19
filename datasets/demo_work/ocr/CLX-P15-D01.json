@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nKRISHNA SYNTHETIC MULTISPECIALITY CLINIC\n\nAMEERPET, HYDERABAD (A.P./TELANGANA)\n\nt t a de e b a Vema\n\n1 S0\n\nOUTPATIENT CONSULTATION\n\nPatient: Madhavi Raju Age/Sex: 51 / F Date of birth: 23 Dec 1966 Hospital No: KS-913956 Date: 26 Jan 2018 Consultant: Dr. S. Fathima Reason for visit: Routine review and medication check. Past medical history:\n\nPrediabetes (since 1998)\n\n- Type 2 diabetes mellitus (since 2001) Hypertension (since 2001)\n\nNeuropathy due to type 2 diabetes mellitus (since 2013) Chronic kidney disease stage 2 (since 2017) Microalbuminuria dueto type 2 diabetes mellitus (since 2017) No history of asthma or COPD.\n\n# PMRDCERTIFIED COPY\n\nFamily history:\n\nMother: type 2 diabetes mellitus. Father: hy\n\nAllergies:\n\nNKDA (no known drug,allergies)\n\nCurrent medications:\n\n- Inj. Insulin Human Isophane 70 units as directed (units per chart) Tab. Amlodipine 5 mg 1-0-0\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.921,
+    "min": 0.223,
+    "scored_items": 31
+   }
+  }
+ ]
+}

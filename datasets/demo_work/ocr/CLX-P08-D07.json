@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Mahesh Yadav Age/Sex: 70 / M Date of birth: 18/09/1955 Hospital No: HS-730766 Date: 16/11/2025 Consultant: Dr. A. Mohan Krishna\n\nExamination: Digital Radiography - Chest\n\nClinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion.\n\nImpression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9939,
+    "min": 0.982,
+    "scored_items": 15
+   }
+  }
+ ]
+}

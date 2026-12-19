@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P14-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# NALLAMALA SYNTHETIC FAMILY CLINIC\n\n# UPPAL, HYDERABAD (A.P./TELANGANA) PRESCRIPTION Patient: Kavitha Iyer Age/Sex: 54 / F Date of birth: 01/06/63 Hospital No: NS-906751\n\nDate: 28/04/18 Consultant: Dr. V. Sowmya Diagnosis: Type II Diabetes Mellitus\n\nRx\n\n1. Inj. Insulin Human Isophane 70 units - as directed (units per chart).- 30\n\ndays\n\n2. Tab. Metformin 500 mg - 1-0-1 after food - 30 dayk MD CERTIFIED COPY\n\nSignature:",
+   "confidence": {
+    "mean": 0.9821,
+    "min": 0.95,
+    "scored_items": 15
+   }
+  }
+ ]
+}

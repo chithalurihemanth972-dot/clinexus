@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P09-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "vment 00cae-praped t da,ve ng pen wd\n\nMUSI SYNTHETIC HEART & DIARETES CLINIC\n\nDELECENNAGAR,\"RTDRRARAD (A. P./TRCANDABAT PRESCRIPTION Patient: Ragesh Kumar Ape/Sej: 58 / H Date of birth: 11.10.1959 Nospital No: M0-250205. Date: 28.01.2018 Consultant: Dr. K. Srinivass Ano Djagnosis: Type 2 disbetes mellitus\n\n1. Inj, Insulis Human Iaophane 70 unita as directed \"(units per chart)\n\ndays\n\n2. Tab. MetPormin 500 mg -\"1-0;1 after food 30 days\n\nBighature:\n\n# MEDICAL RECORDS - COP\n\nCLOmcs C0a | sege 1ar 1 | spnhedy dels derved hran Syrles (pate J)",
+   "confidence": {
+    "mean": 0.8239,
+    "min": 0.483,
+    "scored_items": 16
+   }
+  }
+ ]
+}

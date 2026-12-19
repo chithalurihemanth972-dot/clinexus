@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P16-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Ravi Varma Age/Sex: 64 / M Date of birth: 26/10/1960 Hospital No: HS-772223 Date: 11/03/2025 Consultant: Dr. P. Lavanya\n\nExamination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9918,
+    "min": 0.982,
+    "scored_items": 15
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "S'YNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# BANJARA SYNTHETIC HOSPITAL\n\nBANJARA HILLS, HYDÈRABAD (A.P./TELANGANA)\n\n—\\*\\*-E=\\*\\*--\\*\\*\\*\\*\\*\\*5\\*\\*\\*\\*\\*\\*\\*\\*=C=\\*\\*\\*=\\*S=\\*\\*=\\*\\*\\*\\*\\*\\*\\*=\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*\\*2\n\nPRESCRIPTION\n\nPatient: Ravi Achari Age/Sex: 40 / M Date of birth: 14-10-1977 Hospital No: BS-142104 Date: 14-04-2018 Consultant: Dr. S. Fathima Diagnosis: HTN\n\nRx\n\n1. Tab. Hydrochlorothiazide 25 mg - 1-0-0 - 30 days\n\nSignature:\n\nRECEIVED",
+   "confidence": {
+    "mean": 0.9441,
+    "min": 0.397,
+    "scored_items": 14
+   }
+  }
+ ]
+}

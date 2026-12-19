@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHÉTIC DOCUMENT - generaded test data, not a real patient record\n\n## DECCAN SYNTHETIC MEDICAL CENTRE\n\nSECUNDERABAD, HYDERABAD (A.P:/TELANGANA)\n\n1 0 00 Ihs smo da sea drnon\n\nPRESCRIPTION Patient: Kiran Reddy Age/Sex: 45 / M Date of birth; 1972-08-07 Hospital No: DS-210879 Date: 2018-04-15 Consultant: Dr. V. Sowmya Diagnosis: Hypertension\n\nRx\n\n1. Hydrochlorothiazide 12.5 mg - 1-0-0 - 30 days\n2. Tab. Metformin 500 mg - 1-0-1 after food - 30 days\n\nSignature:\n\n# DUPLICATE COPY",
+   "confidence": {
+    "mean": 0.9006,
+    "min": 0.314,
+    "scored_items": 16
+   }
+  }
+ ]
+}

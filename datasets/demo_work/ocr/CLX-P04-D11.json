@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P04-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE ANIL REDDY 56Y/M ID HS-185550 CT CHEST 21-JUN-2024\n\n# OOC\n\nIm Im 3\n\nEOC\n\nIm 4\n\nIm 7 Im 8\n\nIm 10 Im 11 m 9\n\nIm 12",
+   "confidence": {
+    "mean": 0.8726,
+    "min": 0.289,
+    "scored_items": 16
+   }
+  }
+ ]
+}

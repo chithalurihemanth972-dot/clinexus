@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE\n\n# BEGUMPET, HYDERABAD (A.P./TELANGANA)\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY Patient: Ravi Achari Age/Sex: 41 / M Date of birth: 14/10/1977 Hospital No: HS-573288\n\nDate: 15/07/2019 Consultant: Dr. N. Deepthi Examination: Digital Radiography - Clavicle Clinical indication: Pain and swelling, clavicle.\n\nFindings:\n\nNo fracture or dislocation. Soft tissues unremarkable. Impression: No acute bony abnormality. Reported by: Cohsultant Radiologist (synthetic) MRD - CERTIFIED COPY",
+   "confidence": {
+    "mean": 0.9877,
+    "min": 0.965,
+    "scored_items": 16
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "prompt_version": "clinexus-extract-v2",
+ "document_id": "CLX-P11-D10",
+ "model": "gemini-3.5-flash-lite",
+ "header": {
+  "document_type": "prescription",
+  "document_date": "2023-03-14",
+  "document_date_text": "14 Mar 2023",
+  "patient_name": "Vijay Prasad",
+  "date_of_birth": "1955-05-18",
+  "hospital": "Krishna Synthetic Multispeciality Clinic",
+  "hospital_number": "KS-562155"
+ },
+ "facts": [
+  {
+   "fact_type": "medication",
+   "text": "Tab. Aspirin 150 mg - 0-1-0 - 30 days",
+   "normalized": "Aspirin",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": "prescribed",
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": "150 mg",
+   "frequency": "0-1-0",
+   "body_site": null,
+   "modality": null,
+   "event_date": null,
+   "date_precision": "unknown",
+   "quote": "Tab. Aspirin 150 mg - 0-1-0 - 30 days",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "tab. aspirin 150 mg 0-1-0 30 days"
+   }
+  }
+ ],
+ "rejected": [],
+ "injection_suspected": false,
+ "unreadable_notes": [],
+ "input_tokens": 3765,
+ "output_tokens": 11695,
+ "duration_ms": 17937
+}

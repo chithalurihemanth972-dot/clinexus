@@ -1,0 +1,35 @@
+{
+ "sheet_hash": "575f0cc0af1ff7bf",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 69-year-old man has 13 documents from 5 hospitals covering the years 2016 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include diabetes mellitus type 2 since 1977, prediabetes since 1986, and chronic kidney disease stage 1 since 2024.",
+   "cites": [
+    "C1",
+    "C4",
+    "C6"
+   ]
+  },
+  {
+   "text": "No allergy is documented in these records, and records show Metformin listed after it was stopped.",
+   "cites": [
+    "A1",
+    "X1"
+   ]
+  },
+  {
+   "text": "HbA1c changed from 7.0 % to 4.1 %, and eGFR changed from 140.5 mL/min/1.73m2 to 72.2 mL/min/1.73m2.",
+   "cites": [
+    "L1",
+    "L5"
+   ]
+  }
+ ]
+}

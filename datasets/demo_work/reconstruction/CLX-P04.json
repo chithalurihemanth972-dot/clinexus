@@ -1,0 +1,1388 @@
+{
+ "patient": {
+  "patient_code": "CLX-P04",
+  "name": "Anil Reddy",
+  "birth_date": "1968-04-23",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P04-D01",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "consultation_note",
+   "document_date": "2018-02-02",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 10
+  },
+  {
+   "doc_id": "CLX-P04-D02",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "prescription",
+   "document_date": "2018-12-19",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 3
+  },
+  {
+   "doc_id": "CLX-P04-D03",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "prescription",
+   "document_date": "2019-12-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 3
+  },
+  {
+   "doc_id": "CLX-P04-D04",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2019-12-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P04-D05",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "lab_report",
+   "document_date": "2025-11-18",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P04-D06",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "discharge_summary",
+   "document_date": "2025-11-19",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 11
+  },
+  {
+   "doc_id": "CLX-P04-D07",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2025-11-18",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P04-D08",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "radiology_report",
+   "document_date": "2017-06-03",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P04-D09",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "radiology_report",
+   "document_date": "2020-09-17",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P04-D10",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2024-06-21",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P04-D11",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2024-06-21",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P04-D12",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "radiology_report",
+   "document_date": "2021-05-13",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P04-D13",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "imaging_film",
+   "document_date": "2021-05-13",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P04-D14",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "prescription",
+   "document_date": null,
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P04-D15",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "follow_up_note",
+   "document_date": "2025-01-22",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 12
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "1986",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "1986",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "HTN (since 1986)",
+      "wording": "HTN",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 1,
+      "date": "1986",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "HTN (since 1986)",
+      "wording": "HTN",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "1986",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Hypertension (since 1986)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CAD",
+    "display": "Coronary artery disease",
+    "first_seen": "2007",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "2007",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Coronary Heart Disease (since 2007)",
+      "wording": "Coronary Heart Disease",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 1,
+      "date": "2007",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Coronary Heart Disease (since 2007)",
+      "wording": "Coronary Heart Disease",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "2007",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Coronary Heart Disease (since 2007)",
+      "wording": "Coronary Heart Disease",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "ALG_EGGS",
+    "display": "Eggs",
+    "first_seen": "2018-02-02",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "2018-02-02",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Eggs (edible) (non-drug)",
+      "wording": "Eggs",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "2025-01-22",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Eggs (edible) (non-drug)",
+      "wording": "Eggs",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 2,
+      "date": "2025-11-19",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Eggs (edible) (non-drug)",
+      "wording": "Eggs",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "PENICILLINV",
+    "display": "Penicillin V",
+    "first_seen": "2018-02-02",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "2018-02-02",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Penicillin V - dizziness",
+      "wording": "Penicillin V",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 2,
+      "date": "2025-11-19",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Penicillin V - dizziness",
+      "wording": "Penicillin V",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "ALG_TREE_POLLEN",
+    "display": "Tree pollen",
+    "first_seen": "2018-02-02",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "2018-02-02",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tree pollen (non-drug)",
+      "wording": "Tree pollen",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "2025-01-22",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tree pollen (non-drug)",
+      "wording": "Tree pollen",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 2,
+      "date": "2025-11-19",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tree pollen (non-drug)",
+      "wording": "Tree pollen",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2025-01-22",
+    "last_seen": "2025-01-22",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "2025-01-22",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "AMLODIPINE",
+    "display": "Amlodipine",
+    "first_seen": "2018-02-02",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "2018-02-02",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Amlodipine 5 mg 1-0-0",
+      "wording": "Tab. Amlodipine 5 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D02",
+      "page": 1,
+      "date": "2018-12-19",
+      "document_date": "2018-12-19",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Amlodipine 5 mq - 1-0-0 - 70 days.",
+      "wording": "Tab. Amlodipine 5 mq",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D03",
+      "page": 1,
+      "date": "2019-12-25",
+      "document_date": "2019-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Amlodipine 5 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Amlodipine 5 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "2025-01-22",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Amlodipine 5 mg 1-0-0",
+      "wording": "Tab. Amlodipine 5 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 2,
+      "date": "2025-11-19",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Amlodipine 5 mg - discontinued at discharge.",
+      "wording": "Tab. Amlodipine 5 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "calcium_channel_blocker"
+    ],
+    "statuses": [
+     "current",
+     "discontinued",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "LISINOPRIL",
+    "display": "Lisinopril",
+    "first_seen": "2018-02-02",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "2018-02-02",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril 10 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D02",
+      "page": 1,
+      "date": "2018-12-19",
+      "document_date": "2018-12-19",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Lisinapri1,10 mq - 1-6.0 - 30 days",
+      "wording": "Tab. Lisinapri1,10 mq",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D03",
+      "page": 1,
+      "date": "2019-12-25",
+      "document_date": "2019-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Lisinopril 10 mg - 1-0-0 -30 days",
+      "wording": "Tab. Lisinopril 10 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "2025-01-22",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril 10 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 2,
+      "date": "2025-11-19",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril 10 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "ace_inhibitor"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "SIMVASTATIN",
+    "display": "Simvastatin",
+    "first_seen": "2018-02-02",
+    "last_seen": "2025-11-19",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D01",
+      "page": 1,
+      "date": "2018-02-02",
+      "document_date": "2018-02-02",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Simvastatin 20 mg 0-0-1",
+      "wording": "Tab. Simvastatin 20 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D02",
+      "page": 1,
+      "date": "2018-12-19",
+      "document_date": "2018-12-19",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Sievastatin 20 mq'- 0-0-1 - 30 days",
+      "wording": "Tab. Sievastatin 20 mq",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D03",
+      "page": 1,
+      "date": "2019-12-25",
+      "document_date": "2019-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Simvastatin 20 mg - 0-0-1 - 30 days",
+      "wording": "Tab. Simvastatin 20 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D15",
+      "page": 1,
+      "date": "2025-01-22",
+      "document_date": "2025-01-22",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Tab. Simvastatin 20 mg 0-0-1",
+      "wording": "Tab. Simvastatin 20 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D06",
+      "page": 2,
+      "date": "2025-11-19",
+      "document_date": "2025-11-19",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Simvastatin 20 mg 0-0-1",
+      "wording": "Tab. Simvastatin 20 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "statin"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "GLIMEPIRIDE",
+    "display": "Glimepiride",
+    "first_seen": null,
+    "last_seen": null,
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D14",
+      "page": 1,
+      "date": null,
+      "document_date": null,
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Glimepiride 2 mg - 1-0-0 before food - 30 days",
+      "wording": "Tab. Glimepiride 2 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "sulfonylurea"
+    ],
+    "statuses": [
+     "prescribed"
+    ]
+   },
+   {
+    "key": "TELMISARTAN",
+    "display": "Telmisartan",
+    "first_seen": null,
+    "last_seen": null,
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D14",
+      "page": 1,
+      "date": null,
+      "document_date": null,
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Telmisartan 40 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Telmisartan 40 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "arb"
+    ],
+    "statuses": [
+     "prescribed"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "HDL",
+    "display": "HDL cholesterol",
+    "first_seen": "2019-12-25",
+    "last_seen": "2019-12-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D04",
+      "page": 1,
+      "date": "2019-12-25",
+      "document_date": "2019-12-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HDL cholesterol | 79.1 | mg /dL | >40 |",
+      "wording": "HDL cholesterol: 79.1 mg /dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2019-12-25",
+      "value": "79.1",
+      "unit": "mg /dL",
+      "flag": null,
+      "doc_id": "CLX-P04-D04"
+     }
+    ]
+   },
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2019-12-25",
+    "last_seen": "2019-12-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D04",
+      "page": 1,
+      "date": "2019-12-25",
+      "document_date": "2019-12-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "LDL cholesterol | 64.5 | mg/dL | < 100 |",
+      "wording": "LDL cholesterol: 64.5 mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2019-12-25",
+      "value": "64.5",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P04-D04"
+     }
+    ]
+   },
+   {
+    "key": "CHOL",
+    "display": "Total cholesterol",
+    "first_seen": "2019-12-25",
+    "last_seen": "2019-12-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D04",
+      "page": 1,
+      "date": "2019-12-25",
+      "document_date": "2019-12-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Total cholesterol | 166.7 | mg/dL | < 200 |",
+      "wording": "Total cholesterol: 166.7 mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2019-12-25",
+      "value": "166.7",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P04-D04"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2019-12-25",
+    "last_seen": "2019-12-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D04",
+      "page": 1,
+      "date": "2019-12-25",
+      "document_date": "2019-12-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Triglycerides | 115:4 | mg/dL | < 150 |",
+      "wording": "Triglycerides: 115:4 mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2019-12-25",
+      "value": "115:4",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P04-D04"
+     }
+    ]
+   },
+   {
+    "key": "GLUCOSE",
+    "display": "Glucose",
+    "first_seen": "2025-11-18",
+    "last_seen": "2025-11-18",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D05",
+      "page": 1,
+      "date": "2025-11-18",
+      "document_date": "2025-11-18",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Glucose (fasting)\n98.2\nmg/dL",
+      "wording": "Glucose (fasting): 98.2 mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2025-11-18",
+      "value": "98.2",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P04-D05"
+     }
+    ]
+   },
+   {
+    "key": "EGFR",
+    "display": "eGFR",
+    "first_seen": "2025-11-18",
+    "last_seen": "2025-11-18",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D05",
+      "page": 1,
+      "date": "2025-11-18",
+      "document_date": "2025-11-18",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "eGFR\n28.6\nmL/min/1.73m2\n> 60\nL",
+      "wording": "eGFR: 28.6 mL/min/1.73m2",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2025-11-18",
+      "value": "28.6",
+      "unit": "mL/min/1.73m2",
+      "flag": "L",
+      "doc_id": "CLX-P04-D05"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P04-D08",
+    "display": "CT Chest",
+    "first_seen": "2017-06-03",
+    "last_seen": "2017-06-03",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D08",
+      "page": 1,
+      "date": "2017-06-03",
+      "document_date": "2017-06-03",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D08",
+      "page": 1,
+      "date": "2017-06-03",
+      "document_date": "2017-06-03",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "A 8 mm solid nodule is seen in the right upper lobe.",
+      "wording": "A 8 mm solid nodule is seen in the right upper lobe",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D08",
+      "page": 1,
+      "date": "2017-06-03",
+      "document_date": "2017-06-03",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "No mediastinal lymphadenopathy.",
+      "wording": "No mediastinal lymphadenopathy",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D08",
+      "page": 1,
+      "date": "2017-06-03",
+      "document_date": "2017-06-03",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "No pleural effusion.",
+      "wording": "No pleural effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D08",
+      "page": 1,
+      "date": "2017-06-03",
+      "document_date": "2017-06-03",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Solitary right upper lobe pulmonary nodule.",
+      "wording": "Solitary right upper lobe pulmonary nodule",
+      "verification": "exact"
+     }
+    ],
+    "date": "2017-06-03",
+    "findings": [
+     "A 8 mm solid nodule is seen in the right upper lobe",
+     "No mediastinal lymphadenopathy",
+     "No pleural effusion",
+     "Solitary right upper lobe pulmonary nodule"
+    ]
+   },
+   {
+    "key": "CLX-P04-D09",
+    "display": "CT Chest",
+    "first_seen": "2020-09-17",
+    "last_seen": "2020-09-17",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D09",
+      "page": 1,
+      "date": "2020-09-17",
+      "document_date": "2020-09-17",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D09",
+      "page": 1,
+      "date": "2020-09-17",
+      "document_date": "2020-09-17",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "A 10 mm solid nodule is seen in the right upper lobe.",
+      "wording": "A 10 mm solid nodule is seen in the right upper lobe",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D09",
+      "page": 1,
+      "date": "2020-09-17",
+      "document_date": "2020-09-17",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No mediastinal lymphadenopathy.",
+      "wording": "No mediastinal lymphadenopathy",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D09",
+      "page": 1,
+      "date": "2020-09-17",
+      "document_date": "2020-09-17",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No pleural effusion.",
+      "wording": "No pleural effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D09",
+      "page": 1,
+      "date": "2020-09-17",
+      "document_date": "2020-09-17",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Solitary right upper lobe pulmonary nodule.",
+      "wording": "Solitary right upper lobe pulmonary nodule",
+      "verification": "exact"
+     }
+    ],
+    "date": "2020-09-17",
+    "findings": [
+     "A 10 mm solid nodule is seen in the right upper lobe",
+     "No mediastinal lymphadenopathy",
+     "No pleural effusion",
+     "Solitary right upper lobe pulmonary nodule"
+    ]
+   },
+   {
+    "key": "CLX-P04-D12",
+    "display": "MRI Brain",
+    "first_seen": "2021-05-13",
+    "last_seen": "2021-05-13",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D12",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D12",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D12",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D12",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Midline structures are not displaced.",
+      "wording": "Midline structures are not displaced",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D12",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Ventricles are symmetrical and normal in size.",
+      "wording": "Ventricles are symmetrical and normal in size",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D12",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D12",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct",
+      "verification": "exact"
+     }
+    ],
+    "date": "2021-05-13",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+     "No diffusion restriction on DWI",
+     "Midline structures are not displaced",
+     "Ventricles are symmetrical and normal in size",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+     "No acute infarct"
+    ]
+   },
+   {
+    "key": "CLX-P04-D13",
+    "display": "MRI Brain",
+    "first_seen": "2021-05-13",
+    "last_seen": "2021-05-13",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D13",
+      "page": 1,
+      "date": "2021-05-13",
+      "document_date": "2021-05-13",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "MRI BRAIN AX FLAIR 13-MAY-2021",
+      "wording": "MRI BRAIN AX FLAIR",
+      "verification": "exact"
+     }
+    ],
+    "date": "2021-05-13",
+    "findings": []
+   },
+   {
+    "key": "CLX-P04-D10",
+    "display": "CT Chest",
+    "first_seen": "2024-06-21",
+    "last_seen": "2024-06-21",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D10",
+      "page": 1,
+      "date": "2024-06-21",
+      "document_date": "2024-06-21",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D10",
+      "page": 1,
+      "date": "2024-06-21",
+      "document_date": "2024-06-21",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "A 14 mm solid nodule is seen in the right upper lobe.",
+      "wording": "A 14 mm solid nodule is seen in the right upper lobe",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D10",
+      "page": 1,
+      "date": "2024-06-21",
+      "document_date": "2024-06-21",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No mediastinal lymphadenopathy.",
+      "wording": "No mediastinal lymphadenopathy",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D10",
+      "page": 1,
+      "date": "2024-06-21",
+      "document_date": "2024-06-21",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No pleural effusion.",
+      "wording": "No pleural effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D10",
+      "page": 1,
+      "date": "2024-06-21",
+      "document_date": "2024-06-21",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Solitary right upper lobe pulmonary nodule.",
+      "wording": "Solitary right upper lobe pulmonary nodule",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-06-21",
+    "findings": [
+     "A 14 mm solid nodule is seen in the right upper lobe",
+     "No mediastinal lymphadenopathy",
+     "No pleural effusion",
+     "Solitary right upper lobe pulmonary nodule"
+    ]
+   },
+   {
+    "key": "CLX-P04-D11",
+    "display": "CT Chest",
+    "first_seen": "2024-06-21",
+    "last_seen": "2024-06-21",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D11",
+      "page": 1,
+      "date": "2024-06-21",
+      "document_date": "2024-06-21",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "CT CHEST 21-JUN-2024",
+      "wording": "CT CHEST",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-06-21",
+    "findings": []
+   },
+   {
+    "key": "CLX-P04-D07",
+    "display": "CT Thoracic",
+    "first_seen": "2025-11-18",
+    "last_seen": "2025-11-18",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P04-D07",
+      "page": 1,
+      "date": "2025-11-18",
+      "document_date": "2025-11-18",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Computed Tomography - Thoracic (body)",
+      "wording": "Computed Tomography - Thoracic (body)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D07",
+      "page": 1,
+      "date": "2025-11-18",
+      "document_date": "2025-11-18",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Lung fields are clear.",
+      "wording": "Lung fields are clear",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D07",
+      "page": 1,
+      "date": "2025-11-18",
+      "document_date": "2025-11-18",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation",
+      "wording": "No consolidation",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D07",
+      "page": 1,
+      "date": "2025-11-18",
+      "document_date": "2025-11-18",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "effusion.",
+      "wording": "effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P04-D07",
+      "page": 1,
+      "date": "2025-11-18",
+      "document_date": "2025-11-18",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No radiological evidence of pneumonia.",
+      "wording": "No radiological evidence of pneumonia",
+      "verification": "exact"
+     }
+    ],
+    "date": "2025-11-18",
+    "findings": [
+     "Lung fields are clear",
+     "No consolidation",
+     "effusion",
+     "No radiological evidence of pneumonia"
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "allergy_status_conflict",
+   "severity": "high",
+   "title": "Allergy records disagree: Penicillin V vs NKDA",
+   "detail": "One record documents a drug allergy; another says no known drug allergies. Both shown with sources.",
+   "sources": [
+    {
+     "doc_id": "CLX-P04-D01",
+     "page": 1,
+     "date": "2018-02-02",
+     "document_date": "2018-02-02",
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "Penicillin V - dizziness",
+     "wording": "Penicillin V",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P04-D15",
+     "page": 1,
+     "date": "2025-01-22",
+     "document_date": "2025-01-22",
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "NKDA (no known drug allergies)",
+     "wording": "NKDA",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P04-D06",
+     "page": 2,
+     "date": "2025-11-19",
+     "document_date": "2025-11-19",
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "Penicillin V - dizziness",
+     "wording": "Penicillin V",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "imaging_size_increase",
+   "severity": "high",
+   "title": "Nodule size increasing: 8 mm (2017) -> 10 mm (2020) -> 14 mm (2024)",
+   "detail": "Measured in 3 studies at 3 place(s). Compare the original reports; no single report may mention the change.",
+   "sources": [
+    {
+     "doc_id": "CLX-P04-D08",
+     "page": 1,
+     "date": "2017-06-03",
+     "document_date": "2017-06-03",
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "A 8 mm solid nodule is seen in the right upper lobe.",
+     "wording": "A 8 mm solid nodule is seen in the right upper lobe",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P04-D09",
+     "page": 1,
+     "date": "2020-09-17",
+     "document_date": "2020-09-17",
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "A 10 mm solid nodule is seen in the right upper lobe.",
+     "wording": "A 10 mm solid nodule is seen in the right upper lobe",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P04-D10",
+     "page": 1,
+     "date": "2024-06-21",
+     "document_date": "2024-06-21",
+     "hospital": "Hussain Sagar Synthetic Imaging Centre",
+     "quote": "A 14 mm solid nodule is seen in the right upper lobe.",
+     "wording": "A 14 mm solid nodule is seen in the right upper lobe",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "identity_name_variant",
+   "severity": "medium",
+   "title": "Name spelled differently: 'ANL REDDY'",
+   "detail": "Registered as 'Anil Reddy'. Confirm it is the same person before relying on this document.",
+   "sources": [
+    {
+     "doc_id": "CLX-P04-D13",
+     "page": 1,
+     "date": "2021-05-13",
+     "document_date": null,
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "ANL REDDY",
+     "wording": "ANL REDDY",
+     "verification": "header"
+    }
+   ],
+   "similarity": 0.95
+  },
+  {
+   "type": "identity_unverified",
+   "severity": "medium",
+   "title": "Name unreadable on a poor scan: 'Anil Haddy'",
+   "detail": "Could not confirm this document belongs to 'Anil Reddy'. Check the original.",
+   "sources": [
+    {
+     "doc_id": "CLX-P04-D02",
+     "page": 1,
+     "date": "2018-12-19",
+     "document_date": null,
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "Anil Haddy",
+     "wording": "Anil Haddy",
+     "verification": "header"
+    }
+   ],
+   "similarity": 0.8
+  },
+  {
+   "type": "undated_document",
+   "severity": "medium",
+   "title": "Document has no date",
+   "detail": "Shown on the timeline as undated; no date was inferred.",
+   "sources": [
+    {
+     "doc_id": "CLX-P04-D14",
+     "page": 1,
+     "date": null,
+     "document_date": null,
+     "hospital": "Godavari Synthetic General Hospital",
+     "quote": "",
+     "wording": "",
+     "verification": "header"
+    }
+   ]
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P04-D02",
+     "page": 1,
+     "date": "2018-12-19",
+     "document_date": null,
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "19.12.2018",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.795,
+    "min_chars": 485
+   }
+  }
+ ],
+ "unmapped": []
+}

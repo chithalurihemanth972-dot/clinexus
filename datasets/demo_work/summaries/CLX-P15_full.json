@@ -1,0 +1,37 @@
+{
+ "sheet_hash": "9e8ec2e61e5c531f",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "A 58-year-old woman has 10 documents from 4 hospitals covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include prediabetes since 1998, diabetes mellitus type 2 since 2001, hypertension since 2001, diabetic neuropathy since 2013, chronic kidney disease stage 2 since 2017, and microalbuminuria since 2017.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "text": "No allergy is documented in these records, and records show no high-priority alerts.",
+   "cites": [
+    "A1"
+   ]
+  },
+  {
+   "text": "Notable test changes include eGFR changing from 24.9 mL/min/1.73m2 to 15.5 mL/min/1.73m2 and glucose changing from 114.4 mg/dL to 104.1 mg/dL.",
+   "cites": [
+    "L4",
+    "L1"
+   ]
+  }
+ ]
+}

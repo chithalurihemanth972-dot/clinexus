@@ -1,0 +1,38 @@
+{
+ "sheet_hash": "91434b6e6a69ded9",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 41-year-old man has 11 documents from 4 hospitals, covering 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include diabetes mellitus type 2 since 2011, hypertension since 2011, prediabetes since 2012, diabetic neuropathy since 2013, and COPD since 2024.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ]
+  },
+  {
+   "text": "Documented allergies are Aspirin and Shellfish, and records show allergy records disagree: Aspirin vs NKDA.",
+   "cites": [
+    "A1",
+    "A2",
+    "X1"
+   ]
+  },
+  {
+   "text": "HbA1c changed from 6.5 % to 5.8 %, and eGFR changed from 114.0 mL/min/1.73m2 to 146.2 mL/min/1.73m2.",
+   "cites": [
+    "L1",
+    "L3"
+   ]
+  }
+ ]
+}

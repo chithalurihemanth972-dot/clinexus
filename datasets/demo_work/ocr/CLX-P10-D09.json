@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\nRADIOLOGY REPORT - CT CHEST\n\nPatient: Srinivas Chowdary Age/Sex: 66 / M Date of birth: 20/09/1955 Hospital No: HS-180846 Date: 08/08/2022 Consultant: Dr. S. Fathima Examination: CT - Chest Clinical indication: Follow-up after pneumonia. Comparison: CT chest dated 27/06/2022.\n\nFindings:\n\nPreviously seen right lower lobe consolidation has resolved.\n\nImpression: Resolved right lower lobe pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9927,
+    "min": 0.978,
+    "scored_items": 16
+   }
+  }
+ ]
+}

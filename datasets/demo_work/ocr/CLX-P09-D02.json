@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P09-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## BANJARA SYNTHETIC HOSPITAL\n\nBANJARA HILLS, HYDERABAD (A.P.7TELANGANA) PRESCRIPTION Patient: Rajesh Kumar Age/Sex: 58 / M Date of birth: 11-10-1959 Hospital No: BS-802427 Date: 21-01-2018 Consultant: Dr. N. Deepthi Diagnosis: T2DM\n\nRx\n\n1. Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays\n\n2. Tab. Metformin 500 mg - 1-0-1 after food - 30 days\n\n# MEDICAL RECORDS - COPY\n\nSignature:",
+   "confidence": {
+    "mean": 0.9857,
+    "min": 0.962,
+    "scored_items": 15
+   }
+  }
+ ]
+}

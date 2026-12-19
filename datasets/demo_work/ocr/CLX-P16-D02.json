@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P16-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nKRISHNA SYNTHETIC MULTISPECIALITY CLINIC\n\nAMEERPET, HYDERABAD (A.P./TELANGANA) PRESCRIPTION Patient: Ravi Varma Age/Sex: 57 / M Date of birth: 26 Oct 1960 Hospital No: KS-763518 Date: 17 Apr 2018 Consultant: Dr. N. Deepthi Diagnosis: Type 2 diabetes mellitus\n\nRx\n\n1. Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays\n\n2. Tab. Amlodipine 5 mg - 1-0-0 - 30 days DUPLICATE COPY\n\nSignature:",
+   "confidence": {
+    "mean": 0.9711,
+    "min": 0.82,
+    "scored_items": 15
+   }
+  }
+ ]
+}

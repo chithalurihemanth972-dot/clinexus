@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P03-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated fest data, not a real patient record\n\n## GODAVARI SYNTHETIC GENERAL HOSPITAL\n\n### KUKATPALLY, HYDERABAD (A.P./TELANGANA)\n\n«-------\\_\\*-------=-=---------------=-------E-\\_------=------E--\\*------2»\n\n### PRESCRIPTION Patient: Jyothi Iyer Age/Sex: 47 / F Date of birth: 06/11/1970 Hospital No: GS-435333\n\nDate: 16/06/2018 Consultant: Dr. P. Lavanya Diagnosis: Childhood asthma\n\n### Rx\n\n1. Inh. Fluticasone Propionate 0.044 mg. -.1-0-0 - 30 days\n2. Táb. Lisinopril 10 mg - 1-0-0 - 30.days\n3. . Inh. Albuterol 0.09 mg - 1-0-0 - 30 days\n4. Tab. Amlodipine 2.5 mg - 1-0-0 30 days\n\nSignature:\n\n# DUPLICATE COPY",
+   "confidence": {
+    "mean": 0.9631,
+    "min": 0.543,
+    "scored_items": 21
+   }
+  }
+ ]
+}

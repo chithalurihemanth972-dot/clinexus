@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P17-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# DECCAN SYNTHETIC MEDICAL CENTRE\n\nSECUNDERABAD, HYDERABAD (A.P.(TELANGANA)\n\n## OUTPATIENT CONSULTATION\n\nPatient: Anusha Kumar Age/Sex: 56 / F Date of birth: 1962-03-08 Hospital No: DS-694754 Date: 2018-06-18 Consulțant: Dr. M. Harsha Yardhan\n\nReason for visit:\n\nViral sinusitis.\n\nPast medical history:\n\n- Hypertension (since 1980)\n- Type II Diabetes Mellitus (since 1993) Diabetic retinopathy associated with type II diabetes mellitus (since 2007)\n\nDis\n\n- Nomproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2007\n\nMacular edema and retinopathy due to type 2 diabetes meilitus (since 2012) No history of asthma or COPD.\n\nAllergies:\n\n- NKDA (no known drug allergies) MEDICAL RECORDS - COPY\n\nCurrent medications:\n\nTab. Atenolol 50 mg 1-0-0\n\n- Tab. Metformin 500 mg 1-0-1 after food\n\nPlan:\n\niie\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9355,
+    "min": 0.225,
+    "scored_items": 28
+   }
+  }
+ ]
+}

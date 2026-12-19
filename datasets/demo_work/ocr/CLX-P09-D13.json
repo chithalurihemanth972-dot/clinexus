@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P09-D13",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nMusi Synthetic Heart & Diabetes Clinic\nDilsukhnagar, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Rajesh Kumar Age/Sex: 65 / M\nDate of birth: 11.10.1959 Hospital No: MS-250207\nDate: 06.04.2025 Consultant: Dr. S. Fathima\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- Type 2 diabetes mellitus (since 1993)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 1993)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1993)\n- Neuropathy due to type 2 diabetes mellitus (since 1999)\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2001)\n- Prediabetes (since 2002)\n- Hyperlipidemia (since 2009)\n- Chronic kidney disease stage 1 (since 2013)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\nCurrent medications:\n- Tab. Simvastatin 10 mg 0-0-1\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Metformin 500 mg 1-0-1 after food\nVitals: BP 123/84 mmHg, BMI 30.2 kg/m2\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P09-D13  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

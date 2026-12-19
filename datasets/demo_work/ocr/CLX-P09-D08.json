@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P09-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# Banjara Synthetic Hospital\n\nBanjara Hills, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Rajesh Kumar Age/Sex: 59 / M Date of birth: 11-10-1959 Hospital No: BS-802427 Date: 14-03-2019 Consultant: Dr. V. Sowmya Examination: MRI - Brain Clinical indication: Headache for 3 months. Comparison: No prior imaging available for comparison. Findings: Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size. Impression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9949,
+    "min": 0.986,
+    "scored_items": 18
+   }
+  }
+ ]
+}

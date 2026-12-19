@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Srinivas Chowdary Age/Sex: 67 / M Date of birth: 20/09/1955 Hospital No: HS-180846 Date: 25/02/2023 Consultant: Dr. N. Deepthi Examination: MRI - Brain Clinical indication: Headache and dizziness. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size.\n\nImpression: Few nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9919,
+    "min": 0.979,
+    "scored_items": 18
+   }
+  }
+ ]
+}

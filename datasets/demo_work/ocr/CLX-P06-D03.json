@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "ITTC D0CUaT ponasee des net a n pate nas\n\nBANJARA SYNTETIC HOSPITAL;\n\nHA/ARA WILLS, HTORARAO (4.P.7TRLANCANR) saben\n\nPRESCRIPTION Pationt: Anil Muithy Age/Sex: 35 / M Date of birth: 26-09-1983 Hospital No: 82-978241\n\nDater 14-01-2019 Consultant: Dk. V. 'Sownya\n\nDiagnosia: T20M 1. Tab./Metformin 500-mg ; 1-0-1-after, food - 30 dâys\n\n2. TaB. Amlodipine 2.5 Mg - 1.0-0 - 30 days\n\nBUS\n\nsiğnanurei",
+   "confidence": {
+    "mean": 0.6993,
+    "min": 0.299,
+    "scored_items": 14
+   }
+  }
+ ]
+}

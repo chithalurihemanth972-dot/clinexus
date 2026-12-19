@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P04-D05",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nBanjara Synthetic Hospital\nBanjara Hills, Hyderabad, Telangana\nLABORATORY REPORT\nPatient: Anil Reddy Age/Sex: 57 / M\nDate of birth: 23-04-1968 Hospital No: BS-926471\nDate: 18-11-2025 Consultant: Dr. M. Harsha Vardhan\nSample collected: 18-11-2025 Report status: Final\nTest\nResult\nUnits\nReference range\nFlag\nGlucose (fasting)\n98.2\nmg/dL\n70 - 100\neGFR\n28.6\nmL/min/1.73m2\n> 60\nL\nVerified by: Lab-in-charge (synthetic)\nCLX-P04-D05  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

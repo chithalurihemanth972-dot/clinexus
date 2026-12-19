@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P13-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Sai Kumar Iyer Age/Sex: 57 / M Date of birth: 11/02/1968 Hospital No: HS-806916 Date: 05/05/2025 Consultant: Dr. K. Srinivasa Rao Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9932,
+    "min": 0.985,
+    "scored_items": 15
+   }
+  }
+ ]
+}

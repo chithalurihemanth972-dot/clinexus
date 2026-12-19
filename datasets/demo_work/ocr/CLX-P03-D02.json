@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P03-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "ienct NALLAMALA SYNTHETIC FAMILY CLINIC CFFNL, KTIRRAG (A.P. CEELANCRN)\n\nPRESCRIPTION Petient: yothi Iyer Aipe/Sen: 47 Sate of Bigthi 04/11/70'Nospital Nos 80-584433\n\nDate: 16/06/18 Consultant: Df. M. Naraha Varhan\n\nDiagnosis: Childhpod asthms -30 days.\n\nFiuticasone Propionate 0.044 mg - 1-4-0\n\n2. Tab. Lisinogrll 10 mg - 1-0-0 - 30 days\n3. Inh. Albuterkal 0.09 mg - '1-0-0 - 30 dayk BESICA RECORDS.CO\n1. 1nh. 7 1 Tab Amledipine 2.5 s - 1.0.6 - 30 dayp CÓPY\n\nSignature:",
+   "confidence": {
+    "mean": 0.7769,
+    "min": 0.396,
+    "scored_items": 18
+   }
+  }
+ ]
+}

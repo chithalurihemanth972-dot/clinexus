@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P12-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Deccan Synthetic Medical Centre\n\nSecunderabad, Hyderabad, Telangana\n\n## LABORATORY REPORT\n\nPatient: Rajesh Varma Age/Sex: 57 / M Date of birth: 1966-08-15 Hospital No: DS-201596 Date: 2024-06-05 Consultant: Dr. K. Srinivasa Rao\n\nSample collected: 2024-06-05 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 2.9 |  | 4.0 - 5.6 | L |\n| Glucose (fasting) | 4.4 | mmol/L | 3.9 - 5.6 |  |\n| Total cholesterol | 195.4 | mg/dL | < 200 |  |\n| LDL cholesterol | 105.6 | mg/dL | < 100 | H |\n| HDL cholesterol | 68.6 | mg/dL | > 40 |  |\n| Triglycerides | 106.1 | mg/dL | < 150 |  |\n| eGFR | 43.9 | mL/min/1.73m2 | > 60 | L |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.982,
+    "min": 0.89,
+    "scored_items": 45
+   }
+  }
+ ]
+}

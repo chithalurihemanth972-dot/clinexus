@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P13-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nNallamala Synthetic Family Clinic\nUppal, Hyderabad, Telangana\nLABORATORY REPORT\nPatient: Sai Kumar Iyer Age/Sex: 56 / M\nDate of birth: 11/02/68 Hospital No: NS-222137\nDate: 11/06/24 Consultant: Dr. P. Lavanya\nSample collected: 11/06/24 Report status: Final\nTest\nResult\nUnits\nReference range\nFlag\nHbA1c\n3.3\n%\n4.0 - 5.6\nL\nGlucose (fasting)\n95.9\nmg/dL\n70 - 100\nTotal cholesterol\n161.4\nmg/dL\n< 200\nLDL cholesterol\n61.1\nmg/dL\n< 100\nHDL cholesterol\n73.3\nmg/dL\n> 40\nTriglycerides\n135.1\nmg/dL\n< 150\neGFR\n47.8\nmL/min/1.73m2\n> 60\nL\nVerified by: Lab-in-charge (synthetic)\nCLX-P13-D04  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

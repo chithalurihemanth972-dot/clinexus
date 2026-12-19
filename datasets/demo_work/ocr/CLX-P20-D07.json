@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P20-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Madhavi Patnaik Age/Sex: 51 / F Date of birth: 24/09/1973 Hospital No: HS-832589 Date: 12/05/2025 Consultant: Dr. K. Srinivasa Rao Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion.\n\nImpression:\n\nNo radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9923,
+    "min": 0.979,
+    "scored_items": 15
+   }
+  }
+ ]
+}

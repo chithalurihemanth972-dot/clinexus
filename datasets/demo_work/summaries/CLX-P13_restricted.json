@@ -1,0 +1,37 @@
+{
+ "sheet_hash": "90d1ca6e5bda99ed",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 57-year-old man has 10 documents from 4 hospitals covering the years 1968 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1986, diabetes mellitus type 2 since 2005, diabetic retinopathy since 2006, prediabetes since 2006, chronic kidney disease stage 1 since 2011, and hyperlipidaemia since 2012.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "text": "Records show no allergy is documented in these records.",
+   "cites": [
+    "A1"
+   ]
+  },
+  {
+   "text": "Glucose changed from 95.9 mg/t to 973 mg/t, and LDL cholesterol changed from 61.1 TOe to 94.2 TOe.",
+   "cites": [
+    "L2",
+    "L3"
+   ]
+  }
+ ]
+}

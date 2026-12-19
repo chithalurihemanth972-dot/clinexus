@@ -1,0 +1,1260 @@
+{
+ "patient": {
+  "patient_code": "CLX-P08",
+  "name": "Mahesh Yadav",
+  "birth_date": "1955-09-18",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P08-D01",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "consultation_note",
+   "document_date": "2018-02-06",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 16
+  },
+  {
+   "doc_id": "CLX-P08-D02",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "prescription",
+   "document_date": "2018-03-04",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P08-D03",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "prescription",
+   "document_date": "2018-07-22",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P08-D04",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2018-03-04",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 0
+  },
+  {
+   "doc_id": "CLX-P08-D05",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2025-09-21",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P08-D06",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "discharge_summary",
+   "document_date": "2024-12-22",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 17
+  },
+  {
+   "doc_id": "CLX-P08-D07",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2025-11-16",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P08-D08",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "radiology_report",
+   "document_date": "2024-08-22",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P08-D09",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "imaging_film",
+   "document_date": "2024-08-22",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P08-D10",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2021-07-03",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P08-D11",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2021-07-03",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P08-D12",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "prescription",
+   "document_date": "2022-02-10",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P08-D13",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "follow_up_note",
+   "document_date": "2025-09-17",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 16
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "1973",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "1973",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "HTN (since 1973)",
+      "wording": "HTN",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "1973",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hypertension (since 1973)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "1973",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hypertension (since 1973)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DM2",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "1989",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "1989",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "T2DM (since 1989)",
+      "wording": "T2DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "1989",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Type 2 diabetes mellitus (since 1989)",
+      "wording": "Type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "1989",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Type 2 diabetes mellitus (since 1989)",
+      "wording": "Type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Diagnosis: T2DM",
+      "wording": "T2DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D03",
+      "page": 1,
+      "date": "2018-07-22",
+      "document_date": "2018-07-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREDM",
+    "display": "Prediabetes",
+    "first_seen": "1990",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "1990",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Pre-DM (since 1990)",
+      "wording": "Pre-DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "1990",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Prediabetes (since 1990)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "1990",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Prediabetes (since 1990)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DNEURO",
+    "display": "Diabetic neuropathy",
+    "first_seen": "1991",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "1991",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 1991)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "1991",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 1991)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "1991",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 1991)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DRETINO",
+    "display": "Diabetic retinopathy",
+    "first_seen": "2005",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2005)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2005",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2005)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2005)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2005)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2005)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CKD1",
+    "display": "Chronic kidney disease stage 1",
+    "first_seen": "2006",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "CKD stage 1 (since 2006)",
+      "wording": "CKD stage 1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Chronic kidney disease stage 1 (since 2006)",
+      "wording": "Chronic kidney disease stage 1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Chronic kidney disease stage 1 (since 2006)",
+      "wording": "Chronic kidney disease stage 1",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CAD",
+    "display": "Coronary artery disease",
+    "first_seen": "2013",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Coronary Heart Disease (since 2013)",
+      "wording": "Coronary Heart Disease",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Coronary Heart Disease (since 2013)",
+      "wording": "Coronary Heart Disease",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Coronary Heart Disease (since 2013)",
+      "wording": "Coronary Heart Disease",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2018-02-06",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2018-02-06",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "NKDA' (no known drug allergies)",
+      "wording": "NKDA",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 2,
+      "date": "2024-12-22",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2025-09-17",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "AMLODIPINE",
+    "display": "Amlodipine",
+    "first_seen": "2018-02-06",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2018-02-06",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Amlodipine 5 mg 1-0-0",
+      "wording": "Tab. Amlodipine",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 2,
+      "date": "2024-12-22",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Amlodipine 5 mg - discontinued at discharge.",
+      "wording": "Tab. Amlodipine",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2025-09-17",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Amlodipine 5 mg 1-0-0",
+      "wording": "Tab. Amlodipine",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "calcium_channel_blocker"
+    ],
+    "statuses": [
+     "current",
+     "discontinued"
+    ]
+   },
+   {
+    "key": "INSULIN",
+    "display": "Insulin",
+    "first_seen": "2018-02-06",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2018-02-06",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chast)",
+      "wording": "Inj. Insulin Human Isophane",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "1a3. Inaulin Human Iscphane 70 units - as directed",
+      "wording": "Insulin Human Iscphane",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D03",
+      "page": 1,
+      "date": "2018-07-22",
+      "document_date": "2018-07-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30 days",
+      "wording": "Inj. Insulin Human Isophane",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 2,
+      "date": "2024-12-22",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2025-09-17",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "insulin"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "LISINOPRIL",
+    "display": "Lisinopril",
+    "first_seen": "2018-02-06",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2018-02-06",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Lisinopril 10 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Lisinopril",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D03",
+      "page": 1,
+      "date": "2018-07-22",
+      "document_date": "2018-07-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Lisinopril 10 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Lisinopril",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 2,
+      "date": "2024-12-22",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2025-09-17",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Lisinopril 10 mg 1-0-0",
+      "wording": "Tab. Lisinopril",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "ace_inhibitor"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "METFORMIN",
+    "display": "Metformin",
+    "first_seen": "2018-02-06",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2018-02-06",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Metformin 500 mg 1-0-1",
+      "wording": "Tab. Metformin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D03",
+      "page": 1,
+      "date": "2018-07-22",
+      "document_date": "2018-07-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "wording": "Tab. Metformin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D12",
+      "page": 1,
+      "date": "2022-02-10",
+      "document_date": "2022-02-10",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Metformin 500 mg - 1-0-1 - 30 days",
+      "wording": "Tab. Metformin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 2,
+      "date": "2024-12-22",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2025-09-17",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "biguanide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "SIMVASTATIN",
+    "display": "Simvastatin",
+    "first_seen": "2018-02-06",
+    "last_seen": "2025-09-17",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D01",
+      "page": 1,
+      "date": "2018-02-06",
+      "document_date": "2018-02-06",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Simvastatin 20 mg 0-0-1",
+      "wording": "Tab. Simvastatin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Simvastatin 20 mg -0-0-1 - 30 days",
+      "wording": "Tab. Simvastatin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D03",
+      "page": 1,
+      "date": "2018-07-22",
+      "document_date": "2018-07-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Simvastatin 20 mg - 0-0-1 - 30 days",
+      "wording": "Tab. Simvastatin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D06",
+      "page": 2,
+      "date": "2024-12-22",
+      "document_date": "2024-12-22",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Simvastatin 20 mg 0-0-1",
+      "wording": "Tab. Simvastatin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D13",
+      "page": 1,
+      "date": "2025-09-17",
+      "document_date": "2025-09-17",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Simvastatin 20 mg 0-0-1",
+      "wording": "Tab. Simvastatin",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "statin"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2025-09-21",
+    "last_seen": "2025-09-21",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D05",
+      "page": 1,
+      "date": "2025-09-21",
+      "document_date": "2025-09-21",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "95 g",
+      "wording": "L.DL dholesteral 95 g",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2025-09-21",
+      "value": "95",
+      "unit": "g",
+      "flag": null,
+      "doc_id": "CLX-P08-D05"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P08-D10",
+    "display": "MRI Brain",
+    "first_seen": "2021-07-03",
+    "last_seen": "2021-07-03",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D10",
+      "page": 1,
+      "date": "2021-07-03",
+      "document_date": "2021-07-03",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Examination: MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D10",
+      "page": 1,
+      "date": "2021-07-03",
+      "document_date": "2021-07-03",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D10",
+      "page": 1,
+      "date": "2021-07-03",
+      "document_date": "2021-07-03",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D10",
+      "page": 1,
+      "date": "2021-07-03",
+      "document_date": "2021-07-03",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D10",
+      "page": 1,
+      "date": "2021-07-03",
+      "document_date": "2021-07-03",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2021-07-03",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+     "No diffusion restriction on DWI.",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+     "No acute infarct."
+    ]
+   },
+   {
+    "key": "CLX-P08-D11",
+    "display": "MRI Brain",
+    "first_seen": "2021-07-03",
+    "last_seen": "2021-07-03",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D11",
+      "page": 1,
+      "date": "2021-07-03",
+      "document_date": "2021-07-03",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "MRI BRAIN COR SURVEY 03-JUL-2021",
+      "wording": "MRI BRAIN COR SURVEY 03-JUL-2021",
+      "verification": "exact"
+     }
+    ],
+    "date": "2021-07-03",
+    "findings": []
+   },
+   {
+    "key": "CLX-P08-D08",
+    "display": "MRI Lumbar Spine",
+    "first_seen": "2024-08-22",
+    "last_seen": "2024-08-22",
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D08",
+      "page": 1,
+      "date": "2024-08-22",
+      "document_date": "2024-08-22",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Examination: MRI - Lumbar Spine",
+      "wording": "MRI - Lumbar Spine",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D08",
+      "page": 1,
+      "date": "2024-08-22",
+      "document_date": "2024-08-22",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "L4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study.",
+      "wording": "L4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D08",
+      "page": 1,
+      "date": "2024-08-22",
+      "document_date": "2024-08-22",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "L5-S1 disc desiccation.",
+      "wording": "L5-S1 disc desiccation.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D08",
+      "page": 1,
+      "date": "2024-08-22",
+      "document_date": "2024-08-22",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Progressive L4-L5 disc bulge.",
+      "wording": "Progressive L4-L5 disc bulge.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D08",
+      "page": 1,
+      "date": "2024-08-22",
+      "document_date": "2024-08-22",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "No cord compression.",
+      "wording": "No cord compression.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-08-22",
+    "findings": [
+     "L4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study.",
+     "L5-S1 disc desiccation.",
+     "Progressive L4-L5 disc bulge.",
+     "No cord compression."
+    ]
+   },
+   {
+    "key": "CLX-P08-D09",
+    "display": "MRI Lumbar Spine",
+    "first_seen": "2024-08-22",
+    "last_seen": "2024-08-22",
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D09",
+      "page": 1,
+      "date": "2024-08-22",
+      "document_date": "2024-08-22",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "MRI LUMBAR SPINE 22-AUG-2024",
+      "wording": "MRI LUMBAR SPINE 22-AUG-2024",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-08-22",
+    "findings": []
+   },
+   {
+    "key": "CLX-P08-D07",
+    "display": "DIGITAL RADIOGRAPHY Chest",
+    "first_seen": "2025-11-16",
+    "last_seen": "2025-11-16",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D07",
+      "page": 1,
+      "date": "2025-11-16",
+      "document_date": "2025-11-16",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: Digital Radiography - Chest",
+      "wording": "Digital Radiography - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D07",
+      "page": 1,
+      "date": "2025-11-16",
+      "document_date": "2025-11-16",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Lung fields are clear.",
+      "wording": "Lung fields are clear.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D07",
+      "page": 1,
+      "date": "2025-11-16",
+      "document_date": "2025-11-16",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation or effusion.",
+      "wording": "No consolidation or effusion.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P08-D07",
+      "page": 1,
+      "date": "2025-11-16",
+      "document_date": "2025-11-16",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No radiological evidence of pneumonia.",
+      "wording": "No radiological evidence of pneumonia.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2025-11-16",
+    "findings": [
+     "Lung fields are clear.",
+     "No consolidation or effusion.",
+     "No radiological evidence of pneumonia."
+    ]
+   }
+  ],
+  "ruled_out_or_indications": [
+   {
+    "key": "pneumonia",
+    "display": "Pneumonia",
+    "first_seen": "2025-11-16",
+    "last_seen": "2025-11-16",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P08-D07",
+      "page": 1,
+      "date": "2025-11-16",
+      "document_date": "2025-11-16",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Rule out pneumonia.",
+      "wording": "pneumonia",
+      "verification": "exact"
+     }
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "discontinued_then_listed",
+   "severity": "high",
+   "title": "Amlodipine listed after it was stopped",
+   "detail": "Stopped on 2024-12-22 (Krishna Synthetic Multispeciality Clinic), later listed as a current medicine.",
+   "sources": [
+    {
+     "doc_id": "CLX-P08-D06",
+     "page": 2,
+     "date": "2024-12-22",
+     "document_date": "2024-12-22",
+     "hospital": "Krishna Synthetic Multispeciality Clinic",
+     "quote": "Tab. Amlodipine 5 mg - discontinued at discharge.",
+     "wording": "Tab. Amlodipine",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P08-D13",
+     "page": 1,
+     "date": "2025-09-17",
+     "document_date": "2025-09-17",
+     "hospital": "Krishna Synthetic Multispeciality Clinic",
+     "quote": "Tab. Amlodipine 5 mg 1-0-0",
+     "wording": "Tab. Amlodipine",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "missing_prior_study",
+   "severity": "medium",
+   "title": "Report compares with a study dated 2021-01-24 that is not in the record",
+   "detail": "Request the earlier study/report to verify the comparison.",
+   "sources": [
+    {
+     "doc_id": "CLX-P08-D08",
+     "page": 1,
+     "date": "2021-01-24",
+     "document_date": "2024-08-22",
+     "hospital": "Godavari Synthetic General Hospital",
+     "quote": "Comparison: Previous MRI dated 24/01/2021 (outside hospital).",
+     "wording": "Previous MRI dated 24/01/2021",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "unclear_entry",
+   "severity": "medium",
+   "title": "Unreadable entry: Tab. 5 mg",
+   "detail": "Part of this entry cannot be read; it was not guessed. Check the original.",
+   "sources": [
+    {
+     "doc_id": "CLX-P08-D12",
+     "page": 1,
+     "date": "2022-02-10",
+     "document_date": "2022-02-10",
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "Tab. 5 mg - 1-0-0 - 30 days",
+     "wording": "Tab. 5 mg",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P08-D05",
+     "page": 1,
+     "date": "2025-09-21",
+     "document_date": null,
+     "hospital": "Golconda Synthetic Diagnostics Laboratory",
+     "quote": "21-Sep-2025",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.769,
+    "min_chars": 800
+   }
+  }
+ ],
+ "unmapped": [
+  {
+   "doc_id": "CLX-P08-D12",
+   "page": 1,
+   "date": "2022-02-10",
+   "document_date": "2022-02-10",
+   "hospital": "Banjara Synthetic Hospital",
+   "quote": "Tab. 5 mg - 1-0-0 - 30 days",
+   "wording": "Tab. 5 mg",
+   "verification": "exact",
+   "fact_type": "medication"
+  }
+ ]
+}

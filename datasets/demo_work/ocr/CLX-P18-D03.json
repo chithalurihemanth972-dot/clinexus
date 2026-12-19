@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P18-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nMUSI SYNTHETIC HEART &ap; DIABETES CLINIC\n\nDILSUKHNAGAR, HYDERABAD (A.P./TELANGANA) PRESCRIPTION Patient: Madhavi Naidu Age/Sex: 59 / F Date of birth: 24.08.1958 Hospital No: MS-913179 Date: 03.06.2018 Consultant: Dr. P. Lavanya\n\nRx\n\n1. Tab. Amlodipine 5 mg - 1-0-0 - 30 days\n2. Tab. Simvastatin 20 mg - 0-0-1 - 30 days\n3. Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30 days\n\nSignațure:\n\nMRD - CERTIFIED COPY",
+   "confidence": {
+    "mean": 0.9738,
+    "min": 0.932,
+    "scored_items": 15
+   }
+  }
+ ]
+}

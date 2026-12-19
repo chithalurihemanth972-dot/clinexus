@@ -1,0 +1,35 @@
+{
+ "sheet_hash": "65848b5826e83562",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "The patient is a 47-year-old man, with 15 documents from 7 hospitals/centres covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1995 and prediabetes since 2021, with a past episode of sinusitis in Mar 2018.",
+   "cites": [
+    "C1",
+    "C2",
+    "H1"
+   ]
+  },
+  {
+   "text": "Documented allergies include eggs and penicillin V. Records show allergy records disagree: penicillin V vs NKDA.",
+   "cites": [
+    "A1",
+    "A2",
+    "X1"
+   ]
+  },
+  {
+   "text": "HbA1c changed from 7.8 % in Apr 2023 to 6.2 % in May 2025, with 4 results, and the latest is flagged H.",
+   "cites": [
+    "L1"
+   ]
+  }
+ ]
+}

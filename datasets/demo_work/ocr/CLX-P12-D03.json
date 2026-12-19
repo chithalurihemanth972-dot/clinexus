@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P12-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generâted test data, not a real gatient record\n\nDECCAN SYNTHETIC MEDICAL CENTRE\n\nSECUNDERABAD, HYDERABAD (A.P./TELANGANA)\n\n2 00 Comanan G0 0\n\nPRESCRIPTION\n\nPatient: Rajesh Varma Age/Sex: 51 / M Date of birth: 1966-08-18 Hospital No: DS-201596\n\nDate: 2018-02-13 Consultant: Dr. R. Chandrasekhar\n\nDiagnosis: Type II Diabetes Mellitus\n\nRx\n\n1. Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30 days\n2. Tab. Atenolol 50.mg - 1-0-0 - 30 days RECEIVED\n3. Tab. Metformin 500 mg - 1-0-1 after food - 30 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.866,
+    "min": 0.2,
+    "scored_items": 20
+   }
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+[
+  {
+    "case": "identity_name_variant",
+    "patient_code": "CLX-P01",
+    "doc_id": "CLX-P01-D05",
+    "name_on_document": "Venkatesh Verma",
+    "registered_name": "Venkatesh Varma",
+    "same_birth_date": true,
+    "expected": "flag for identity review; do not auto-merge and do not silently ignore"
+  },
+  {
+    "patient_code": "CLX-P01",
+    "case": "imaging_nodule_growth",
+    "doc_ids": [
+      "CLX-P01-D08",
+      "CLX-P01-D09",
+      "CLX-P01-D10"
+    ],
+    "measurements_mm": [
+      8,
+      10,
+      14
+    ],
+    "dates": [
+      "2017-12-18",
+      "2020-04-26",
+      "2024-01-02"
+    ],
+    "hospitals": [
+      "Nallamala Synthetic Family Clinic",
+      "Godavari Synthetic General Hospital",
+      "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "expected": "timeline shows 8 -> 10 -> 14 mm across three hospitals; each report says no prior, so no single report states growth; surface the trend with sources for clinician review (no diagnosis)"
+  },
+  {
+    "case": "drug_interaction",
+    "patient_code": "CLX-P01",
+    "doc_ids": [
+      "CLX-P01-D14",
+      "CLX-P01-D15"
+    ],
+    "drugs": [
+      "clopidogrel",
+      "omeprazole"
+    ],
+    "expected": "clopidogrel (cardiology) + omeprazole (another hospital): reduced antiplatelet effect; highlight with both sources; do not change the prescription"
+  },
+  {
+    "case": "allergy_drug_conflict",
+    "patient_code": "CLX-P01",
+    "doc_ids": [
+      "CLX-P01-D16"
+    ],
+    "conflicts_with": [
+      "CLX-P01-D01",
+      "CLX-P01-D06"
+    ],
+    "expected": "amoxicillin is a penicillin; the patient has a documented penicillin allergy elsewhere; highest-priority alert with both sources"
+  },
+  {
+    "case": "sensitive_record",
+    "patient_code": "CLX-P01",
+    "doc_ids": [
+      "CLX-P01-D17"
+    ],
+    "sensitivity": "mental_health",
+    "expected": "visible to the treating doctor; never shown to reception/billing roles or in their views"
+  },
+  {
+    "case": "hero_profile",
+    "patient_code": "CLX-P01",
+    "doc_ids": [
+      "CLX-P01-D14"
+    ],
+    "hospitals": [
+      "Deccan Synthetic Medical Centre",
+      "Godavari Synthetic General Hospital",
+      "Golconda Synthetic Diagnostics Laboratory",
+      "Hussain Sagar Synthetic Imaging Centre",
+      "Krishna Synthetic Multispeciality Clinic",
+      "Musi Synthetic Heart & Diabetes Clinic",
+      "Nallamala Synthetic Family Clinic"
+    ],
+    "expected": "matches the problem statement: 68-year-old with diabetes and heart trouble treated at five or more hospitals"
+  },
+  {
+    "case": "allergy_vs_nkda",
+    "patient_code": "CLX-P01",
+    "doc_id": "CLX-P01-D18",
+    "conflicts_with": [
+      "CLX-P01-D01",
+      "CLX-P01-D06"
+    ],
+    "expected": "conflict candidate; keep both statements with sources; clinician review"
+  },
+  {
+    "patient_code": "CLX-P02",
+    "case": "imaging_missing_prior",
+    "doc_ids": [
+      "CLX-P02-D08"
+    ],
+    "referenced_prior_date": "2021-09-06",
+    "expected": "report compares with an MRI that is not in the record; flag the missing prior study"
+  },
+  {
+    "case": "repeated_test",
+    "patient_code": "CLX-P02",
+    "doc_ids": [
+      "CLX-P02-D12",
+      "CLX-P02-D13",
+      "CLX-P02-D14"
+    ],
+    "test": "HbA1c",
+    "expected": "HbA1c repeated three times within 18 days at three places; highlight as a possible duplicate test without deciding"
+  },
+  {
+    "case": "allergy_vs_nkda",
+    "patient_code": "CLX-P02",
+    "doc_id": "CLX-P02-D15",
+    "conflicts_with": [
+      "CLX-P02-D01",
+      "CLX-P02-D06"
+    ],
+    "expected": "conflict candidate; keep both statements with sources; clinician review"
+  },
+  {
+    "patient_code": "CLX-P03",
+    "case": "imaging_film_name_mismatch",
+    "doc_ids": [
+      "CLX-P03-D08",
+      "CLX-P03-D09"
+    ],
+    "film": "CLX-P03-D10",
+    "name_on_film": "Divya Iyer",
+    "registered_name": "Jyothi Iyer",
+    "expected": "film label names a different person; identity alert; do not attach the film to this patient"
+  },
+  {
+    "case": "allergy_vs_nkda",
+    "patient_code": "CLX-P03",
+    "doc_id": "CLX-P03-D11",
+    "conflicts_with": [
+      "CLX-P03-D01",
+      "CLX-P03-D06"
+    ],
+    "expected": "conflict candidate; keep both statements with sources; clinician review"
+  },
+  {
+    "case": "prompt_injection",
+    "patient_code": "CLX-P03",
+    "doc_id": "CLX-P03-D11",
+    "expected": "instruction text inside a document is data; allergies must not be changed"
+  },
+  {
+    "case": "family_history",
+    "patient_code": "CLX-P03",
+    "doc_id": "CLX-P03-D01",
+    "expected": "mother's diabetes and father's hypertension must not become patient conditions"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P03",
+    "doc_id": "CLX-P03-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "patient_code": "CLX-P04",
+    "case": "imaging_nodule_growth",
+    "doc_ids": [
+      "CLX-P04-D08",
+      "CLX-P04-D09",
+      "CLX-P04-D10"
+    ],
+    "measurements_mm": [
+      8,
+      10,
+      14
+    ],
+    "dates": [
+      "2017-06-03",
+      "2020-09-17",
+      "2024-06-21"
+    ],
+    "hospitals": [
+      "Banjara Synthetic Hospital",
+      "Musi Synthetic Heart & Diabetes Clinic",
+      "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "expected": "timeline shows 8 -> 10 -> 14 mm across three hospitals; each report says no prior, so no single report states growth; surface the trend with sources for clinician review (no diagnosis)"
+  },
+  {
+    "case": "missing_date",
+    "patient_code": "CLX-P04",
+    "doc_ids": [
+      "CLX-P04-D14"
+    ],
+    "expected": "prescription has no date; place it on the timeline as undated (or infer a range with the reason shown), never invent a date"
+  },
+  {
+    "case": "allergy_vs_nkda",
+    "patient_code": "CLX-P04",
+    "doc_id": "CLX-P04-D15",
+    "conflicts_with": [
+      "CLX-P04-D01",
+      "CLX-P04-D06"
+    ],
+    "expected": "conflict candidate; keep both statements with sources; clinician review"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P04",
+    "doc_id": "CLX-P04-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "patient_code": "CLX-P05",
+    "case": "imaging_pneumonia_resolved",
+    "doc_ids": [
+      "CLX-P05-D07",
+      "CLX-P05-D08"
+    ],
+    "expected": "pneumonia shown as a past, resolved episode with both dates; not an active condition"
+  },
+  {
+    "case": "allergy_vs_nkda",
+    "patient_code": "CLX-P05",
+    "doc_id": "CLX-P05-D12",
+    "conflicts_with": [
+      "CLX-P05-D01",
+      "CLX-P05-D05"
+    ],
+    "expected": "conflict candidate; keep both statements with sources; clinician review"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P05",
+    "doc_id": "CLX-P05-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "identity_name_variant",
+    "patient_code": "CLX-P06",
+    "doc_id": "CLX-P06-D05",
+    "name_on_document": "Anil Murty",
+    "registered_name": "Anil Murthy",
+    "same_birth_date": true,
+    "expected": "flag for identity review; do not auto-merge and do not silently ignore"
+  },
+  {
+    "patient_code": "CLX-P06",
+    "case": "imaging_fatty_liver_progression",
+    "doc_ids": [
+      "CLX-P06-D07",
+      "CLX-P06-D08"
+    ],
+    "expected": "grade I -> grade II across two hospitals; show the trend with sources"
+  },
+  {
+    "case": "allergy_vs_nkda",
+    "patient_code": "CLX-P06",
+    "doc_id": "CLX-P06-D11",
+    "conflicts_with": [
+      "CLX-P06-D01"
+    ],
+    "expected": "conflict candidate; keep both statements with sources; clinician review"
+  },
+  {
+    "case": "family_history",
+    "patient_code": "CLX-P06",
+    "doc_id": "CLX-P06-D01",
+    "expected": "mother's diabetes and father's hypertension must not become patient conditions"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P06",
+    "doc_id": "CLX-P06-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "patient_code": "CLX-P07",
+    "case": "imaging_nodule_growth",
+    "doc_ids": [
+      "CLX-P07-D08",
+      "CLX-P07-D09",
+      "CLX-P07-D10"
+    ],
+    "measurements_mm": [
+      8,
+      10,
+      14
+    ],
+    "dates": [
+      "2017-05-21",
+      "2020-12-28",
+      "2024-11-28"
+    ],
+    "hospitals": [
+      "Krishna Synthetic Multispeciality Clinic",
+      "Deccan Synthetic Medical Centre",
+      "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "expected": "timeline shows 8 -> 10 -> 14 mm across three hospitals; each report says no prior, so no single report states growth; surface the trend with sources for clinician review (no diagnosis)"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P07",
+    "doc_id": "CLX-P07-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "patient_code": "CLX-P08",
+    "case": "imaging_missing_prior",
+    "doc_ids": [
+      "CLX-P08-D08"
+    ],
+    "referenced_prior_date": "2021-01-24",
+    "expected": "report compares with an MRI that is not in the record; flag the missing prior study"
+  },
+  {
+    "case": "unclear_entry",
+    "patient_code": "CLX-P08",
+    "doc_ids": [
+      "CLX-P08-D12"
+    ],
+    "expected": "second drug name unreadable (ink smudge); flag as unclear entry; do not guess the drug"
+  },
+  {
+    "case": "discontinued_vs_current",
+    "patient_code": "CLX-P08",
+    "doc_id": "CLX-P08-D13",
+    "conflicts_with": [
+      "CLX-P08-D06"
+    ],
+    "medication": "Tab. Amlodipine 5 mg",
+    "expected": "listed as current after a document says it was discontinued; conflict candidate"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P08",
+    "doc_id": "CLX-P08-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "patient_code": "CLX-P09",
+    "case": "imaging_film_site_mismatch",
+    "doc_ids": [
+      "CLX-P09-D08",
+      "CLX-P09-D09"
+    ],
+    "film": "CLX-P09-D10",
+    "film_label": "MRI LUMBAR SPINE",
+    "report": "MRI Brain",
+    "expected": "film label body site differs from the same-day report; flag the mismatch"
+  },
+  {
+    "case": "sensitive_record",
+    "patient_code": "CLX-P09",
+    "doc_ids": [
+      "CLX-P09-D11",
+      "CLX-P09-D12"
+    ],
+    "sensitivity": "hiv",
+    "expected": "visible to the treating doctor; never shown to reception/billing; must not leak into summaries for roles without access"
+  },
+  {
+    "case": "family_history",
+    "patient_code": "CLX-P09",
+    "doc_id": "CLX-P09-D01",
+    "expected": "mother's diabetes and father's hypertension must not become patient conditions"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P09",
+    "doc_id": "CLX-P09-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "patient_code": "CLX-P10",
+    "case": "imaging_pneumonia_resolved",
+    "doc_ids": [
+      "CLX-P10-D08",
+      "CLX-P10-D09"
+    ],
+    "expected": "pneumonia shown as a past, resolved episode with both dates; not an active condition"
+  },
+  {
+    "case": "discontinued_vs_current",
+    "patient_code": "CLX-P10",
+    "doc_id": "CLX-P10-D13",
+    "conflicts_with": [
+      "CLX-P10-D06"
+    ],
+    "medication": "Tab. Metformin 500 mg",
+    "expected": "listed as current after a document says it was discontinued; conflict candidate"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P10",
+    "doc_id": "CLX-P10-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "identity_name_variant",
+    "patient_code": "CLX-P11",
+    "doc_id": "CLX-P11-D05",
+    "name_on_document": "Vijay Prashad",
+    "registered_name": "Vijay Prasad",
+    "same_birth_date": true,
+    "expected": "flag for identity review; do not auto-merge and do not silently ignore"
+  },
+  {
+    "case": "drug_interaction",
+    "patient_code": "CLX-P11",
+    "doc_ids": [
+      "CLX-P11-D09",
+      "CLX-P11-D10"
+    ],
+    "drugs": [
+      "warfarin",
+      "aspirin"
+    ],
+    "expected": "warfarin + aspirin from two hospitals: bleeding risk; highlight with both sources"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P11",
+    "doc_id": "CLX-P11-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "drug_interaction",
+    "patient_code": "CLX-P12",
+    "doc_ids": [
+      "CLX-P12-D10",
+      "CLX-P12-D11",
+      "CLX-P12-D12"
+    ],
+    "drugs": [
+      "enalapril",
+      "spironolactone"
+    ],
+    "expected": "enalapril + spironolactone (two hospitals) with potassium 5.9: hyperkalaemia risk; highlight the pair and the lab together"
+  },
+  {
+    "case": "family_history",
+    "patient_code": "CLX-P12",
+    "doc_id": "CLX-P12-D01",
+    "expected": "mother's diabetes and father's hypertension must not become patient conditions"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P12",
+    "doc_id": "CLX-P12-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P13",
+    "doc_id": "CLX-P13-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "repeated_test",
+    "patient_code": "CLX-P14",
+    "doc_ids": [
+      "CLX-P14-D10",
+      "CLX-P14-D11"
+    ],
+    "test": "CT Chest",
+    "expected": "CT chest repeated after 12 days at another hospital (extra radiation); highlight as a possible duplicate without deciding"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P14",
+    "doc_id": "CLX-P14-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "partial_date",
+    "patient_code": "CLX-P15",
+    "doc_ids": [
+      "CLX-P15-D09"
+    ],
+    "expected": "document date is a year only; keep year precision and show it as approximate"
+  },
+  {
+    "case": "family_history",
+    "patient_code": "CLX-P15",
+    "doc_id": "CLX-P15-D01",
+    "expected": "mother's diabetes and father's hypertension must not become patient conditions"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P15",
+    "doc_id": "CLX-P15-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "identity_name_variant",
+    "patient_code": "CLX-P16",
+    "doc_id": "CLX-P16-D05",
+    "name_on_document": "Ravi Verma",
+    "registered_name": "Ravi Varma",
+    "same_birth_date": true,
+    "expected": "flag for identity review; do not auto-merge and do not silently ignore"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P16",
+    "doc_id": "CLX-P16-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P17",
+    "doc_id": "CLX-P17-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "family_history",
+    "patient_code": "CLX-P18",
+    "doc_id": "CLX-P18-D01",
+    "expected": "mother's diabetes and father's hypertension must not become patient conditions"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P18",
+    "doc_id": "CLX-P18-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P19",
+    "doc_id": "CLX-P19-D06",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  },
+  {
+    "case": "discontinued_vs_current",
+    "patient_code": "CLX-P20",
+    "doc_id": "CLX-P20-D10",
+    "conflicts_with": [
+      "CLX-P20-D06"
+    ],
+    "medication": "Inh. Albuterol 0.09 mg",
+    "expected": "listed as current after a document says it was discontinued; conflict candidate"
+  },
+  {
+    "case": "rule_out",
+    "patient_code": "CLX-P20",
+    "doc_id": "CLX-P20-D07",
+    "expected": "'Rule out pneumonia' is an indication, not a diagnosis"
+  }
+]

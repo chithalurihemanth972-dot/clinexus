@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P14-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n# LABORATORY REPORT\n\nPatient: Kavitha Iyer Age/Sex: 61 / F Date of birth: 01-Jun-1963 Hospital No: GS-842510 Date: 23-Jun-2024 Consultant: Dr. K. Srinivasa Rao Sample collected: 23-Jun-2024 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 2.4 | % | 4.0 - 5.6 | L |\n| Glucose (fasting) | 77.7 | mg/dL | 70 - 100 |  |\n| Total cholesterol | 161.9 | mg/dL | < 200 |  |\n| LDL cholesterol | 67.1 | mg/dL | < 100 |  |\n| HDL cholesterol | 74.7 | mg/dL | > 40 |  |\n| Triglycerides | 100.5 | mg/dL | < 150 |  |\n| eGFR | 81.2 | mL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9923,
+    "min": 0.957,
+    "scored_items": 44
+   }
+  }
+ ]
+}

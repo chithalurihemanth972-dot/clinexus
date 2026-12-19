@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P14-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Godavari Synthetic General Hospital\n\nKukatpally, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - CT CHEST\n\nPatient: Kavitha Iyer Age/Sex: 60 / F Date of birth: 01/06/1963 Hospital No: GS-631807 Date: 14/03/2024 Consultant: Dr. N. Deepthi Examination: CT - Chest Clinical indication: Breathlessness. Comparison: No prior imaging available for comparison.\n\nFindings: Lungs are clear. No consolidation. Impression: Normal CT chest. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9916,
+    "min": 0.978,
+    "scored_items": 16
+   }
+  }
+ ]
+}

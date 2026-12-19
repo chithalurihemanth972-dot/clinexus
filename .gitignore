@@ -1,0 +1,35 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.models/
+
+# node
+node_modules/
+frontend/dist/
+.vercel/
+
+# generated or downloaded, not source
+datasets/external/synthea_hf/
+datasets/fresh_work/
+datasets/demo_work/audit/
+datasets/demo_work/uploads/
+datasets/demo_work/reports/
+deploy/space/
+hf_space/
+frontend/vercel.json
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

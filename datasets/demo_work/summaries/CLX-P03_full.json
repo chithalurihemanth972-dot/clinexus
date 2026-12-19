@@ -1,0 +1,39 @@
+{
+ "sheet_hash": "ddf0676cb639a534",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "The patient is a 54-year-old woman based on 11 documents from 4 hospitals and centres spanning the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension first recorded 1988, prediabetes first recorded 2017, and asthma first recorded 2018, with a past episode of sepsis in Jul 2023.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "H1"
+   ]
+  },
+  {
+   "text": "Documented allergies include Aspirin, Latex, Mold, and Penicillin V, and records show the document names a different person and allergy records disagree.",
+   "cites": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "X1",
+    "X2"
+   ]
+  },
+  {
+   "text": "Test results show HbA1c changed from 6.3 in Jun 2018 to 6.0 in Aug 2025 with the latest result flagged H.",
+   "cites": [
+    "L1"
+   ]
+  }
+ ]
+}

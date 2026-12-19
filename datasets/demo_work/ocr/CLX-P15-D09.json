@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated tèst data, not a real patient record\n\n# GODAVARI SYNTHETIC GENERAL HOSPITAL\n\nKUKATPALLY, HYDERABAD (A.P./TELANGANA)\n\n—--—\\*--\\*-=\\*\\*-\\*-\\*\\*-\\*==2\\*\\*--\\*5\\*\\*3\\*--\\*\\*----\\*2C\\*--=2 S aun\n\n## OUTPATIENT CONSULTATION Patient: Madhavi Raju Age/Sex: 52 / F Date of birth: 23/12/1966 Hospital No: GS-128465\n\nDate: 2019 Consultant: Dr. K. Srinivasa Rao Known case of hypertension for 5 years. Advised salt restriction and walking.\n\nSignature:",
+   "confidence": {
+    "mean": 0.8795,
+    "min": 0.265,
+    "scored_items": 13
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P06-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nMusi Synthetic Heart & Diabetes Clinic\nDilsukhnagar, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Anil Murthy Age/Sex: 41 / M\nDate of birth: 26.09.1983 Hospital No: MS-365412\nDate: 28.07.2025 Consultant: Dr. V. Sowmya\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- Type 2 diabetes mellitus (since 2011)\n- Hypertension (since 2011)\n- Prediabetes (since 2012)\n- Neuropathy due to type 2 diabetes mellitus (since 2013)\n- Chronic obstructive bronchitis (since 2024)\nAllergies:\n- NKDA (no known drug allergies)\n- Shellfish (non-drug)\nCurrent medications:\n- Tab. Metformin 500 mg 1-0-1 after food\n- Tab. Amlodipine 2.5 mg 1-0-0\n- Inh. Fluticasone Propionate 0.25 mg 1-0-0\nVitals: BP 145/109 mmHg, BMI 29.4 kg/m2\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P06-D11  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

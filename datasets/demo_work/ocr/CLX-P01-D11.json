@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE VENKATESH VARMA 67Y/M ID HS-734884 CT CHEST 02-JAN-2024\n\n# OOO\n\nIm 2 Im 3\n\nIm 4 Im 5 Im 6\n\nIm 8\n\nIm 10 Im 11\n\nIm 9\n\nIm 12",
+   "confidence": {
+    "mean": 0.9082,
+    "min": 0.344,
+    "scored_items": 16
+   }
+  }
+ ]
+}

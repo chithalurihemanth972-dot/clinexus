@@ -1,0 +1,5923 @@
+[
+  {
+    "doc_id": "CLX-P01-D01",
+    "patient_code": "CLX-P01",
+    "doc_type": "consultation_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-02-05",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "c09df6c7762916f2e99d93438f6f3d5e8537e65c5eea12bcb113a5b4ed272aa8"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D02",
+    "patient_code": "CLX-P01",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2018-12-08",
+    "render": "worst_photo",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-10.1deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "8ae82da62de16aa51e04723244fa0408ebf1b9cdbf1861e64cd72bfdba385871"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D03",
+    "patient_code": "CLX-P01",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2019-12-14",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+3.7deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "db4b96641275638e8b3b475f4cffc51738151f42906ed326ffca8043c4ab0314"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D04",
+    "patient_code": "CLX-P01",
+    "doc_type": "lab_report",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2018-12-08",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-4.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D04.jpg",
+        "mime": "image/jpeg",
+        "sha256": "4042c0064e25214659698ddfc9751a9eb2cbc5e94fa4396981a9f170dbead1fd"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D05",
+    "patient_code": "CLX-P01",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-06-18",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "3c4996f51e9066c0377ad0686aeec43ecbf1afdcd3c537e81098bd1e1bed144a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D06",
+    "patient_code": "CLX-P01",
+    "doc_type": "discharge_summary",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2025-03-28",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "57449d12a29988c93c2b3150bc5d8c712872e75a2acdfbcdd29d8b224f74d7eb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D07",
+    "patient_code": "CLX-P01",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-03-28",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D07.png",
+        "mime": "image/png",
+        "sha256": "68359903662c48a3b38edb1cd6062e2df1b40982620b5b5b0d46f48d767a95cc"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D08",
+    "patient_code": "CLX-P01",
+    "doc_type": "radiology_report",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2017-12-18",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D08.pdf",
+        "mime": "application/pdf",
+        "sha256": "b6820407320f834bf7c55cf1d98778766835154a18777d20a618f960418e172a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D09",
+    "patient_code": "CLX-P01",
+    "doc_type": "radiology_report",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2020-04-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "62eb4db995204e46e28e0e9347b25772922d91ed5ca3fee47554c355e7e2ed1d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D10",
+    "patient_code": "CLX-P01",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-01-02",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D10.png",
+        "mime": "image/png",
+        "sha256": "d39251b5d5e0e05d0c1a0f7a8b4de165913f8dc75e0b18710d179f3a1d8472c2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D11",
+    "patient_code": "CLX-P01",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-01-02",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": "synthetic drawing",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D11.jpg",
+        "mime": "image/jpeg",
+        "sha256": "51275c8b78b9ca53889da733febdfd7a56c25b93023ad00403ad1224d669cf20"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D12",
+    "patient_code": "CLX-P01",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2021-02-07",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D12.png",
+        "mime": "image/png",
+        "sha256": "aae0cbb58d44999d793ce06394a7fb762d296b44c3f7e82b47bcdb8b4eea6cf3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D13",
+    "patient_code": "CLX-P01",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2021-02-07",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000001 (AX T2)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D13.png",
+        "mime": "image/png",
+        "sha256": "cf900f8eea92f0c6acb355d5133f35d4ca4617d01e43058912fe40c7a8d80dae"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D14",
+    "patient_code": "CLX-P01",
+    "doc_type": "discharge_summary",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2022-02-16",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D14.pdf",
+        "mime": "application/pdf",
+        "sha256": "99f3108c89fe8ca352ee7842d7645ec4868266a676a8c8f2cf277d34ad6ed8c3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D15",
+    "patient_code": "CLX-P01",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2022-07-16",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D15.png",
+        "mime": "image/png",
+        "sha256": "bca16442620e1b68d4701110ea7d79549af68180dfcd4fbfe667cfeb940f94f9"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D16",
+    "patient_code": "CLX-P01",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2024-09-05",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D16.png",
+        "mime": "image/png",
+        "sha256": "44f2aa646f908f0401d7de78fc8b3672f07b54873cc1a443afca4c50c05bcb86"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D17",
+    "patient_code": "CLX-P01",
+    "doc_type": "consultation_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2023-01-18",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-3.0deg"
+    ],
+    "sensitivity": "mental_health",
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D17.jpg",
+        "mime": "image/jpeg",
+        "sha256": "f9f1419a578ba96a962b2e702d8b2a459bee682ae3b80300f9c0b6d91f2c0b27"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P01-D18",
+    "patient_code": "CLX-P01",
+    "doc_type": "follow_up_note",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2025-01-11",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P01/CLX-P01-D18.pdf",
+        "mime": "application/pdf",
+        "sha256": "d83ffa53fa0753dd995b32e702e1f682f2b0f0a67750145241bbd003532e13d5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D01",
+    "patient_code": "CLX-P02",
+    "doc_type": "consultation_note",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-03-05",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+3.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "2cee6b2ad72db9a25a8be21521545b237afbc8ae9d959f0937f0f70601e7a6fc"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D02",
+    "patient_code": "CLX-P02",
+    "doc_type": "prescription",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-04-14",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+4.7deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "f530b210f3957cd07034f9522cf997e29fecc9bb924e5e2b335437dd2f7c07b8"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D03",
+    "patient_code": "CLX-P02",
+    "doc_type": "prescription",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2019-04-20",
+    "render": "worst_photo",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+14.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D03.jpg",
+        "mime": "image/jpeg",
+        "sha256": "1c7cbbbcf2e331193660053f4621998c1e53ad7df70ede4ec347dca42b3d8536"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D04",
+    "patient_code": "CLX-P02",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2020-04-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D04.png",
+        "mime": "image/png",
+        "sha256": "9c451d63e53ae2947fc80e02792f57c0b082f63f45e4736b4e65bee8f2b03118"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D05",
+    "patient_code": "CLX-P02",
+    "doc_type": "lab_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2025-05-24",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "83b859683b38cc68ef921a6d7d76af5103ba7a9d7411772aa84352305185cbc3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D06",
+    "patient_code": "CLX-P02",
+    "doc_type": "discharge_summary",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2025-06-30",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_-0.1deg",
+      "skew_-0.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "5072e05ff5861d6f93691bc0949c808a05c3562ad8262456eb69cfa46904d0ff"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D07",
+    "patient_code": "CLX-P02",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2019-07-15",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.8deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D07.pdf",
+        "mime": "application/pdf",
+        "sha256": "004a935ebceb571e9d8b71c6efdcfb6e05da70e2d0f96fdb48d38de439ddf972"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D08",
+    "patient_code": "CLX-P02",
+    "doc_type": "radiology_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2024-06-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "afcecad0b9496f9cd238c68507d5d06bf6c8f8f935fe8ab97e68f2809f3bb66c"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D09",
+    "patient_code": "CLX-P02",
+    "doc_type": "imaging_film",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2024-06-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": "synthetic drawing",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "45a4589a195ab4bc2ef536f5160b0e2ec73d6d2e4ca828abdbb8b0a1f9d48aef"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D10",
+    "patient_code": "CLX-P02",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2021-09-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D10.jpg",
+        "mime": "image/jpeg",
+        "sha256": "c0f958087862f6a407d27db534cbab30f6ed43dcff58506b395e1abc6c1211cc"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D11",
+    "patient_code": "CLX-P02",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2021-09-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000002 (COR SURVEY)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D11.jpg",
+        "mime": "image/jpeg",
+        "sha256": "b434ee69471c753363f63a1f8a7d4e69b7660d8bade0d998e6dbf4fda68c5da0"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D12",
+    "patient_code": "CLX-P02",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2023-04-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+1.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D12.jpg",
+        "mime": "image/jpeg",
+        "sha256": "619ca37ee952d90a037e42fd4914ac2002543962be123b24a0d45fc3b6a19f24"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D13",
+    "patient_code": "CLX-P02",
+    "doc_type": "lab_report",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2023-05-05",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D13.png",
+        "mime": "image/png",
+        "sha256": "821b5a0ad88776e0886ea180447fb15e7472f5a89763d944116fa575217b393e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D14",
+    "patient_code": "CLX-P02",
+    "doc_type": "lab_report",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2023-05-14",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D14.jpg",
+        "mime": "image/jpeg",
+        "sha256": "c7a9eff61a314253864cd0269ce1619be83fefdef8b7e41e71d2e15d04a63a45"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P02-D15",
+    "patient_code": "CLX-P02",
+    "doc_type": "follow_up_note",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2025-05-24",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P02/CLX-P02-D15.pdf",
+        "mime": "application/pdf",
+        "sha256": "26350bd0cce00b478c39d6c60329773b67a49c1007b34cbbd30420bca968ae10"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D01",
+    "patient_code": "CLX-P03",
+    "doc_type": "consultation_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-06-16",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+3.2deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "6954c01d9ac47b6029cbd5f7d3855fc9043339b617575d316cfb03ec31b914b6"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D02",
+    "patient_code": "CLX-P03",
+    "doc_type": "prescription",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-06-16",
+    "render": "worst_scan",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-13.7deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "9a2cf6c7aa4a359268a7d50d45333f271209c8869820d597a1edca84c1b7cbb2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D03",
+    "patient_code": "CLX-P03",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2018-06-16",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-2.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "12fe7889981c25bc212806ab697285453c9f945c4948a3b30fd698fad0e759df"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D04",
+    "patient_code": "CLX-P03",
+    "doc_type": "lab_report",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-06-16",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+4.3deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "4ce081b8715259757eab0931f95b3db2d5ac96c061b76290d63f6997b69efc71"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D05",
+    "patient_code": "CLX-P03",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-08-09",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "8cb0d8bfdc204c31d4be3fd8202d67e7336840a66a5ce8c1e7267a0419cfc7ee"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D06",
+    "patient_code": "CLX-P03",
+    "doc_type": "discharge_summary",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2023-07-19",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "4ef8936cc4829e03aff493a4c6f9b4a4243c04e4bd04ea9da80f51f3158e64eb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D07",
+    "patient_code": "CLX-P03",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2023-07-01",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-3.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "5789e757aa6b1b09dc1621c6d0448b9431146a571e7b285905cf8f3c6355037e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D08",
+    "patient_code": "CLX-P03",
+    "doc_type": "radiology_report",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2019-08-26",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-2.8deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "078e0f34a6da236a5e920bcc4b061de457e1dd1cdadb7b1504b85c7a4aed4c1f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D09",
+    "patient_code": "CLX-P03",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-03-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "9ce7f260fb46432614e6a19a731401a9753ceb6520f1f41cd1c49d622b55b8be"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D10",
+    "patient_code": "CLX-P03",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-03-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000003 (SAG T1)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D10.png",
+        "mime": "image/png",
+        "sha256": "19a0854292e6dd2ba6c62b30567c1cd1f874ae261a2a259cc841c84c08b6c56b"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P03-D11",
+    "patient_code": "CLX-P03",
+    "doc_type": "follow_up_note",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2025-03-15",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P03/CLX-P03-D11.pdf",
+        "mime": "application/pdf",
+        "sha256": "76e1079f20ff75ca4291eb00a016f01d27e29dcfac4d13497d99b389e7508ccc"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D01",
+    "patient_code": "CLX-P04",
+    "doc_type": "consultation_note",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-02-02",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "76a3b7553888f8c29bfea0e73a08d9a0574c4381c5018751f3048b3b5110b6e7"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D02",
+    "patient_code": "CLX-P04",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-12-19",
+    "render": "worst_scan",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-9.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "565b938e1e5f76541a037b9b1fdcd89fb374c9c07917469637e7b9db5b4d1f8b"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D03",
+    "patient_code": "CLX-P04",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2019-12-25",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-3.3deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D03.jpg",
+        "mime": "image/jpeg",
+        "sha256": "6512603af35990e5e612b671cb9e54f707c4925115a7bcc67ee518f366a6a042"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D04",
+    "patient_code": "CLX-P04",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2019-12-25",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+2.7deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D04.jpg",
+        "mime": "image/jpeg",
+        "sha256": "49a59276fbe169cb2942c213601274e594b035290bad5d29a9bb84a54d28082a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D05",
+    "patient_code": "CLX-P04",
+    "doc_type": "lab_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2025-11-18",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "a300744f1c690b4d6346b2ea5b550d1df2f17371a3924c1590669c6d14e7d67d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D06",
+    "patient_code": "CLX-P04",
+    "doc_type": "discharge_summary",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2025-11-19",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "1e953b4e1c799d2933960ef0f035d05771fbddc82391da087df16d7ed1c8f75d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D07",
+    "patient_code": "CLX-P04",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-11-18",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-3.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "457f02c18e846d2b8121ce46f5d9bbea789610d85f801d1adcdca981ea5792ff"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D08",
+    "patient_code": "CLX-P04",
+    "doc_type": "radiology_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2017-06-03",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-4.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D08.pdf",
+        "mime": "application/pdf",
+        "sha256": "48ca4415d8f0f0a4ea802c3e3976b33b125f002e58322912c1d48bb54c006c22"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D09",
+    "patient_code": "CLX-P04",
+    "doc_type": "radiology_report",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2020-09-17",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "fdf8a13a9ae98b33d3839d4b42be2084533d8b0f483b9f6b051651f959ee610d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D10",
+    "patient_code": "CLX-P04",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-06-21",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+1.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D10.png",
+        "mime": "image/png",
+        "sha256": "2488fb8d17de28a4afef14fa418ad061edf46ce8bd4fa2c5a150fff09e22de1c"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D11",
+    "patient_code": "CLX-P04",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-06-21",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": "synthetic drawing",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D11.png",
+        "mime": "image/png",
+        "sha256": "cd00cc17719662138c4fbba47daec44e9d995d150d20172553593f1448cff4cb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D12",
+    "patient_code": "CLX-P04",
+    "doc_type": "radiology_report",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2021-05-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D12.png",
+        "mime": "image/png",
+        "sha256": "13417b4d341d41c30a0fc9e62b83b706c231bdcf8f50b1cc6758fc79e5a561f2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D13",
+    "patient_code": "CLX-P04",
+    "doc_type": "imaging_film",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2021-05-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000004 (AX FLAIR)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D13.jpg",
+        "mime": "image/jpeg",
+        "sha256": "2f4ff6c38d1d75705d6f884f6bdfb33803b024fa728e7ec3a3879f53d917a8bd"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D14",
+    "patient_code": "CLX-P04",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2021-10-23",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D14.png",
+        "mime": "image/png",
+        "sha256": "93ef45f3c279166eabffa3e22a8a4404b0d83aa391cb1d2152417d7b7c0f38af"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P04-D15",
+    "patient_code": "CLX-P04",
+    "doc_type": "follow_up_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2025-01-22",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P04/CLX-P04-D15.pdf",
+        "mime": "application/pdf",
+        "sha256": "cd332cc384fb0f5249144b81130bd2194854b5d6862f61d088b4e5f38ec255fc"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D01",
+    "patient_code": "CLX-P05",
+    "doc_type": "consultation_note",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-01-20",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+4.2deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "ec29fa271a2ec3f39c6fae07c0d17ed9be60288f1c1d9ae58a94f03aec88eccf"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D02",
+    "patient_code": "CLX-P05",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-01-20",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "c58b69a9ce780533b538c205dff8f510675341bdc44775b4900756c49e3bcfa3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D03",
+    "patient_code": "CLX-P05",
+    "doc_type": "prescription",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-12-08",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-4.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D03.jpg",
+        "mime": "image/jpeg",
+        "sha256": "ce03dcdaee4051d1fcb36c92badf572ddde85936587b4b0379507c062b2b81d5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D04",
+    "patient_code": "CLX-P05",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-03-01",
+    "render": "worst_photo",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+11.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D04.jpg",
+        "mime": "image/jpeg",
+        "sha256": "9829c06785a3a1eef9821a4365817f727021d40cb4de2041a62c1239c56f5e42"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D05",
+    "patient_code": "CLX-P05",
+    "doc_type": "discharge_summary",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2024-04-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+1.8deg",
+      "tilt_+2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D05_p1.jpg",
+        "mime": "image/jpeg",
+        "sha256": "b55c3e1f54848d64d4dea4c05280154ff89456dfd08855c8c8f272152371df6c"
+      },
+      {
+        "path": "patients/CLX-P05/CLX-P05-D05_p2.jpg",
+        "mime": "image/jpeg",
+        "sha256": "32b185506f80b7610074b71d0a99ceb9d59052687964c328a01a69b407d4f17a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D06",
+    "patient_code": "CLX-P05",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-04-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+1.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D06.jpg",
+        "mime": "image/jpeg",
+        "sha256": "6ccbcddaea49309b4ea3a17d83c517c2bf91a87ec7524e31f1f37c43d6353079"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D07",
+    "patient_code": "CLX-P05",
+    "doc_type": "radiology_report",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2022-02-27",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "df8bfc14e766092961feac5e7f02a545c04ae46e2794b81fbf5b3cc676138f86"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D08",
+    "patient_code": "CLX-P05",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2022-04-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+1.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D08.png",
+        "mime": "image/png",
+        "sha256": "143850328de0d2597e3645cff192f5b4c11bc7d6947af60f9bee505983aa12f1"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D09",
+    "patient_code": "CLX-P05",
+    "doc_type": "imaging_film",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2022-02-27",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": "synthetic drawing",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D09.png",
+        "mime": "image/png",
+        "sha256": "6aec5142c385b11c9650b1dd3ff70f176f36d1272f3d93e3ead51e7cc56a6b54"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D10",
+    "patient_code": "CLX-P05",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-10-19",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D10.png",
+        "mime": "image/png",
+        "sha256": "a86760cb854e8240edbaffdf207498eddcb2d2a270f05c2877bab642ede6862c"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D11",
+    "patient_code": "CLX-P05",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-10-19",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+1.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000005 (AX DWI)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D11.jpg",
+        "mime": "image/jpeg",
+        "sha256": "3715767812e08d1f712131945c523f7db290ce7c0a463029dd782f1bbc43e388"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P05-D12",
+    "patient_code": "CLX-P05",
+    "doc_type": "follow_up_note",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2025-11-15",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P05/CLX-P05-D12.pdf",
+        "mime": "application/pdf",
+        "sha256": "a059ca41de536c1ef73407e63519fc7a4c74f29e75c3e1d62d21e1fad1d8da3e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D01",
+    "patient_code": "CLX-P06",
+    "doc_type": "consultation_note",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-01-08",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+2.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "9b405880b388f5873509652201b72422a96dbf596873854d1928e84ed5468f3a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D02",
+    "patient_code": "CLX-P06",
+    "doc_type": "prescription",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-01-08",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+2.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "69bbe212daf5ce323b5faca0a907691dc53f208dc34ec38939c24ba0d8f8de4c"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D03",
+    "patient_code": "CLX-P06",
+    "doc_type": "prescription",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2019-01-14",
+    "render": "worst_scan",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-12.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "9b8084696bca8083c1854633aa125f8efb1521a3bc93c27805c05e48b8b9ea0f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D04",
+    "patient_code": "CLX-P06",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2018-01-08",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "959d9ac9de9f4bbf2cda3c0c2be651d56821194690b34174ae1173c93d9aba96"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D05",
+    "patient_code": "CLX-P06",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-07-28",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "deb22654ebc885b641748634709af57eaeaa006f9906d0bb5ee5e2b450f346f0"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D06",
+    "patient_code": "CLX-P06",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-07-21",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D06.png",
+        "mime": "image/png",
+        "sha256": "24fb0101e7ca9f933b5ce91b51296bdb455e68bcf173bbd4a193838412a55acf"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D07",
+    "patient_code": "CLX-P06",
+    "doc_type": "radiology_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-01-11",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+3.7deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "61e8701d01cdda81d0f72e0c2a6e389ea6e4fbedeaa41953d2d4ea0e62e36ce0"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D08",
+    "patient_code": "CLX-P06",
+    "doc_type": "radiology_report",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2024-05-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+3.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D08.png",
+        "mime": "image/png",
+        "sha256": "0b2afe4deeeff3159da029ef214bba06cb4db7e1124860d1737b59d77d82b9fb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D09",
+    "patient_code": "CLX-P06",
+    "doc_type": "radiology_report",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2019-03-19",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+2.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D09.pdf",
+        "mime": "application/pdf",
+        "sha256": "caf8e8e70afb4b6284f40d684bd93ac30b37fe9d17146becf64543ffbfdda79b"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D10",
+    "patient_code": "CLX-P06",
+    "doc_type": "imaging_film",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2019-03-19",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000006 (COR T2)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D10.jpg",
+        "mime": "image/jpeg",
+        "sha256": "18767dc3c6eeeac7cff14b551e762701ec8edb07a142a58c3517d622bf1b60fa"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P06-D11",
+    "patient_code": "CLX-P06",
+    "doc_type": "follow_up_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2025-07-28",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P06/CLX-P06-D11.pdf",
+        "mime": "application/pdf",
+        "sha256": "853c94493253bad0f869d7772ee7aa4dfcf5e8c761723efe08c940ca76ee5aff"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D01",
+    "patient_code": "CLX-P07",
+    "doc_type": "consultation_note",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-03-04",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+4.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "2b6dec0121089311569d66459aebb18bea357a50e41b7348b202473605437b9e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D02",
+    "patient_code": "CLX-P07",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-03-04",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+2.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "092dafcadd0939e22c3e35cbf3cee30c31ae4620d7fc3621965e37eeda0aaf3a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D03",
+    "patient_code": "CLX-P07",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-04-15",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+3.1deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D03.jpg",
+        "mime": "image/jpeg",
+        "sha256": "94c5e6d3bed1b0372799fe2d2686c91d9dc9ad6f912b9d28b4050fdc0447caac"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D04",
+    "patient_code": "CLX-P07",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-06-17",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+3.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D04.png",
+        "mime": "image/png",
+        "sha256": "575b48a8d351c55c6a9d968981266fb5dd645eedec2b88b172421e399e50c302"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D05",
+    "patient_code": "CLX-P07",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-05-18",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D05.png",
+        "mime": "image/png",
+        "sha256": "52a51dbd4f7d7e4f35699ca5491bfaa473c4fab54b74fbf65537e4e608ab41eb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D06",
+    "patient_code": "CLX-P07",
+    "doc_type": "discharge_summary",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2025-03-31",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.9deg",
+      "skew_-1.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "e816f5e71df9a8a7125fe5de2e4cfea5213aa478baed3d06afdc575f778e1d30"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D07",
+    "patient_code": "CLX-P07",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-05-11",
+    "render": "worst_photo",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+11.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "92d7fb26f88810dbc38b1596226c6cbd9f7cdf2a6cf394f294be1b27ccf3838b"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D08",
+    "patient_code": "CLX-P07",
+    "doc_type": "radiology_report",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2017-05-21",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D08.pdf",
+        "mime": "application/pdf",
+        "sha256": "20edb5fbf6d547055ca28e486257f46ebcfbb7602a0cc19e48036406d25c8fc4"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D09",
+    "patient_code": "CLX-P07",
+    "doc_type": "radiology_report",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2020-12-28",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+3.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D09.png",
+        "mime": "image/png",
+        "sha256": "ef2661c95417901c51c5cfe3b64cb1ef9065d60f1e5a7e0bf696285cb6c7be20"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D10",
+    "patient_code": "CLX-P07",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-11-28",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D10.png",
+        "mime": "image/png",
+        "sha256": "247f576179da2834b740e0323216e92221de3b482454cbcc9c9979591a0f349c"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D11",
+    "patient_code": "CLX-P07",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-11-28",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": "synthetic drawing",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D11.png",
+        "mime": "image/png",
+        "sha256": "183b5cb0b50175a9bfa8472f6fff5812632b6aa56acae72e57293d80efda0afb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D12",
+    "patient_code": "CLX-P07",
+    "doc_type": "radiology_report",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2024-10-09",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D12.png",
+        "mime": "image/png",
+        "sha256": "b66563a0c00e7f18cf9ad5a6e3143c52c2438341cba010bf4b27467e190e247d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D13",
+    "patient_code": "CLX-P07",
+    "doc_type": "imaging_film",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2024-10-09",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+1.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000001 (AX T2)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D13.jpg",
+        "mime": "image/jpeg",
+        "sha256": "6e9ba84a10b7f21f58805af37ffeaaa9f0c46e52fb6cadacd5a4b578bf204e95"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P07-D14",
+    "patient_code": "CLX-P07",
+    "doc_type": "follow_up_note",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2025-05-18",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P07/CLX-P07-D14.pdf",
+        "mime": "application/pdf",
+        "sha256": "6b069adcc0e6c6307611f3e71a78416d8da5eacce4193c030c1d69d798c4f6a1"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D01",
+    "patient_code": "CLX-P08",
+    "doc_type": "consultation_note",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2018-02-06",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+4.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "afbb2fd0ba6a9829aefa2a075133413ac84a607e1e4176b291c809e7644609d4"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D02",
+    "patient_code": "CLX-P08",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2018-03-04",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-4.2deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "65babef0b73090e7eabbf1de57e097cf68ab3b6ccac242dc1c804418e5f24f48"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D03",
+    "patient_code": "CLX-P08",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-07-22",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_-0.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "1b3c1afc637de422ef55a1ab64338e165eafee3ed8d129a914e46c1210a9750b"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D04",
+    "patient_code": "CLX-P08",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2018-03-04",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-3.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D04.jpg",
+        "mime": "image/jpeg",
+        "sha256": "c9b2c2d4c93b8eeb36a716eafe0ca3e3e76fc267a9224ad4f7da9ab4e16faec7"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D05",
+    "patient_code": "CLX-P08",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-09-21",
+    "render": "worst_scan",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+12.1deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "f3bc3dbe65b998a27728f05d41d1ba595a77986adb5e2b517373fa210ea5e8be"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D06",
+    "patient_code": "CLX-P08",
+    "doc_type": "discharge_summary",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2024-12-22",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.2deg",
+      "skew_+0.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "dedf1ecdf8073e0e4151d215b4d9ca01ab6918075d18213d78e86d26780fb448"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D07",
+    "patient_code": "CLX-P08",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-11-16",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-3.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "72b8efd4b84f92acd2105a9400728d53ab812de1bc581410a6adb462d3e52e65"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D08",
+    "patient_code": "CLX-P08",
+    "doc_type": "radiology_report",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2024-08-22",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+1.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D08.png",
+        "mime": "image/png",
+        "sha256": "f607de1c48e31b28abb43558ad7c0530925a06a7b6cdff85090c6dc100e4f1d2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D09",
+    "patient_code": "CLX-P08",
+    "doc_type": "imaging_film",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2024-08-22",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": "synthetic drawing",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "982508762adc107b4a8f147664710542abe3b7c7ff3c7a468699fa698ff1f519"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D10",
+    "patient_code": "CLX-P08",
+    "doc_type": "radiology_report",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2021-07-03",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D10.png",
+        "mime": "image/png",
+        "sha256": "35c7065f33110fe38b30afc1ffb17003ac14a5cf1bc3124d28f67efba15f059e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D11",
+    "patient_code": "CLX-P08",
+    "doc_type": "imaging_film",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2021-07-03",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000002 (COR SURVEY)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D11.png",
+        "mime": "image/png",
+        "sha256": "c9a349d9cb540d473fe194fedcd4e10661437f380a38a745b4007c070cd98443"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D12",
+    "patient_code": "CLX-P08",
+    "doc_type": "prescription",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2022-02-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D12.png",
+        "mime": "image/png",
+        "sha256": "e98669356d2042e92859a36f4b1c32186ab1814d05e83c09965559fa917b4172"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P08-D13",
+    "patient_code": "CLX-P08",
+    "doc_type": "follow_up_note",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2025-09-17",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P08/CLX-P08-D13.pdf",
+        "mime": "application/pdf",
+        "sha256": "8bf1d61897814a3cddf711daf07c99468f8c04684c7a168b1f8018c2b49d2715"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D01",
+    "patient_code": "CLX-P09",
+    "doc_type": "consultation_note",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-01-21",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+3.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "57e9acc3b33cf3161453bac6bf24ce99a29b67d94d9c8b4cae15504d8f7efed5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D02",
+    "patient_code": "CLX-P09",
+    "doc_type": "prescription",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2018-01-21",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-2.7deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "acafd58aaf47caff5e64bdcc20fa84252fb313199b9a0cbe4a3280fd987fab3f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D03",
+    "patient_code": "CLX-P09",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-01-28",
+    "render": "worst_scan",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-9.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "a15f9d434cc105f353cff1d40f5b755758d4af6119eed49598d67fb6b862b0ae"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D04",
+    "patient_code": "CLX-P09",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-06-03",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D04.jpg",
+        "mime": "image/jpeg",
+        "sha256": "2089a048a33f0a6186f49708e28ea7a62f440eee508f20fc20cbef3598e9ee6d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D05",
+    "patient_code": "CLX-P09",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-04-06",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "35434c7109e1f69b409e893c690a1050226f80ba9832e156f4ea25bb3a6edb89"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D06",
+    "patient_code": "CLX-P09",
+    "doc_type": "discharge_summary",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2022-10-16",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+1.6deg",
+      "tilt_-2.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D06_p1.png",
+        "mime": "image/png",
+        "sha256": "b512fe81fd2eb2d1ee36d3df8b4702d8ccc908c51b93d328558681ebc0a182ab"
+      },
+      {
+        "path": "patients/CLX-P09/CLX-P09-D06_p2.png",
+        "mime": "image/png",
+        "sha256": "e3c65ba56b9c1046dcb09168474daebb4fafb7eab459c0dfbd1a97557ab89271"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D07",
+    "patient_code": "CLX-P09",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-03-30",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D07.png",
+        "mime": "image/png",
+        "sha256": "4283ba9d1601675799f6bf847ccad9d5a50c022cbdf311bee54535950646978e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D08",
+    "patient_code": "CLX-P09",
+    "doc_type": "radiology_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2019-03-14",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "049992f851fe5f843efb5e3da4b81e78cf165e2bdb54216f6b54d9ee1b84d60a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D09",
+    "patient_code": "CLX-P09",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-02-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D09.png",
+        "mime": "image/png",
+        "sha256": "0a16761546b13391952d0a66b3350b3526663f3d47a283c59ff021f01a04efee"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D10",
+    "patient_code": "CLX-P09",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-02-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000003 (SAG T1)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D10.png",
+        "mime": "image/png",
+        "sha256": "2c984bf82f2c6b36a575e8c534ebd54935ac576f792e0485170e6bd3c0ed4f47"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D11",
+    "patient_code": "CLX-P09",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2021-04-19",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+1.8deg"
+    ],
+    "sensitivity": "hiv",
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D11.png",
+        "mime": "image/png",
+        "sha256": "caa3f261a2caaf2ebcaee655c7c47274992e1cb5805084023cbfd9b93c0ea597"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D12",
+    "patient_code": "CLX-P09",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2021-05-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-3.1deg"
+    ],
+    "sensitivity": "hiv",
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D12.jpg",
+        "mime": "image/jpeg",
+        "sha256": "80fa6b71c71ae6b9a29a26e79d6e9797e1b504cc3cfcfbacd3b449bf2bc8d987"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P09-D13",
+    "patient_code": "CLX-P09",
+    "doc_type": "follow_up_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2025-04-06",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P09/CLX-P09-D13.pdf",
+        "mime": "application/pdf",
+        "sha256": "b915531c618ab8f2e4f3cb2e48b83a5c0bf02301ab3ab61ef9e1323f10c84e0d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D01",
+    "patient_code": "CLX-P10",
+    "doc_type": "consultation_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-07-10",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+2.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "a556ab5e66331887b168ebebf5be287c36baf626090f2edda620db4ed24993d9"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D02",
+    "patient_code": "CLX-P10",
+    "doc_type": "prescription",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-07-10",
+    "render": "worst_scan",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-7.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "a5506d052d4485a194d1643754d3e90148cd8c1f40258e70ba7c5410f0511397"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D03",
+    "patient_code": "CLX-P10",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2018-07-17",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-2.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "8b2a1c0a8b5fc934732541a0c0ab0affea16c932d4a39cc403cf61145972027d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D04",
+    "patient_code": "CLX-P10",
+    "doc_type": "lab_report",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2024-07-17",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "b04950feb6380e9a5c7fd8d6e06d231103247be97391ef48ae7f6a6b6a73b946"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D05",
+    "patient_code": "CLX-P10",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-02-26",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "9eff26ae0859638c239cea5d5280782106c38c590d527e4d8db31477cd09e0b6"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D06",
+    "patient_code": "CLX-P10",
+    "doc_type": "discharge_summary",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2024-08-21",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.6deg",
+      "tilt_-2.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D06_p1.jpg",
+        "mime": "image/jpeg",
+        "sha256": "0dd74a26c9d0f90b69976e869542dd16a2e010977d72c0c86a16afb3528d3ab6"
+      },
+      {
+        "path": "patients/CLX-P10/CLX-P10-D06_p2.jpg",
+        "mime": "image/jpeg",
+        "sha256": "aed5d4916329c4a08fec5b1494acddebb602f47f3d2b469428fcedd342f4f338"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D07",
+    "patient_code": "CLX-P10",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-05-20",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "14eab300ee068aaabea28a5c368482af4397aaa0413fe59ee9b2c675324073ce"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D08",
+    "patient_code": "CLX-P10",
+    "doc_type": "radiology_report",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2022-06-27",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+1.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D08.png",
+        "mime": "image/png",
+        "sha256": "dde187a2824cdffad276e5e6e2c69e3a27c2cffbe7ba8ab10923eb240484ba57"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D09",
+    "patient_code": "CLX-P10",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2022-08-08",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D09.png",
+        "mime": "image/png",
+        "sha256": "862a9d30978784f4ec2ad662086d39f765495a0ac091236a7a1abf6f8dab24c4"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D10",
+    "patient_code": "CLX-P10",
+    "doc_type": "imaging_film",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2022-06-27",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": "synthetic drawing",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D10.jpg",
+        "mime": "image/jpeg",
+        "sha256": "2bbc84706479bde01313c7a63be765f94222ccd27457802c14e1cd02214a645a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D11",
+    "patient_code": "CLX-P10",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2023-02-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-3.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D11.jpg",
+        "mime": "image/jpeg",
+        "sha256": "bd2546816cc8e3bb5f62f5d52082b498bc93ac19ace5dc573cb4dcd6fdb3d98a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D12",
+    "patient_code": "CLX-P10",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2023-02-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000004 (AX FLAIR)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D12.png",
+        "mime": "image/png",
+        "sha256": "3fbe95805c63e57e259f6ce12c7cc8416d9e3c554882b6d99ee1ae6383a10b78"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P10-D13",
+    "patient_code": "CLX-P10",
+    "doc_type": "follow_up_note",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2025-03-21",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P10/CLX-P10-D13.pdf",
+        "mime": "application/pdf",
+        "sha256": "a6714b1487d905f831793fc1f1a2206562ab78c76639e4f07be8d09bbe530a9e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D01",
+    "patient_code": "CLX-P11",
+    "doc_type": "consultation_note",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-01-25",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "82e96bbb5eadbe65f519ff21d756f8b3c81c6abf4ca2fb2f5e122da8327ed511"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D02",
+    "patient_code": "CLX-P11",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-01-25",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-2.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "890c71743432a89cba8ee2f5e45b84df5d6ccfc20bb47bb3d5e2882caf6ca102"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D03",
+    "patient_code": "CLX-P11",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-02-22",
+    "render": "worst_scan",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-10.8deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "185f648e6fd13148f135eecd873928e78e791ec4307ac4c1ab96b7307d5c09e3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D04",
+    "patient_code": "CLX-P11",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-07-19",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_-0.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "f50da7801106a353c3db0eb92aaf4ee902c16cf091ec99dbf3ed5b43b523a23a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D05",
+    "patient_code": "CLX-P11",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-05-15",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "476c8292564c98453a1d3eca74ff941b77f76586e10f7ba0c0ec3f73e42939fb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D06",
+    "patient_code": "CLX-P11",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-01-17",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D06.png",
+        "mime": "image/png",
+        "sha256": "ab87f094452f728840f6533249ee673fa3e321e62a0f7be7b980101a002c5f0c"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D07",
+    "patient_code": "CLX-P11",
+    "doc_type": "radiology_report",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2023-12-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D07.png",
+        "mime": "image/png",
+        "sha256": "3ca16cc5c49d0b41f7f0bacb42581ff344314d8ef0ce899757f07eee03466fdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D08",
+    "patient_code": "CLX-P11",
+    "doc_type": "imaging_film",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2023-12-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000005 (AX DWI)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "5107a1d40cfaa65c4d7e495c9e10658e9ef221ff4ee2d022b6036f03a1798c52"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D09",
+    "patient_code": "CLX-P11",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2023-01-13",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "bdb17035dc59a1581757b3c8874a4e4d5e007ed2a4500e454d3f208048052d83"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D10",
+    "patient_code": "CLX-P11",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2023-03-14",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D10.jpg",
+        "mime": "image/jpeg",
+        "sha256": "e8d6c3870fe6a6491e4ef8648bfe0b2a91a74cab0af9dccb188cbe09ec90dd70"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P11-D11",
+    "patient_code": "CLX-P11",
+    "doc_type": "follow_up_note",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2025-05-01",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P11/CLX-P11-D11.pdf",
+        "mime": "application/pdf",
+        "sha256": "96a4aeb33372aee29c16a18add8bc57dc1c415356702b5ca86c22591e1067b74"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D01",
+    "patient_code": "CLX-P12",
+    "doc_type": "consultation_note",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-01-09",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "d81d9a0ada32137ff178a5906a46b6eae0a856a4af728bd90aa7bb5e3d830024"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D02",
+    "patient_code": "CLX-P12",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-01-09",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+2.8deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "1aa11986ae394ad0cbd09a7c35522dc28e0ec9472a030cfe8731d328642c3e1f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D03",
+    "patient_code": "CLX-P12",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-02-13",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+4.8deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D03.jpg",
+        "mime": "image/jpeg",
+        "sha256": "0c90d68e9a88a737b749fb9c2ad11bff81e4bc341e18a115b4c066c273c6df59"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D04",
+    "patient_code": "CLX-P12",
+    "doc_type": "lab_report",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2024-06-05",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D04.png",
+        "mime": "image/png",
+        "sha256": "699cac7cd7185abfdaca718b4116f0be15da4a002ea58ffe6fd4c5da7a23a6d5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D05",
+    "patient_code": "CLX-P12",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-03-25",
+    "render": "worst_scan",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-12.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "5471835043785459403b3770471a3ec43e9b18298c82a74d1d57ca1da2e5f6c1"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D06",
+    "patient_code": "CLX-P12",
+    "doc_type": "discharge_summary",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2025-03-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.5deg",
+      "tilt_+3.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D06_p1.jpg",
+        "mime": "image/jpeg",
+        "sha256": "570e01cfb8328f4881186d01e2907e472417cbe0b74b65c40ae802d11721f607"
+      },
+      {
+        "path": "patients/CLX-P12/CLX-P12-D06_p2.jpg",
+        "mime": "image/jpeg",
+        "sha256": "fc209f083e9af3403fe6f00c0ca359821e121b596d5c4ae719b614d63365230f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D07",
+    "patient_code": "CLX-P12",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-05-06",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "ff391253537c89db2f847b93a30b354306efc05dcbcc8a84190e332f8d0c7c18"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D08",
+    "patient_code": "CLX-P12",
+    "doc_type": "radiology_report",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2022-08-23",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "3a965065a40b7738e0f771c4e8cacddad29e2106bc5832c82f87f2ea00c0c4a1"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D09",
+    "patient_code": "CLX-P12",
+    "doc_type": "imaging_film",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2022-08-23",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000006 (COR T2)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D09.png",
+        "mime": "image/png",
+        "sha256": "49c1352bdf7a8bba63695b5a713c1fde5e70f0373b717dd7616d71775765a1d6"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D10",
+    "patient_code": "CLX-P12",
+    "doc_type": "prescription",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2023-02-28",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+3.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D10.png",
+        "mime": "image/png",
+        "sha256": "dc83287e6c8b0b56ddb9fdaf08ccab939e7eab197da7c76c5980ea3ce8dd38f5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D11",
+    "patient_code": "CLX-P12",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2023-04-14",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D11.jpg",
+        "mime": "image/jpeg",
+        "sha256": "99a155d36583a1b583ad8dc46e50b14ad58c9d688940ae2e898e86aa19b1d6da"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D12",
+    "patient_code": "CLX-P12",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2023-05-14",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D12.jpg",
+        "mime": "image/jpeg",
+        "sha256": "054c7c5f32f0179b5ea61adaafa49e540702a5e20536c2b5ac5213bb104209fd"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P12-D13",
+    "patient_code": "CLX-P12",
+    "doc_type": "follow_up_note",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2024-05-22",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P12/CLX-P12-D13.pdf",
+        "mime": "application/pdf",
+        "sha256": "433368df799fcc6adf2b80a52e214f850dc849744762ed6b9a9a42021504b220"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D01",
+    "patient_code": "CLX-P13",
+    "doc_type": "consultation_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-02-12",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "9abd2e859635999f41fefaf8093902acf69aa4c8bb60422e9a90b65164fd2199"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D02",
+    "patient_code": "CLX-P13",
+    "doc_type": "prescription",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-02-12",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+3.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "2d6d4ca46a18e877fcede787e446f721fc2e1836d280601184cbd5186ac943e3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D03",
+    "patient_code": "CLX-P13",
+    "doc_type": "prescription",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-02-12",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "4ff1e8dd1fcedda1f3d1704973e566c28c87639c5b8c231247b0e6d9edff328e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D04",
+    "patient_code": "CLX-P13",
+    "doc_type": "lab_report",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2024-06-11",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "1e5024077c1014fb7911c3793f5dad7947e3e492f5baa2900ce702b9c3213f09"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D05",
+    "patient_code": "CLX-P13",
+    "doc_type": "lab_report",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2025-03-04",
+    "render": "worst_photo",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+10.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "c31f569cfb878f6f2bd2d69d9d3b1790af346682f92365e696d8c2ade6bfdcd3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D06",
+    "patient_code": "CLX-P13",
+    "doc_type": "discharge_summary",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2021-02-28",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "aa9cc54d6907e7af3c5e0a3bf51ec400ab7e6364286d8ee7cf9c05035e6d800f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D07",
+    "patient_code": "CLX-P13",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-05-05",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D07.jpg",
+        "mime": "image/jpeg",
+        "sha256": "dd2178f6d8ddec66b5952ad89ce6fe94b9c41b02ae6e8016fe5c0a78cdc382fc"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D08",
+    "patient_code": "CLX-P13",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2022-12-11",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "b3695da8d903c12c07dc0451d2b8ca4480ac9496b536a2d90bba6c7f30af017e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D09",
+    "patient_code": "CLX-P13",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2022-12-11",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+3.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000001 (AX T2)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D09.png",
+        "mime": "image/png",
+        "sha256": "5eb6a6eddc714169ef5c99e8f5d65fcea6e505962721d2fb19ca4a70d09d3451"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P13-D10",
+    "patient_code": "CLX-P13",
+    "doc_type": "follow_up_note",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2025-05-05",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P13/CLX-P13-D10.pdf",
+        "mime": "application/pdf",
+        "sha256": "44dba25e24e33db63083131dd972570e975a5c138d96cadee782489df6d31cee"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D01",
+    "patient_code": "CLX-P14",
+    "doc_type": "consultation_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-04-28",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+3.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "0639bb8934b566dc1b349f3e1327ce2142dba7d23e7878cd62b8961559bc8c64"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D02",
+    "patient_code": "CLX-P14",
+    "doc_type": "prescription",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-04-28",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "b101cd037012a1f977df0982c42773c3fa0743a872ec445322c21070f1f2e92e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D03",
+    "patient_code": "CLX-P14",
+    "doc_type": "prescription",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2018-11-24",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+2.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "b426ae997311797f5496a40b84407eb930739cc5cd1f7a1f82f25d88f90ff0c9"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D04",
+    "patient_code": "CLX-P14",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-06-23",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D04.png",
+        "mime": "image/png",
+        "sha256": "30b79e4a0d24b56d3f4544c9fbff1d43ca808172938d7c6c87d07f783e0a0650"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D05",
+    "patient_code": "CLX-P14",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-05-24",
+    "render": "worst_photo",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+14.2deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "750e3b7d77eb882428c6d900f2d6cfd77578f9fae1cfb5ec8ca6f8295ed3cba3"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D06",
+    "patient_code": "CLX-P14",
+    "doc_type": "discharge_summary",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2025-03-24",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.1deg",
+      "tilt_+2.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D06_p1.jpg",
+        "mime": "image/jpeg",
+        "sha256": "7809cd9d5f0ee7e9f0e23057cb6f7c1c91d3bf98d1bbeb1fa836e5ebdffc7e53"
+      },
+      {
+        "path": "patients/CLX-P14/CLX-P14-D06_p2.jpg",
+        "mime": "image/jpeg",
+        "sha256": "43bf2a419ecf6bbc632a18f7eb614e985c6351076205652399fcabe9b71d7098"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D07",
+    "patient_code": "CLX-P14",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-03-07",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.6deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D07.png",
+        "mime": "image/png",
+        "sha256": "71e5e3273ae1c2733016198def4f8c6b10defb57e0ab3b224005ae121d983260"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D08",
+    "patient_code": "CLX-P14",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-05-03",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D08.png",
+        "mime": "image/png",
+        "sha256": "55e9a191a8aa3016da2f4b19bab43200c82cfd41bf606ddd07d7821cb6e231b6"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D09",
+    "patient_code": "CLX-P14",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-05-03",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000002 (COR SURVEY)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "d6dfd6175198e1426bd43cc7776013975940c3f5252150f3270dd3bba4e51624"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D10",
+    "patient_code": "CLX-P14",
+    "doc_type": "radiology_report",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2024-03-14",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D10.jpg",
+        "mime": "image/jpeg",
+        "sha256": "eac1f4cd89a73ec84fd8a42d3aeff1c77a2518e5187e5dc3491cc188ab733cbb"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D11",
+    "patient_code": "CLX-P14",
+    "doc_type": "radiology_report",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2024-03-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D11.png",
+        "mime": "image/png",
+        "sha256": "3a407470171e79eec758aa932ac460e1aed292677d532b422a557145ab661761"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P14-D12",
+    "patient_code": "CLX-P14",
+    "doc_type": "follow_up_note",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2025-01-19",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P14/CLX-P14-D12.pdf",
+        "mime": "application/pdf",
+        "sha256": "832b5350aab278bd7c03bd19a3e9d8286abdf85c941416550fab2ef0e7039a94"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D01",
+    "patient_code": "CLX-P15",
+    "doc_type": "consultation_note",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-01-26",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+5.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "7ba90de6200e03aaa6755fa1a8bad281fb0c8046359c0ed82140e7640756a69d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D02",
+    "patient_code": "CLX-P15",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-01-26",
+    "render": "worst_photo",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-9.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "8f33f785239e78f84fa322ba74c3230bcf61a9a8574745bf0a8cebd98d6753a8"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D03",
+    "patient_code": "CLX-P15",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-03-30",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+4.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D03.jpg",
+        "mime": "image/jpeg",
+        "sha256": "5ab6600953043130cd50ff50bb1e87fb2c2a9ca0a38eed450fb506079f6fb7bf"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D04",
+    "patient_code": "CLX-P15",
+    "doc_type": "lab_report",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2024-06-29",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D04.jpg",
+        "mime": "image/jpeg",
+        "sha256": "14320b323a1299094f3d656ba1a5ea51b6fec0f328ec3abbcc9eb0fee06d7f5f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D05",
+    "patient_code": "CLX-P15",
+    "doc_type": "lab_report",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2025-02-01",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "0569b38fb554de85bd88fe38341859df8d173c05b27c0649e1970cbb46f7aea2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D06",
+    "patient_code": "CLX-P15",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-05-23",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D06.jpg",
+        "mime": "image/jpeg",
+        "sha256": "a452a39268df2bfbf7dfc8c1b267f08bf9f07dd8df284ddf9d0e924062f21e36"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D07",
+    "patient_code": "CLX-P15",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2020-04-19",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D07.png",
+        "mime": "image/png",
+        "sha256": "7681fb49d08193dee202ff3a36388170e34073abb785fdeb92705f8071244b4d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D08",
+    "patient_code": "CLX-P15",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2020-04-19",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-3.0deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000003 (SAG T1)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "a8e1b840ec5d6a19ac71f59595bad78a0ad9cb01c6325733fc12cd785c6b2632"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D09",
+    "patient_code": "CLX-P15",
+    "doc_type": "consultation_note",
+    "hospital": "Godavari Synthetic General Hospital",
+    "document_date": "2019-10-24",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+4.8deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D09.jpg",
+        "mime": "image/jpeg",
+        "sha256": "fce6619507660af3aae8937a4ec134c73c0557bcf87122c20409da4a720a5152"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P15-D10",
+    "patient_code": "CLX-P15",
+    "doc_type": "follow_up_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2025-03-12",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P15/CLX-P15-D10.png",
+        "mime": "image/png",
+        "sha256": "87bedd86c3a11a68fc26d16a9761be85c231d13c156f15edd878d17a9bcbb80e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D01",
+    "patient_code": "CLX-P16",
+    "doc_type": "consultation_note",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-04-17",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-3.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D01.jpg",
+        "mime": "image/jpeg",
+        "sha256": "1bf85b3edb7cba04ab48d6b757b01f2d6ff41399c553424c76ddd130a85c90ae"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D02",
+    "patient_code": "CLX-P16",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-04-17",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+2.7deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "627661bd4f39995c4563427daf1a4de5295935799bf26dcd4f58ff670094b9e8"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D03",
+    "patient_code": "CLX-P16",
+    "doc_type": "prescription",
+    "hospital": "Krishna Synthetic Multispeciality Clinic",
+    "document_date": "2018-05-15",
+    "render": "worst_scan",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+11.2deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "3bb7bbeded4695255a9072587e579670e0eaa811998565ee6c8cbd19dc114cb5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D04",
+    "patient_code": "CLX-P16",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-07-10",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "a732b6a502d693c464703049dcb817d5373b526f723b8fda36391a1a791c6f2d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D05",
+    "patient_code": "CLX-P16",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-05-06",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "8bea96b5eaa09c0d1bf9534ac9291146398136b609c5c55a89d33b9008073a79"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D06",
+    "patient_code": "CLX-P16",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-03-11",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D06.png",
+        "mime": "image/png",
+        "sha256": "1e6668eb94b96e20445953d952f44a9e67fe901ec2c9fe78f00797730d5179d5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D07",
+    "patient_code": "CLX-P16",
+    "doc_type": "radiology_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2020-02-03",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D07.png",
+        "mime": "image/png",
+        "sha256": "48822f8193cc904641dfba2b0711f41693a70d126fdedaf11ef397c789fd9073"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D08",
+    "patient_code": "CLX-P16",
+    "doc_type": "imaging_film",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2020-02-03",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-2.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000004 (AX FLAIR)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "0b9c6167789b280a3850fd43020673f2d57ba859b2b50af6832bc853372a1a8f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P16-D09",
+    "patient_code": "CLX-P16",
+    "doc_type": "follow_up_note",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2024-08-07",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P16/CLX-P16-D09.pdf",
+        "mime": "application/pdf",
+        "sha256": "bed0e7d9d39ff69ac680ab784f73dca782209d9231eeecbcf926ab6ef9b718d6"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D01",
+    "patient_code": "CLX-P17",
+    "doc_type": "consultation_note",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-06-18",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-2.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "62dc00f9faff7dc1374b83e4502d172b52421ee3350d1c4f0f0b3c38df4da9fa"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D02",
+    "patient_code": "CLX-P17",
+    "doc_type": "prescription",
+    "hospital": "Deccan Synthetic Medical Centre",
+    "document_date": "2018-06-18",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+3.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "d86332404681219560f41629e9ccd68c7d66697a95b9f4f545d141c60476e392"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D03",
+    "patient_code": "CLX-P17",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-12-06",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "d1264c805efa3b9a928280697343232a4144783358c15bf6e2959c03c83e35b5"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D04",
+    "patient_code": "CLX-P17",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-07-05",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "73e06426169f66f2c0864d31e1bb7d07675d99c5bb43e7b09c1d0e2d668c51f8"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D05",
+    "patient_code": "CLX-P17",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-01-10",
+    "render": "worst_photo",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-12.3deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "388558f6db9a10d56d8742b72d9355aec472b7dd14cb587bb4dd621205358da8"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D06",
+    "patient_code": "CLX-P17",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-01-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.1deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D06.jpg",
+        "mime": "image/jpeg",
+        "sha256": "1fffc4407db611fea0235ca51334e5af2c768455c9007a7002493a49e68564e2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D07",
+    "patient_code": "CLX-P17",
+    "doc_type": "radiology_report",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2023-10-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-3.3deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D07.png",
+        "mime": "image/png",
+        "sha256": "786cbf6104d6cc0d50bf0e6a923de4cc5f16976f2f84a9f5a83ab931ff8a9377"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D08",
+    "patient_code": "CLX-P17",
+    "doc_type": "imaging_film",
+    "hospital": "Banjara Synthetic Hospital",
+    "document_date": "2023-10-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000005 (AX DWI)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D08.png",
+        "mime": "image/png",
+        "sha256": "350f885a886874b3466b6b98ee0452d4c9155b6d5584c3e8d044a57f0dfa65f9"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P17-D09",
+    "patient_code": "CLX-P17",
+    "doc_type": "follow_up_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2025-01-10",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P17/CLX-P17-D09.pdf",
+        "mime": "application/pdf",
+        "sha256": "3661be1d2003cf96a6a5df596cdd04bd6d947bef4fc22b499edd06cb0fb66398"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D01",
+    "patient_code": "CLX-P18",
+    "doc_type": "consultation_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-04-01",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+2.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "e6473e83f59920d6a361400fb842bcc71ab4d53e0b91838f885b7331f4012383"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D02",
+    "patient_code": "CLX-P18",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-04-01",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D02.pdf",
+        "mime": "application/pdf",
+        "sha256": "e8c2f4d61dda3c7fce02aec059915b39df128c57c27f58dc28878be2c4977c43"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D03",
+    "patient_code": "CLX-P18",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-06-03",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_+3.1deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D03.jpg",
+        "mime": "image/jpeg",
+        "sha256": "a1b04a4ed9ff232fd974d396778ec56ce6e0c627e8d502006fa24b2105e04b9a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D04",
+    "patient_code": "CLX-P18",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-07-01",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "027cfbdd96cebe38cdfaef5f153228fb902097ec48263349fa90de16b511033d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D05",
+    "patient_code": "CLX-P18",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-04-27",
+    "render": "worst_photo",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+11.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D05.jpg",
+        "mime": "image/jpeg",
+        "sha256": "52f858a340edbe312de364ff8810880caf397edfd1d747ef147bf228710dca40"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D06",
+    "patient_code": "CLX-P18",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-05-25",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.8deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D06.png",
+        "mime": "image/png",
+        "sha256": "bafaab0beebe6a30e43e1f90d528ebe42c97eddc0537368b0bee7e09e28cff6e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D07",
+    "patient_code": "CLX-P18",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2019-07-11",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_-3.0deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D07.pdf",
+        "mime": "application/pdf",
+        "sha256": "de3170702e86116237bb66db713b9b6ae764e7161e4d48a4dc7ff13cade2801a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D08",
+    "patient_code": "CLX-P18",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2019-07-11",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000006 (COR T2)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D08.png",
+        "mime": "image/png",
+        "sha256": "d96bebb751a369815667b68d7c0618d3203f5c248362bd3982afabf2c198b4e4"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P18-D09",
+    "patient_code": "CLX-P18",
+    "doc_type": "follow_up_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2024-07-15",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P18/CLX-P18-D09.pdf",
+        "mime": "application/pdf",
+        "sha256": "1e13cabb287257c71f2acbf3ef72ceca383e998bfcedf48bdbc76f59a896907f"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D01",
+    "patient_code": "CLX-P19",
+    "doc_type": "consultation_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-11-09",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+2.4deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "14653dd12d138091ca2ed6c48bb11ba1eb30190e420504e9e6eaa55ebdacf193"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D02",
+    "patient_code": "CLX-P19",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-11-09",
+    "render": "worst_photo",
+    "style": "old",
+    "effects": [
+      "78dpi",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "jpeg_q38",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_+10.6deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "b7f9ab78d893b6f4c3bb160bd3fec6b452b25a37d50daf1828cdcf169e9adf98"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D03",
+    "patient_code": "CLX-P19",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2019-11-15",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "9c09d6f31deb262c92f4cb51617791206d2a371ed37f5a9187bae6edb38604f2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D04",
+    "patient_code": "CLX-P19",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-07-27",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_-1.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D04.jpg",
+        "mime": "image/jpeg",
+        "sha256": "f4a22bb53aa4c6ed9af3bea893c62bf5e4f692db7e1c6abe2972f383f9aed2f9"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D05",
+    "patient_code": "CLX-P19",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2024-12-14",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D05.pdf",
+        "mime": "application/pdf",
+        "sha256": "d6678e2169a1410451ac70963237be9ae0b7bae750c984701d2619c18c81b9b0"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D06",
+    "patient_code": "CLX-P19",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-02-15",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+3.2deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D06.jpg",
+        "mime": "image/jpeg",
+        "sha256": "8d1fdcb160523df59046bfbc6921a386cd34aca88b332ca924d8a58dfbf0f248"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D07",
+    "patient_code": "CLX-P19",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2021-11-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.4deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D07.png",
+        "mime": "image/png",
+        "sha256": "0c05c08114406fa56fedb67b70378f8dd8b3332c0ba41c1902d621ef12e47214"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D08",
+    "patient_code": "CLX-P19",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2021-11-10",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "jpeg_q72",
+      "tilt_+2.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000001 (AX T2)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D08.jpg",
+        "mime": "image/jpeg",
+        "sha256": "b84f89be128153fb57427616024e52698c1e003926518dba53558d2da5801bfc"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P19-D09",
+    "patient_code": "CLX-P19",
+    "doc_type": "follow_up_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2025-02-26",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P19/CLX-P19-D09.pdf",
+        "mime": "application/pdf",
+        "sha256": "065053d2e9ed3393e6f42f0e71c8526a0447b3de683c8cf09450ee57fd8f0e1a"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D01",
+    "patient_code": "CLX-P20",
+    "doc_type": "consultation_note",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-04-16",
+    "render": "old_scan",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "punch_holes",
+      "skew_+3.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D01.pdf",
+        "mime": "application/pdf",
+        "sha256": "8928ab8aefe09da8a7f766b3ca88443d4044bd0f3a01cb9626901e69d5e5ba57"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D02",
+    "patient_code": "CLX-P20",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2018-04-16",
+    "render": "old_photo",
+    "style": "old",
+    "effects": [
+      "110dpi",
+      "blur",
+      "fold_lines",
+      "jpeg_q55",
+      "punch_holes",
+      "skew_-3.9deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "yellowed_paper"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D02.jpg",
+        "mime": "image/jpeg",
+        "sha256": "448ec75d3b26e1e005b8d45f7bb3ec812c2e114b76ececdf58c8a488e57e364c"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D03",
+    "patient_code": "CLX-P20",
+    "doc_type": "prescription",
+    "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+    "document_date": "2019-04-22",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D03.pdf",
+        "mime": "application/pdf",
+        "sha256": "7567a7ba6d18a12fe7a274b7a8a2dc5b69141bd65df4539fe7d9ba78632d174e"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D04",
+    "patient_code": "CLX-P20",
+    "doc_type": "lab_report",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2024-06-04",
+    "render": "worst_scan",
+    "style": "modern",
+    "effects": [
+      "78dpi",
+      "aged_paper",
+      "double_photocopy",
+      "fold_lines",
+      "heavy_blur",
+      "photocopy_edges",
+      "punch_holes",
+      "skew_total_-10.5deg",
+      "speckle",
+      "stain",
+      "stamp_over_text",
+      "toner_noise"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D04.pdf",
+        "mime": "application/pdf",
+        "sha256": "6a410813baf84fc5810cb2eabb329be86074c59ba670c776d0f4ac8696e49490"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D05",
+    "patient_code": "CLX-P20",
+    "doc_type": "lab_report",
+    "hospital": "Golconda Synthetic Diagnostics Laboratory",
+    "document_date": "2025-05-26",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D05.png",
+        "mime": "image/png",
+        "sha256": "6ff0b67673250e86f48e75cb03033eceda55109152aa604a51647f8f9afa086b"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D06",
+    "patient_code": "CLX-P20",
+    "doc_type": "discharge_summary",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2025-03-17",
+    "render": "digital",
+    "style": "modern",
+    "effects": [],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 2,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D06.pdf",
+        "mime": "application/pdf",
+        "sha256": "3dbadfb57c4fd0e8ae91ebcbaaa23d5d63cfd00829de3d2d45eb9966c134f31d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D07",
+    "patient_code": "CLX-P20",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2025-05-12",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-1.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D07.png",
+        "mime": "image/png",
+        "sha256": "684ce5b1d6f03a2de1a1e42f52a718bb3bdc4d4681cb13ff9606d08b0f85930d"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D08",
+    "patient_code": "CLX-P20",
+    "doc_type": "radiology_report",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-04-01",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_+2.7deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D08.png",
+        "mime": "image/png",
+        "sha256": "a33ae1d08f8c48a6725700ac211228d1aebd1f9cd4a4744f98010a80cfc4e7c2"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D09",
+    "patient_code": "CLX-P20",
+    "doc_type": "imaging_film",
+    "hospital": "Hussain Sagar Synthetic Imaging Centre",
+    "document_date": "2024-04-01",
+    "render": "photo",
+    "style": "modern",
+    "effects": [
+      "tilt_-2.5deg"
+    ],
+    "sensitivity": null,
+    "image_source": "Kaggle lavishalakhmani/mri-dataset (Apache-2.0), real de-identified images, series SE000002 (COR SURVEY)",
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D09.png",
+        "mime": "image/png",
+        "sha256": "b04e94faa89568c20bba3bfa59e11f11937ef71d903cab15fad73793f3bfd441"
+      }
+    ]
+  },
+  {
+    "doc_id": "CLX-P20-D10",
+    "patient_code": "CLX-P20",
+    "doc_type": "follow_up_note",
+    "hospital": "Nallamala Synthetic Family Clinic",
+    "document_date": "2025-05-19",
+    "render": "scanned",
+    "style": "modern",
+    "effects": [
+      "skew_+0.9deg"
+    ],
+    "sensitivity": null,
+    "image_source": null,
+    "pages": 1,
+    "files": [
+      {
+        "path": "patients/CLX-P20/CLX-P20-D10.pdf",
+        "mime": "application/pdf",
+        "sha256": "3bd65f0ed1519c828370992033caa842161f49f3a624ba13ed0bdf6d7fa7ef16"
+      }
+    ]
+  }
+]

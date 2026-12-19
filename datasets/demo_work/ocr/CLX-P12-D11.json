@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P12-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\nPRESCRIPTION\n\nPatient: Rajesh Varma Age/Sex: 56 / M Date of birth: 15 Aug 1966 Hospital No: KS-915430 Date: 14 Apr 2023 Consultant: Dr. P. Lavanya\n\nDiagnosis: Heart failure with fluid overload\n\n1. Tab. Spironolactone 25 mg - 1-0-0 - 30 days Signature:",
+   "confidence": {
+    "mean": 0.9906,
+    "min": 0.959,
+    "scored_items": 11
+   }
+  }
+ ]
+}

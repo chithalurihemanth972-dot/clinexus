@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P09-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n# LABORATORY REPORT - CONFIDENTIAL\n\nPatient: Rajesh Kumar Age/Sex: 61 / M Date of birth: 11-Oct-1959 Hospital No: GS-154423 Date: 19-Apr-2021 Consultant: Dr. V. Sowmya HIV-1/2 antibody (ELISA): Reactive Confirmed by Western blot. Result communicated to the treating physician only.\n\nSignature:",
+   "confidence": {
+    "mean": 0.9937,
+    "min": 0.976,
+    "scored_items": 11
+   }
+  }
+ ]
+}

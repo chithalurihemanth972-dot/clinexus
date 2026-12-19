@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nKRISHNA SYNTHETIC MULTISPECIALITY CLINIC\n\nAMEERPET, RYDERABAD (A.P./TELANGANA)\n\nwsduen\n\n# OUTPATIENT CONSULTATION Patient: Kiran Reddy Age/Sex: 45 /-M Date of birth: 07 Aug 1972 Hospital No: KS-487675\n\nDate: 04 Mar 2018 Consultant: Dr. M. Harsha Vardhan Reason for visit: Routine review and medication check. Past medical history:\n\nHypertension (since 1990)\n\n- Prediabetes (since 1995)\n- Type 2 diabetes mellítus (since 2000)\n\nDiabetic retinopathy associated with type II diabetes mellitus (since 2006)\n\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2008\n\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2008) Neuropathy due to type 2 diabetes mellitus (since 2009)\n- Proliferative diabetic retinopathy due to type II diabetes mellitus (since\n\n2015\n\nNo history of asthma or COPD.\n\nAllergies:\n\nNKDA (no known drug allergies) Current medications:\n\n-Hydrochlorothiazide 12.5 mg 1-0-0\n\nTab. Metformin 500 mg 1-0-1 after food MEDICAL RECORDS - COPY\n\nPlan:\n\nContinue current treatment. Review with repor Iths",
+   "confidence": {
+    "mean": 0.9548,
+    "min": 0.27,
+    "scored_items": 32
+   }
+  }
+ ]
+}

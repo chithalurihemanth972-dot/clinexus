@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## NALLAMALA SYNTHETIC FAMILY CLINIC\n\nUPPAL, HYDERABAD (A.P./TELANGANA)\n\n1 2 9\n\nRADIOLOGY REPORT - CT CHEST Patient: Venkatesh Varma Age/Sex: 61 / M Date of birth: 28/07/56 Hospital No: NS-690986 Date: 18/12/17 Consultant: Dr. S. Fathima Examination: CT - Chest Clinical indication: Chronic cough. Smoker. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nA 8 mm solid nodule is seen in the right upper lobe. No mediastinal lymphadenopathy. No pleural effusion.\n\nImpression:\n\nSolitary right upper lobe pulmonary nodule. Clinical correlation and follow-up advised.\n\nReported by: Consultant Radiologist (synthetic)\n\n# MEDICAL RECORDS - COPY",
+   "confidence": {
+    "mean": 0.9594,
+    "min": 0.433,
+    "scored_items": 20
+   }
+  }
+ ]
+}

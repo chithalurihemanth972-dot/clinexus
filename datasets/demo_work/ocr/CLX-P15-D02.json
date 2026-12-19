@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "Coc ceht Jaд т ты, n nae\n\nKRISHNA SYNTHRTIC MULTISPECIALITY CLINIC\n\nАдсзекі, Утнавка 18-2 Г7рАа\n\nIaiguw\n\nPRESCRIPTION Patient: Medarl Saju Agm/Qos: 51 J 8 Cate of Aiețho 23 Dac 15e6 Sodpital Mo: ME-913956 Datay 26 Jap 2918 Comauitkon: Dk. P. Lavanya Diagonsia: Type 1 diabetas malliine\n\n3. 18j, Inmulip Kuhan İpophane unita ar direciad (onite per chabt)\n\nhay\\*\n\n2. Tab. hmlodipine 5 my - 1-0-0 30 daya\n\nDUPLICATE COPY\n\ndogatore: par\n\nAmit pa50 a ptalc Aas demat knn Sukny Aparte Cly",
+   "confidence": {
+    "mean": 0.6325,
+    "min": 0.333,
+    "scored_items": 19
+   }
+  }
+ ]
+}

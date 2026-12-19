@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P09-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\n# Begumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Rajesh Kumar Age/Sex: 65 / M Date of birth: 11/10/1959 Hospital No: HS-134602 Date: 30/03/2025 Consultant: Dr. S. Fathima Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings: Lung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9929,
+    "min": 0.975,
+    "scored_items": 15
+   }
+  }
+ ]
+}

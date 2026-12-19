@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE\n\nKIRAN REDDY 52Y/M ID HS-173450 CT CHEST 28-NOV-2024\n\n# OOC\n\nIm Im 2 Im 3\n\nIm 5 Im 6\n\nIm 8\n\n# GOO\n\nIm 10 Im 12\n\nCLX-P07-D11 | film sheet, Se 2 | synthetic image, no diagnostic content",
+   "confidence": {
+    "mean": 0.9034,
+    "min": 0.511,
+    "scored_items": 15
+   }
+  }
+ ]
+}

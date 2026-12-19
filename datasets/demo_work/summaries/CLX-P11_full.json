@@ -1,0 +1,35 @@
+{
+ "sheet_hash": "1fe1ac5359524255",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 69-year-old man has 11 documents from 7 hospitals covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1973, prediabetes since 1986, and diabetes mellitus type 2 since 1988.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "text": "No allergy is documented. Records show a high-priority alert for possible interaction between aspirin and warfarin.",
+   "cites": [
+    "A1",
+    "X1"
+   ]
+  },
+  {
+   "text": "Glucose changed from 69.7 mg/dL to 97.7 mg/dL, and eGFR changed from 75.9 mL/min/1.73m2 to 89.9 mL/min/1.73m2.",
+   "cites": [
+    "L2",
+    "L3"
+   ]
+  }
+ ]
+}

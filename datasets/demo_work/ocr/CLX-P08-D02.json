@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## GODAVARI SYNTHETIC GENERAL HOSPITAL\n\nKUKATPALLY, HYDERABAD (A.P./TELANGANA)\n\no1-40\n\nPRESCRIPTION Patient: Mahesh Yadav Age/Sex: 62 / M Date of birth: 18/09/1955 Hospital No: GS-200831 Date: 04/03/2018 Consultant: Dr. M. Harsha Vardhan\n\nDiagnosis: T2DM\n\n## Rx\n\n1. 1a3. Inaulin Human Iscphane 70 units - as directed (units proDS.COP\n\nMEDICAL RECORDS\n\ndays\n\n2. Tab. Simvastatin 20 mg -0-0-1 - 30 days\n3. Tab. Metformin 500 mg 1-0-1 after food\n4. Tab. Lisinopril 10 mg - 1-0-0 - 30 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.9329,
+    "min": 0.282,
+    "scored_items": 18
+   }
+  }
+ ]
+}

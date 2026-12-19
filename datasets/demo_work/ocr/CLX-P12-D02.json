@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P12-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nDECCAN SYNTHETIC MEDICAL CENTRE\n\nSECUNDERABAD, BYDERABAD (A.P./TELANGANA)\n\n20 E 0 e 2t00 me\n\nPRESCRIPTION Patient: Rajesh Varma Age/Sex: 51 / M Date of birth: 1966-08-15 Hospital No: DS-201596 Date: 2018-01-09 Consultant: Dr. K. Srinivasa Rao Diagnosis: Type II Diabetes Mellitus\n\nRx\n\n1. Inj. Inaulin Human reophane 70 units - as directed (units per chart) - 30\n\ndays\n\n2. Tab. Atenolol 50 mg - 1-0-0 - 30 days\n3. Tab. Metformin 500 mg - 1-b-1 after food - 30 days\n\nSignature:\n\nRECEIVED",
+   "confidence": {
+    "mean": 0.9062,
+    "min": 0.31,
+    "scored_items": 19
+   }
+  }
+ ]
+}

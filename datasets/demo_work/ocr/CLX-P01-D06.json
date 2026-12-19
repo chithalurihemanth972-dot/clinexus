@@ -1,0 +1,19 @@
+{
+ "doc_id": "CLX-P01-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nNallamala Synthetic Family Clinic\nUppal, Hyderabad, Telangana\nDISCHARGE SUMMARY\nPatient: Venkatesh Varma Age/Sex: 68 / M\nDate of birth: 28/07/56 Hospital No: NS-690986\nDate: 28/03/25 Consultant: Dr. S. Fathima\nDate of admission: 28/03/25 Date of discharge: 28/03/25\nDiagnosis at discharge:\n- Emergency room admission\nPast medical history:\n- Prediabetes (since 1993)\n- Type II Diabetes Mellitus (since 1996)\n- Hypertension (since 1996)\n- Neuropathy due to type 2 diabetes mellitus (since 2009)\n- No history of asthma or COPD.\nCourse in hospital:\nAdmitted for emergency room admission. Managed with supportive care and monitoring. Condition\nimproved and stable at discharge.\nCLX-P01-D06  |  page 1 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  },
+  {
+   "page": 2,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nNallamala Synthetic Family Clinic\nUppal, Hyderabad, Telangana\nDISCHARGE SUMMARY (continued)\nAllergies:\n- Penicillin V - eruption of skin\n- Mold (non-drug)\n- Animal dander (non-drug)\nMedications at discharge:\n- Tab. Metformin 500 mg 1-0-1 after food\n- Tab. Amlodipine 2.5 mg 1-0-0\nFollow-up:\nReview in outpatient clinic after 2 weeks with blood reports.\nCLX-P01-D06  |  page 2 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

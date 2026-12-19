@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# KRISHNA SYNTHETIC MULTISPECIALITY CLINIC\n\nAMEERPET, HYDERABAD (A.P./TELANGANA)\n\n220\n\nRADIOLOGY REPORT - CT CHEST Patient: Kiran Reddy Age/Sex: 44 / M Date of birth: 07 Aug 1972 Hospital No: KS-487675 Date: 21 May 2017 Consultant: Dr. K. Srinivasa Rao Examination: CT - Chest Clinical indication: Chronic cough. Smoker. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nA 8 mm solid nodule is seen in the right upper lobe. No mediastinal lymphadenopathy. No pleural effusion.\n\nImpression:\n\nSolitary right upper lobe pulmonary nodule. Clinical correlation and follow-u advised.\n\nReported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9475,
+    "min": 0.229,
+    "scored_items": 19
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D18",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Godavari Synthetic General Hospital\n\nKukatpally, Hyderabad, Telangana\n\n## OUTPATIENT FOLLOW-UP NOTE Patient: Venkatesh Varma Age/Sex: 68 / M Date of birth: 28/07/1956 Hospital No: GS-404083\n\nDate: 11/01/2025 Consultant: Dr. N. Deepthi\n\nReason for visit: Review of chronic conditions. Past medical history:\n\n- Pre-DM (since 1993)\n- T2DM (since 1996) HTN (since 1996)\n- Neuropathy due to type 2 diabetes mellitus (since 2009)\n- No history of asthma or COPD. Allergies:\n- NKDA (no known drug allergies) Mold (non-drug)\n- Animal dander (non-drug) Current medications:\n- Tab. Metformin 500 mg 1-0-1 after food\n- Tab. Amlodipine 2.5 mg 1-0-0\n\nVitals: BP 150/97 mmHg, BMI 28.7 kg/m2\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9933,
+    "min": 0.98,
+    "scored_items": 26
+   }
+  }
+ ]
+}

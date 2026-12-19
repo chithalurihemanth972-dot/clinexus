@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# GODAVARI SYNTHETIC GENERAL HOSPITAL\n\nKUKATPALLY, HYDERABAD (A.P./TELANGANA)\n\nLABORATORY REPORT\n\n10 40 00790\n\nPatient: Venkatesh Varma Age/Sex: 62 / M Date of birth: 28/07/1956 Hospital.No: GS-404083 Date: 08/12/2018 Consultant: Dr. N. Deepthi\n\nSample collected: 08/12/2018 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbAlc | 6.0 |  | 4.0 - 5.6 |  |\n| Glucose (fasting) | 78.2 | mg/dL | 70 - 100 |  |\n| Total chplesterol | 174.0 | mq/dL | < 200 |  |\n| LDL cholestèrol | 65.2 | mq/dL | < 100 |  |\n| HDL cholesterol | 19.3 | mg/dL | > 40 |  |\n| Triglycerides | 147.7 | mq/ dL | < 150 |  |\n| eGFR | 129.7 | pL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)\n\nRECEIVED",
+   "confidence": {
+    "mean": 0.9468,
+    "min": 0.287,
+    "scored_items": 44
+   }
+  }
+ ]
+}

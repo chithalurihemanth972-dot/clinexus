@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P04-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - COMPUTED TOMOGRAPHY\n\nPatient: Anil Reddy Age/Sex: 57 / M Date of birth: 23/04/1968 Hospital No: HS-185550 Date: 18/11/2025 Consultant: Dr. V. Sowmya Examination: Computed Tomography - Thoracic (body) Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9919,
+    "min": 0.981,
+    "scored_items": 15
+   }
+  }
+ ]
+}

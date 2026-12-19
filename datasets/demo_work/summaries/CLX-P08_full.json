@@ -1,0 +1,38 @@
+{
+ "sheet_hash": "ccddc65733b23a74",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "The patient is a 70-year-old man, with 13 documents from 6 hospitals or centres covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1973, diabetes mellitus type 2 since 1989, prediabetes since 1990, diabetic neuropathy since 1991, diabetic retinopathy since 2005, chronic kidney disease stage 1 since 2006, and coronary artery disease since 2013.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ]
+  },
+  {
+   "text": "There are no documented allergies, and records show high-priority alert that amlodipine is listed after it was stopped.",
+   "cites": [
+    "A1",
+    "X1"
+   ]
+  },
+  {
+   "text": "Test results show LDL cholesterol at 95 g in Sep 2025.",
+   "cites": [
+    "L1"
+   ]
+  }
+ ]
+}

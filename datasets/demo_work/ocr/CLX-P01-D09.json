@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# Godavari Synthetic General Hospital\n\nKukatpally, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - CT CHEST\n\nPatient: Venkatesh Varma Age/Sex: 63 / M Date of birth: 28/07/1956 Hospital No: GS-404083 Date: 26/04/2020 Consultant: Dr. M. Harsha Vardhan Examination: CT - Chest Clinical indication: Follow-up of lung nodule. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nA 10 mm solid nodule is seen in the right upper lobe. No mediastinal lymphadenopathy. No pleural effusion.\n\nImpression:\n\nSolitary right upper lobe pulmonary nodule. Clinical correlation and follow-up advised. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9931,
+    "min": 0.978,
+    "scored_items": 17
+   }
+  }
+ ]
+}

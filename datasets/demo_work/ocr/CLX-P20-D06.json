@@ -1,0 +1,19 @@
+{
+ "doc_id": "CLX-P20-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nNallamala Synthetic Family Clinic\nUppal, Hyderabad, Telangana\nDISCHARGE SUMMARY\nPatient: Madhavi Patnaik Age/Sex: 51 / F\nDate of birth: 24/09/73 Hospital No: NS-391102\nDate: 17/03/25 Consultant: Dr. S. Fathima\nDate of admission: 17/03/25 Date of discharge: 17/03/25\nDiagnosis at discharge:\n- Emergency Encounter\nPast medical history:\n- Hypertension (since 1991)\n- Type II Diabetes Mellitus (since 2010)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 2013)\n- Neuropathy due to type 2 diabetes mellitus (since 2015)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2016)\n- Chronic Kidney Disease Stage I (since 2019)\n- Hyperlipidaemia (since 2021)\n- No history of asthma or COPD.\nCourse in hospital:\nAdmitted for emergency encounter. Managed with supportive care and monitoring. Condition improved\nand stable at discharge.\nCLX-P20-D06  |  page 1 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  },
+  {
+   "page": 2,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nNallamala Synthetic Family Clinic\nUppal, Hyderabad, Telangana\nDISCHARGE SUMMARY (continued)\nAllergies:\n- NKDA (no known drug allergies)\n- Allergy to mould (non-drug)\n- House dust mite allergy (non-drug)\nMedications at discharge:\n- Tab. Simvastatin 10 mg 0-0-1\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Atenolol 50 mg 1-0-0\n- Inh. Fluticasone Propionate 0.044 mg 1-0-0\nStopped: Inh. Albuterol 0.09 mg - discontinued at discharge.\nFollow-up:\nReview in outpatient clinic after 2 weeks with blood reports.\nCLX-P20-D06  |  page 2 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

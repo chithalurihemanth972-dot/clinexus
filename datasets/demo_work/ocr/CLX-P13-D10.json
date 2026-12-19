@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P13-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\n## OUTPATIENT FOLLOW-UP NOTE\n\nPatient: Sai Kumar Iyer Age/Sex: 57 / M Date of birth: 11 Feb 1968 Hospital No: KS-729153 Date: 05 May 2025 Consultant: Dr. S. Fathima\n\nReason for visit:\n\nReview of chronic conditions. Past medical history:\n\n- Hypertension (since 1986)\n- Type 2 diabetes mellitus (since 2005) Prediabetes (since 2006) Diabetic retinopathy associated with type II diabetes mellitus (since 2006) •Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2006) •Chronic kidney disease stage 1 (since 2011) Hyperlipidemia (since 2012)\n- No history of asthma or COPD.\n\n### Allergies:\n\n- NKDA (no known drug allergies)\n\nCurrent medications:\n\n- Tab. Simvastatin 10 mg 0-0-1\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Hydrochlorothiazide 25 mg 1-0-0\n- Tab. Metformin 500 mg 1-0-1 after food\n\n### Plan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9922,
+    "min": 0.975,
+    "scored_items": 28
+   }
+  }
+ ]
+}

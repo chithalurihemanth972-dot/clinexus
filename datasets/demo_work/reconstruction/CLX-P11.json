@@ -1,0 +1,1337 @@
+{
+ "patient": {
+  "patient_code": "CLX-P11",
+  "name": "Vijay Prasad",
+  "birth_date": "1955-05-18",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P11-D01",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "consultation_note",
+   "document_date": "2018-01-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 14
+  },
+  {
+   "doc_id": "CLX-P11-D02",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "prescription",
+   "document_date": "2018-01-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P11-D03",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "prescription",
+   "document_date": "2018-02-22",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 3
+  },
+  {
+   "doc_id": "CLX-P11-D04",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2024-07-19",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P11-D05",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2025-05-15",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P11-D06",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2025-01-17",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P11-D07",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "radiology_report",
+   "document_date": "2023-12-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P11-D08",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "imaging_film",
+   "document_date": "2023-12-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P11-D09",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "prescription",
+   "document_date": "2023-01-13",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P11-D10",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "prescription",
+   "document_date": "2023-03-14",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P11-D11",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "follow_up_note",
+   "document_date": "2025-05-01",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 16
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "1973",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "1973",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension (since 1973)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "1973",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "HTN (since 1973)",
+      "wording": "HTN",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREDM",
+    "display": "Prediabetes",
+    "first_seen": "1986",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "1986",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Prediabetes (since 1986)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "1986",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Pre-DM (since 1986)",
+      "wording": "Pre-DM",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DM2",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "1988",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "1988",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus (since 1988)",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "1988",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "T2DM (since 1988)",
+      "wording": "T2DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D02",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D03",
+      "page": 1,
+      "date": "2018-02-22",
+      "document_date": "2018-02-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Typk II Diabtes Mallitue",
+      "wording": "Typk II Diabtes Mallitue",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DRETINO",
+    "display": "Diabetic retinopathy",
+    "first_seen": "1992",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "1992",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 1992)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "1992",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 1992)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1995)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1995)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Proliferative diabetic retinopathy due to type II diabetes mellitus (since 2012)",
+      "wording": "Proliferative diabetic retinopathy due to type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Proliferative diabetic retinopathy due to type II diabetes mellitus (since 2012)",
+      "wording": "Proliferative diabetic retinopathy due to type II diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DNEURO",
+    "display": "Diabetic neuropathy",
+    "first_seen": "1995",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 1995)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 1995)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CKD1",
+    "display": "Chronic kidney disease stage 1",
+    "first_seen": "2017",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "2017",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Chronic Kidney Disease Stage I (since 2017)",
+      "wording": "Chronic Kidney Disease Stage I",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "2017",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "CKD stage 1 (since 2017)",
+      "wording": "CKD stage 1",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "AF",
+    "display": "Atrial fibrillation",
+    "first_seen": "2023-01-13",
+    "last_seen": "2023-01-13",
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D09",
+      "page": 1,
+      "date": "2023-01-13",
+      "document_date": "2023-01-13",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Atrial fibrillation",
+      "wording": "Atrial fibrillation",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DIZZINESS",
+    "display": "Dizziness",
+    "first_seen": "2023-12-25",
+    "last_seen": "2023-12-25",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D07",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Clinical indication: Headache and dizziness.",
+      "wording": "dizziness",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "HEADACHE",
+    "display": "Headache",
+    "first_seen": "2023-12-25",
+    "last_seen": "2023-12-25",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D07",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Clinical indication: Headache and dizziness.",
+      "wording": "Headache",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "COUGH",
+    "display": "Cough",
+    "first_seen": "2025-01-17",
+    "last_seen": "2025-01-17",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Clinical indication: Cough and fever.",
+      "wording": "Cough",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "FEVER",
+    "display": "Fever",
+    "first_seen": "2025-01-17",
+    "last_seen": "2025-01-17",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Clinical indication: Cough and fever.",
+      "wording": "fever",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2018-01-25",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "2025-05-01",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "HCTZ",
+    "display": "Hydrochlorothiazide",
+    "first_seen": "2018-01-25",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "wording": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D02",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Hydrochlorothiazide 25 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Hydrochlorothiazide 25 mg - 1-0-0 - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D03",
+      "page": 1,
+      "date": "2018-02-22",
+      "document_date": "2018-02-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Hydbochlorothiaride 25 mg - 1-p-8 Te aape NairD-",
+      "wording": "Tab. Hydbochlorothiaride 25 mg - 1-p-8 Te aape NairD-",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "2025-05-01",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "wording": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "thiazide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "INSULIN",
+    "display": "Insulin",
+    "first_seen": "2018-01-25",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D02",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays",
+      "wording": "Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "2025-05-01",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "insulin"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "METFORMIN",
+    "display": "Metformin",
+    "first_seen": "2018-01-25",
+    "last_seen": "2025-05-01",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D01",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D02",
+      "page": 1,
+      "date": "2018-01-25",
+      "document_date": "2018-01-25",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Metformin 500 mg.- 1-0-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg.- 1-0-1 after food - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D03",
+      "page": 1,
+      "date": "2018-02-22",
+      "document_date": "2018-02-22",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "tab. Metfoimis 509 ag - L.0.l aftei food",
+      "wording": "tab. Metfoimis 509 ag - L.0.l aftei food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D11",
+      "page": 1,
+      "date": "2025-05-01",
+      "document_date": "2025-05-01",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "biguanide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "WARFARIN",
+    "display": "Warfarin",
+    "first_seen": "2023-01-13",
+    "last_seen": "2023-01-13",
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D09",
+      "page": 1,
+      "date": "2023-01-13",
+      "document_date": "2023-01-13",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Warfarin 5 mg - 0-0-1 - INR monitoring",
+      "wording": "Tab. Warfarin 5 mg - 0-0-1 - INR monitoring",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "anticoagulant"
+    ],
+    "statuses": [
+     "prescribed"
+    ]
+   },
+   {
+    "key": "ASPIRIN",
+    "display": "Aspirin",
+    "first_seen": "2023-03-14",
+    "last_seen": "2023-03-14",
+    "hospitals": [
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D10",
+      "page": 1,
+      "date": "2023-03-14",
+      "document_date": "2023-03-14",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Aspirin 150 mg - 0-1-0 - 30 days",
+      "wording": "Tab. Aspirin 150 mg - 0-1-0 - 30 days",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "antiplatelet",
+     "nsaid",
+     "salicylate"
+    ],
+    "statuses": [
+     "prescribed"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "GLUCOSE",
+    "display": "Glucose",
+    "first_seen": "2024-07-19",
+    "last_seen": "2025-05-15",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D04",
+      "page": 1,
+      "date": "2024-07-19",
+      "document_date": "2024-07-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Glucose (fasting) | 69.7 | mg/dL | 70 - 100 | L",
+      "wording": "Glucose (fasting) | 69.7 | mg/dL | 70 - 100 | L",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D05",
+      "page": 1,
+      "date": "2025-05-15",
+      "document_date": "2025-05-15",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Glucose (fasting) | 97.7 | mg/dL | 70 - 100 |",
+      "wording": "Glucose (fasting) | 97.7 | mg/dL | 70 - 100",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-07-19",
+      "value": "69.7",
+      "unit": "mg/dL",
+      "flag": "L",
+      "doc_id": "CLX-P11-D04"
+     },
+     {
+      "date": "2025-05-15",
+      "value": "97.7",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D05"
+     }
+    ]
+   },
+   {
+    "key": "HDL",
+    "display": "HDL cholesterol",
+    "first_seen": "2024-07-19",
+    "last_seen": "2025-05-15",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D04",
+      "page": 1,
+      "date": "2024-07-19",
+      "document_date": "2024-07-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HDL cholesterol | 73.0 | mg/dL | > 40",
+      "wording": "HDL cholesterol | 73.0 | mg/dL | > 40",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D05",
+      "page": 1,
+      "date": "2025-05-15",
+      "document_date": "2025-05-15",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HDL cholesterol | 67.9 | mg/dL | > 40",
+      "wording": "HDL cholesterol | 67.9 | mg/dL | > 40",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-07-19",
+      "value": "73.0",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D04"
+     },
+     {
+      "date": "2025-05-15",
+      "value": "67.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D05"
+     }
+    ]
+   },
+   {
+    "key": "HBA1C",
+    "display": "HbA1c",
+    "first_seen": "2024-07-19",
+    "last_seen": "2025-05-15",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D04",
+      "page": 1,
+      "date": "2024-07-19",
+      "document_date": "2024-07-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HbA1c | 3.0 | % | 4.0 - 5.6 | L",
+      "wording": "HbA1c | 3.0 | % | 4.0 - 5.6 | L",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D05",
+      "page": 1,
+      "date": "2025-05-15",
+      "document_date": "2025-05-15",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HbA1c | 3.0 |  | 4.0 - 5.6 | L",
+      "wording": "HbA1c | 3.0 |  | 4.0 - 5.6 | L",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-07-19",
+      "value": "3.0",
+      "unit": "%",
+      "flag": "L",
+      "doc_id": "CLX-P11-D04"
+     },
+     {
+      "date": "2025-05-15",
+      "value": "3.0",
+      "unit": null,
+      "flag": "L",
+      "doc_id": "CLX-P11-D05"
+     }
+    ]
+   },
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2024-07-19",
+    "last_seen": "2025-05-15",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D04",
+      "page": 1,
+      "date": "2024-07-19",
+      "document_date": "2024-07-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "LDL cholesterol | 71.0 | mg/dL | < 100",
+      "wording": "LDL cholesterol | 71.0 | mg/dL | < 100",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D05",
+      "page": 1,
+      "date": "2025-05-15",
+      "document_date": "2025-05-15",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "LDL cholesterol | 77.7 | mg/dL | < 100",
+      "wording": "LDL cholesterol | 77.7 | mg/dL | < 100",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-07-19",
+      "value": "71.0",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D04"
+     },
+     {
+      "date": "2025-05-15",
+      "value": "77.7",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D05"
+     }
+    ]
+   },
+   {
+    "key": "CHOL",
+    "display": "Total cholesterol",
+    "first_seen": "2024-07-19",
+    "last_seen": "2025-05-15",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D04",
+      "page": 1,
+      "date": "2024-07-19",
+      "document_date": "2024-07-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Total cholesterol | 165.9 | mg/dL | < 200",
+      "wording": "Total cholesterol | 165.9 | mg/dL | < 200",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D05",
+      "page": 1,
+      "date": "2025-05-15",
+      "document_date": "2025-05-15",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Total cholesterol | 167.0 | mg/dL | < 200",
+      "wording": "Total cholesterol | 167.0 | mg/dL | < 200",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-07-19",
+      "value": "165.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D04"
+     },
+     {
+      "date": "2025-05-15",
+      "value": "167.0",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D05"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2024-07-19",
+    "last_seen": "2025-05-15",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D04",
+      "page": 1,
+      "date": "2024-07-19",
+      "document_date": "2024-07-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Triglycerides | 109.8 | mg/dL | < 150",
+      "wording": "Triglycerides | 109.8 | mg/dL | < 150",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D05",
+      "page": 1,
+      "date": "2025-05-15",
+      "document_date": "2025-05-15",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Triglycerides | 107.0 | mg/dL | < 150",
+      "wording": "Triglycerides | 107.0 | mg/dL | < 150",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-07-19",
+      "value": "109.8",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D04"
+     },
+     {
+      "date": "2025-05-15",
+      "value": "107.0",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P11-D05"
+     }
+    ]
+   },
+   {
+    "key": "EGFR",
+    "display": "eGFR",
+    "first_seen": "2024-07-19",
+    "last_seen": "2025-05-15",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D04",
+      "page": 1,
+      "date": "2024-07-19",
+      "document_date": "2024-07-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "eGFR | 75.9 | mL/min/1.73m2 | > 60",
+      "wording": "eGFR | 75.9 | mL/min/1.73m2 | > 60",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D05",
+      "page": 1,
+      "date": "2025-05-15",
+      "document_date": "2025-05-15",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "eGFR | 89.9 | mL/min/1.73m2 | > 60",
+      "wording": "eGFR | 89.9 | mL/min/1.73m2 | > 60",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-07-19",
+      "value": "75.9",
+      "unit": "mL/min/1.73m2",
+      "flag": null,
+      "doc_id": "CLX-P11-D04"
+     },
+     {
+      "date": "2025-05-15",
+      "value": "89.9",
+      "unit": "mL/min/1.73m2",
+      "flag": null,
+      "doc_id": "CLX-P11-D05"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P11-D07",
+    "display": "MRI Brain",
+    "first_seen": "2023-12-25",
+    "last_seen": "2023-12-25",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D07",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Examination: MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D07",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D07",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D07",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D07",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2023-12-25",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+     "No diffusion restriction on DWI.",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+     "No acute infarct."
+    ]
+   },
+   {
+    "key": "CLX-P11-D08",
+    "display": "MRI Brain",
+    "first_seen": "2023-12-25",
+    "last_seen": "2023-12-25",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D08",
+      "page": 1,
+      "date": "2023-12-25",
+      "document_date": "2023-12-25",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "VIJAY PRASAD 68Y/M ID MS-107792 MRI BRAIN AX DWI 25-DEC-2023",
+      "wording": "MRI BRAIN AX DWI 25-DEC-2023",
+      "verification": "exact"
+     }
+    ],
+    "date": "2023-12-25",
+    "findings": []
+   },
+   {
+    "key": "CLX-P11-D06",
+    "display": "DIGITAL RADIOGRAPHY Chest",
+    "first_seen": "2025-01-17",
+    "last_seen": "2025-01-17",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: Digital Radiography - Chest",
+      "wording": "Digital Radiography - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Lung fields are clear.",
+      "wording": "Lung fields are clear.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation",
+      "wording": "No consolidation",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation or effusion.",
+      "wording": "effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Impression: No radiological evidence of pneumonia.",
+      "wording": "No radiological evidence of pneumonia.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2025-01-17",
+    "findings": [
+     "Lung fields are clear.",
+     "No consolidation",
+     "effusion",
+     "No radiological evidence of pneumonia."
+    ]
+   }
+  ],
+  "ruled_out_or_indications": [
+   {
+    "key": "pneumonia",
+    "display": "Pneumonia",
+    "first_seen": "2025-01-17",
+    "last_seen": "2025-01-17",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P11-D06",
+      "page": 1,
+      "date": "2025-01-17",
+      "document_date": "2025-01-17",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Rule out pneumonia.",
+      "wording": "pneumonia",
+      "verification": "exact"
+     }
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "drug_interaction",
+   "severity": "high",
+   "title": "Possible interaction: Aspirin + Warfarin",
+   "detail": "Anticoagulant with antiplatelet: increased bleeding risk. Prescribed at 2 different places.",
+   "sources": [
+    {
+     "doc_id": "CLX-P11-D09",
+     "page": 1,
+     "date": "2023-01-13",
+     "document_date": "2023-01-13",
+     "hospital": "Godavari Synthetic General Hospital",
+     "quote": "Tab. Warfarin 5 mg - 0-0-1 - INR monitoring",
+     "wording": "Tab. Warfarin 5 mg - 0-0-1 - INR monitoring",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P11-D10",
+     "page": 1,
+     "date": "2023-03-14",
+     "document_date": "2023-03-14",
+     "hospital": "Krishna Synthetic Multispeciality Clinic",
+     "quote": "Tab. Aspirin 150 mg - 0-1-0 - 30 days",
+     "wording": "Tab. Aspirin 150 mg - 0-1-0 - 30 days",
+     "verification": "exact"
+    }
+   ],
+   "sensitive": null
+  },
+  {
+   "type": "identity_name_variant",
+   "severity": "medium",
+   "title": "Name spelled differently: 'Vijay Prashad'",
+   "detail": "Registered as 'Vijay Prasad'. Confirm it is the same person before relying on this document.",
+   "sources": [
+    {
+     "doc_id": "CLX-P11-D05",
+     "page": 1,
+     "date": "2025-05-15",
+     "document_date": null,
+     "hospital": "Golconda Synthetic Diagnostics Laboratory",
+     "quote": "Vijay Prashad",
+     "wording": "Vijay Prashad",
+     "verification": "header"
+    }
+   ],
+   "similarity": 0.96
+  },
+  {
+   "type": "identity_unverified",
+   "severity": "medium",
+   "title": "Name unreadable on a poor scan: 'Fijay Pranid'",
+   "detail": "Could not confirm this document belongs to 'Vijay Prasad'. Check the original.",
+   "sources": [
+    {
+     "doc_id": "CLX-P11-D03",
+     "page": 1,
+     "date": "2018-02-22",
+     "document_date": null,
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "Fijay Pranid",
+     "wording": "Fijay Pranid",
+     "verification": "header"
+    }
+   ],
+   "similarity": 0.75
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P11-D03",
+     "page": 1,
+     "date": "2018-02-22",
+     "document_date": null,
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "2018-02-22",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.672,
+    "min_chars": 445
+   }
+  }
+ ],
+ "unmapped": []
+}

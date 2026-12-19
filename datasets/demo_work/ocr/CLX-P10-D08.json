@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Nallamala Synthetic Family Clinic\n\nUppal, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - CT CHEST\n\nPatient: Srinivas Chowdary Age/Sex: 66 / M Date of birth: 20/09/55 Hospital No: NS-222620 Date: 27/06/22 Consultant: Dr. P. Lavanya Examination: CT - Chest Clinical indication: Fever and cough for 5 days. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nConsolidation in the right lower lobe with air bronchograms. Impression: Right lower lobe pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9901,
+    "min": 0.97,
+    "scored_items": 16
+   }
+  }
+ ]
+}

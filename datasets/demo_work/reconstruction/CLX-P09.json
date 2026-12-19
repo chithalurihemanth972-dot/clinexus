@@ -1,0 +1,1507 @@
+{
+ "patient": {
+  "patient_code": "CLX-P09",
+  "name": "Rajesh Kumar",
+  "birth_date": "1959-10-11",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P09-D01",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "consultation_note",
+   "document_date": "2018-01-21",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 16
+  },
+  {
+   "doc_id": "CLX-P09-D02",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "prescription",
+   "document_date": "2018-01-21",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 3
+  },
+  {
+   "doc_id": "CLX-P09-D03",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "prescription",
+   "document_date": "2018-01-28",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 3
+  },
+  {
+   "doc_id": "CLX-P09-D04",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2024-06-03",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P09-D05",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2025-04-06",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P09-D06",
+   "hospital": "Nallamala Synthetic Family Clinic",
+   "doc_type": "discharge_summary",
+   "document_date": "2022-10-16",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 16
+  },
+  {
+   "doc_id": "CLX-P09-D07",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2025-03-30",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P09-D08",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "radiology_report",
+   "document_date": "2019-03-14",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P09-D09",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2024-02-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P09-D10",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2024-02-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P09-D11",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2021-04-19",
+   "sensitivity": "hiv",
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P09-D12",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "prescription",
+   "document_date": "2021-05-10",
+   "sensitivity": "hiv",
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P09-D13",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "follow_up_note",
+   "document_date": "2025-04-06",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 16
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "DM2",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "1993",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- T2DM (since 1993)",
+      "wording": "T2DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Type II Diabetes Mellitus (since 1993)",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Type 2 diabetes mellitus (since 1993)",
+      "wording": "Type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D02",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Diagnosis: T2DM",
+      "wording": "T2DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D03",
+      "page": 1,
+      "date": "2018-01-28",
+      "document_date": "2018-01-28",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Ano Djagnosis: Type 2 disbetes mellitus",
+      "wording": "Type 2 disbetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DRETINO",
+    "display": "Diabetic retinopathy",
+    "first_seen": "1993",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Diabetic retinopathy associated with type II diabetes mellitus (since 1993)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n1993",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Diabetic retinopathy associated with type II diabetes mellitus (since 1993)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1993)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Diabetic retinopathy associated with type II diabetes mellitus (since 1993)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "1993",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1993)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DNEURO",
+    "display": "Diabetic neuropathy",
+    "first_seen": "1999",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "1999",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Neuropathy due to type 2 diabetes mellitus (since 1999)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "1999",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Neuropathy due to type 2 diabetes mellitus (since 1999)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "1999",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Neuropathy due to type 2 diabetes mellitus (since 1999)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DMACULA",
+    "display": "Diabetic macular oedema",
+    "first_seen": "2001",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2001",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Macular edema and retinopathy due to type 2 diabetes mellitus.(since 2001)",
+      "wording": "Macular edema and retinopathy due to type 2 diabetes mellitus.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "2001",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2001)",
+      "wording": "Macular edema and retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2001",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2001)",
+      "wording": "Macular edema and retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREDM",
+    "display": "Prediabetes",
+    "first_seen": "2002",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2002",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "-.Pre-DM (since 2002)",
+      "wording": "Pre-DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "2002",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Prediabetes (since 2002)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2002",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Prediabetes (since 2002)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "HLD",
+    "display": "Hyperlipidaemia",
+    "first_seen": "2009",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2009",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Dyslipidaemia (since 2009)",
+      "wording": "Dyslipidaemia",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "2009",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "-Hy Hyperlipidaemia (since 2009)",
+      "wording": "Hyperlipidaemia",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2009",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Hyperlipidemia (since 2009)",
+      "wording": "Hyperlipidemia",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CKD1",
+    "display": "Chronic kidney disease stage 1",
+    "first_seen": "2013",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "CKD stage 1 (since 2013)",
+      "wording": "CKD stage 1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Chronic Kidney Disease Stage I (since 2013)",
+      "wording": "Chronic Kidney Disease Stage I",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Chronic kidney disease stage 1 (since 2013)",
+      "wording": "Chronic kidney disease stage 1",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "STROKE",
+    "display": "Stroke",
+    "first_seen": "2022-10-16",
+    "last_seen": "2022-10-16",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 1,
+      "date": "2022-10-16",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Stroke",
+      "wording": "Stroke",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "family_history": [
+   {
+    "key": "family:mother|diabetes mellitus type 2",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "2018-01-21",
+    "last_seen": "2018-01-21",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Mother: type 2 diabetes mellitus.",
+      "wording": "type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "family:father|hypertension",
+    "display": "Hypertension",
+    "first_seen": "2018-01-21",
+    "last_seen": "2018-01-21",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Father: hypertension.",
+      "wording": "hypertension",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2018-01-21",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 2,
+      "date": "2022-10-16",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "INSULIN",
+    "display": "Insulin",
+    "first_seen": "2018-01-21",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D02",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "1. Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays",
+      "wording": "Inj. Insulin Human Isophane 70 units - as directed",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D03",
+      "page": 1,
+      "date": "2018-01-28",
+      "document_date": "2018-01-28",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "1. Inj, Insulis Human Iaophane 70 unita as directed \"(units per chart)\n\ndays",
+      "wording": "Inj, Insulis Human Iaophane 70 unita as directed",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 2,
+      "date": "2022-10-16",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "insulin"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "METFORMIN",
+    "display": "Metformin",
+    "first_seen": "2018-01-21",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D02",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "2. Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg - 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D03",
+      "page": 1,
+      "date": "2018-01-28",
+      "document_date": "2018-01-28",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "2. Tab. MetPormin 500 mg -\"1-0;1 after food 30 days",
+      "wording": "Tab. MetPormin 500 mg -\"1-0;1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 2,
+      "date": "2022-10-16",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "biguanide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "SIMVASTATIN",
+    "display": "Simvastatin",
+    "first_seen": "2018-01-21",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D01",
+      "page": 1,
+      "date": "2018-01-21",
+      "document_date": "2018-01-21",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab.Simvastatin 10 mg Q-0-1",
+      "wording": "Tab.Simvastatin 10 mg Q-0-1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D06",
+      "page": 2,
+      "date": "2022-10-16",
+      "document_date": "2022-10-16",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Tab. Simvastatin 10 mg 0-0-1",
+      "wording": "Tab. Simvastatin 10 mg 0-0-1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D13",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "- Tab. Simvastatin 10 mg 0-0-1",
+      "wording": "Tab. Simvastatin 10 mg 0-0-1",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "statin"
+    ],
+    "statuses": [
+     "current"
+    ]
+   },
+   {
+    "key": "TLD",
+    "display": "Tenofovir/Lamivudine/Dolutegravir",
+    "first_seen": "2021-05-10",
+    "last_seen": "2021-05-10",
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D12",
+      "page": 1,
+      "date": "2021-05-10",
+      "document_date": "2021-05-10",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "1. Tab. Tenofovir/Lamivudine/Dolutegravir (TLD) - 1-0-0 - 30 days",
+      "wording": "Tab. Tenofovir/Lamivudine/Dolutegravir (TLD) - 1-0-0",
+      "verification": "exact"
+     }
+    ],
+    "sensitive": "hiv",
+    "drug_classes": [
+     "antiretroviral"
+    ],
+    "statuses": [
+     "prescribed"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "HIVTEST",
+    "display": "HIV-1/2 antibody",
+    "first_seen": "2021-04-19",
+    "last_seen": "2021-04-19",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D11",
+      "page": 1,
+      "date": "2021-04-19",
+      "document_date": "2021-04-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HIV-1/2 antibody (ELISA): Reactive",
+      "wording": "HIV-1/2 antibody (ELISA): Reactive",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D11",
+      "page": 1,
+      "date": "2021-04-19",
+      "document_date": "2021-04-19",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Confirmed by Western blot.",
+      "wording": "Confirmed by Western blot",
+      "verification": "exact"
+     }
+    ],
+    "sensitive": "hiv",
+    "series": [
+     {
+      "date": "2021-04-19",
+      "value": "Reactive",
+      "unit": null,
+      "flag": null,
+      "doc_id": "CLX-P09-D11"
+     },
+     {
+      "date": "2021-04-19",
+      "value": "Confirmed",
+      "unit": null,
+      "flag": null,
+      "doc_id": "CLX-P09-D11"
+     }
+    ]
+   },
+   {
+    "key": "GLUCOSE",
+    "display": "Glucose",
+    "first_seen": "2024-06-03",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D04",
+      "page": 1,
+      "date": "2024-06-03",
+      "document_date": "2024-06-03",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| Glucose (fasting) | 82.5 | mg/dL | 70 - 100 |  |",
+      "wording": "Glucose (fasting) | 82.5",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D05",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| Glucose (fasting) | 97.2 | mg/dL | 70 - 100 |  |",
+      "wording": "Glucose (fasting) | 97.2",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-03",
+      "value": "82.5",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D04"
+     },
+     {
+      "date": "2025-04-06",
+      "value": "97.2",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D05"
+     }
+    ]
+   },
+   {
+    "key": "HDL",
+    "display": "HDL cholesterol",
+    "first_seen": "2024-06-03",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D04",
+      "page": 1,
+      "date": "2024-06-03",
+      "document_date": "2024-06-03",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| HDL cholesterol | 79.7 | mg/dL | > 40 |  |",
+      "wording": "HDL cholesterol | 79.7",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D05",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| HDL cholesterol | 71.9 | mg/dL | > 40 |  |",
+      "wording": "HDL cholesterol | 71.9",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-03",
+      "value": "79.7",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D04"
+     },
+     {
+      "date": "2025-04-06",
+      "value": "71.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D05"
+     }
+    ]
+   },
+   {
+    "key": "HBA1C",
+    "display": "HbA1c",
+    "first_seen": "2024-06-03",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D04",
+      "page": 1,
+      "date": "2024-06-03",
+      "document_date": "2024-06-03",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| HbA1c | 3.0 |  | 4.0 - 5.6 | L |",
+      "wording": "HbA1c | 3.0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D05",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| HbA1c | 3.0 |  | 4.0 - 5.6 | L |",
+      "wording": "HbA1c | 3.0",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-03",
+      "value": "3.0",
+      "unit": null,
+      "flag": "L",
+      "doc_id": "CLX-P09-D04"
+     },
+     {
+      "date": "2025-04-06",
+      "value": "3.0",
+      "unit": null,
+      "flag": "L",
+      "doc_id": "CLX-P09-D05"
+     }
+    ]
+   },
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2024-06-03",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D04",
+      "page": 1,
+      "date": "2024-06-03",
+      "document_date": "2024-06-03",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| LDL cholesterol | 57.3 | mg/dL | < 100 |  |",
+      "wording": "LDL cholesterol | 57.3",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D05",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| LDL cholesterol | 72.2 | mg/dL | < 100 |  |",
+      "wording": "LDL cholesterol | 72.2",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-03",
+      "value": "57.3",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D04"
+     },
+     {
+      "date": "2025-04-06",
+      "value": "72.2",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D05"
+     }
+    ]
+   },
+   {
+    "key": "CHOL",
+    "display": "Total cholesterol",
+    "first_seen": "2024-06-03",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D04",
+      "page": 1,
+      "date": "2024-06-03",
+      "document_date": "2024-06-03",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| Total cholesterol | 164.1 | mg/dL | < 200 |  |",
+      "wording": "Total cholesterol | 164.1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D05",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| Total cholesterol | 168.1 | mg/dL | < 200 |  |",
+      "wording": "Total cholesterol | 168.1",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-03",
+      "value": "164.1",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D04"
+     },
+     {
+      "date": "2025-04-06",
+      "value": "168.1",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D05"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2024-06-03",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D04",
+      "page": 1,
+      "date": "2024-06-03",
+      "document_date": "2024-06-03",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| Triglycerides | 135.9 | mg/dL | < 150 |  |",
+      "wording": "Triglycerides | 135.9",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D05",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| Triglycerides | 119.6 | mg/dL | < 150 |  |",
+      "wording": "Triglycerides | 119.6",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-03",
+      "value": "135.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D04"
+     },
+     {
+      "date": "2025-04-06",
+      "value": "119.6",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P09-D05"
+     }
+    ]
+   },
+   {
+    "key": "EGFR",
+    "display": "eGFR",
+    "first_seen": "2024-06-03",
+    "last_seen": "2025-04-06",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D04",
+      "page": 1,
+      "date": "2024-06-03",
+      "document_date": "2024-06-03",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| eGFR | 53.5 | mL/min/1.73m2 | > 60 | L |",
+      "wording": "eGFR | 53.5",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D05",
+      "page": 1,
+      "date": "2025-04-06",
+      "document_date": "2025-04-06",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "| eGFR | 32.3 | mL/min/1.73m2 | > 60 |  |",
+      "wording": "eGFR | 32.3",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-03",
+      "value": "53.5",
+      "unit": "mL/min/1.73m2",
+      "flag": "L",
+      "doc_id": "CLX-P09-D04"
+     },
+     {
+      "date": "2025-04-06",
+      "value": "32.3",
+      "unit": "mL/min/1.73m2",
+      "flag": null,
+      "doc_id": "CLX-P09-D05"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P09-D08",
+    "display": "MRI Brain",
+    "first_seen": "2019-03-14",
+    "last_seen": "2019-03-14",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D08",
+      "page": 1,
+      "date": "2019-03-14",
+      "document_date": "2019-03-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Examination: MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D08",
+      "page": 1,
+      "date": "2019-03-14",
+      "document_date": "2019-03-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Findings: Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D08",
+      "page": 1,
+      "date": "2019-03-14",
+      "document_date": "2019-03-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D08",
+      "page": 1,
+      "date": "2019-03-14",
+      "document_date": "2019-03-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Midline structures are not displaced.",
+      "wording": "Midline structures are not displaced",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D08",
+      "page": 1,
+      "date": "2019-03-14",
+      "document_date": "2019-03-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Ventricles are symmetrical and normal in size.",
+      "wording": "Ventricles are symmetrical and normal in size",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D08",
+      "page": 1,
+      "date": "2019-03-14",
+      "document_date": "2019-03-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Impression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D08",
+      "page": 1,
+      "date": "2019-03-14",
+      "document_date": "2019-03-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct",
+      "verification": "exact"
+     }
+    ],
+    "date": "2019-03-14",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+     "No diffusion restriction on DWI",
+     "Midline structures are not displaced",
+     "Ventricles are symmetrical and normal in size",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+     "No acute infarct"
+    ]
+   },
+   {
+    "key": "CLX-P09-D09",
+    "display": "MRI Brain",
+    "first_seen": "2024-02-25",
+    "last_seen": "2024-02-25",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D09",
+      "page": 1,
+      "date": "2024-02-25",
+      "document_date": "2024-02-25",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D09",
+      "page": 1,
+      "date": "2024-02-25",
+      "document_date": "2024-02-25",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Findings: Foci of gliosis in the left frontal and parietal white matter are unchanged.",
+      "wording": "Foci of gliosis in the left frontal and parietal white matter are unchanged",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D09",
+      "page": 1,
+      "date": "2024-02-25",
+      "document_date": "2024-02-25",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D09",
+      "page": 1,
+      "date": "2024-02-25",
+      "document_date": "2024-02-25",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Impression: Stable nonspecific white matter gliotic foci compared with previous.",
+      "wording": "Stable nonspecific white matter gliotic foci compared with previous",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-02-25",
+    "findings": [
+     "Foci of gliosis in the left frontal and parietal white matter are unchanged",
+     "No diffusion restriction on DWI",
+     "Stable nonspecific white matter gliotic foci compared with previous"
+    ]
+   },
+   {
+    "key": "CLX-P09-D10",
+    "display": "MRI Lumbar Spine",
+    "first_seen": "2024-02-25",
+    "last_seen": "2024-02-25",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D10",
+      "page": 1,
+      "date": "2024-02-25",
+      "document_date": "2024-02-25",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "MRILUMBAR SPINE SAG T1 25-FEB-2024",
+      "wording": "MRILUMBAR SPINE SAG T1 25-FEB-2024",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-02-25",
+    "findings": []
+   },
+   {
+    "key": "CLX-P09-D07",
+    "display": "X-RAY Chest",
+    "first_seen": "2025-03-30",
+    "last_seen": "2025-03-30",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D07",
+      "page": 1,
+      "date": "2025-03-30",
+      "document_date": "2025-03-30",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: Digital Radiography - Chest",
+      "wording": "Digital Radiography - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D07",
+      "page": 1,
+      "date": "2025-03-30",
+      "document_date": "2025-03-30",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Findings: Lung fields are clear.",
+      "wording": "Lung fields are clear",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D07",
+      "page": 1,
+      "date": "2025-03-30",
+      "document_date": "2025-03-30",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation",
+      "wording": "No consolidation",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D07",
+      "page": 1,
+      "date": "2025-03-30",
+      "document_date": "2025-03-30",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "or effusion.",
+      "wording": "effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P09-D07",
+      "page": 1,
+      "date": "2025-03-30",
+      "document_date": "2025-03-30",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Impression: No radiological evidence of pneumonia.",
+      "wording": "No radiological evidence of pneumonia",
+      "verification": "exact"
+     }
+    ],
+    "date": "2025-03-30",
+    "findings": [
+     "Lung fields are clear",
+     "No consolidation",
+     "effusion",
+     "No radiological evidence of pneumonia"
+    ]
+   }
+  ],
+  "ruled_out_or_indications": [
+   {
+    "key": "pneumonia",
+    "display": "Pneumonia",
+    "first_seen": "2025-03-30",
+    "last_seen": "2025-03-30",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P09-D07",
+      "page": 1,
+      "date": "2025-03-30",
+      "document_date": "2025-03-30",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Rule out pneumonia.",
+      "wording": "pneumonia",
+      "verification": "exact"
+     }
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "imaging_label_mismatch",
+   "severity": "high",
+   "title": "Same-day imaging records disagree on body part (2024-02-25)",
+   "detail": "A film label and a report from the same date name different body parts. Check the film belongs to this report.",
+   "sources": [
+    {
+     "doc_id": "CLX-P09-D09",
+     "page": 1,
+     "date": "2024-02-25",
+     "document_date": "2024-02-25",
+     "hospital": "Hussain Sagar Synthetic Imaging Centre",
+     "quote": "Examination: MRI - Brain",
+     "wording": "MRI - Brain",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P09-D10",
+     "page": 1,
+     "date": "2024-02-25",
+     "document_date": "2024-02-25",
+     "hospital": "Hussain Sagar Synthetic Imaging Centre",
+     "quote": "MRILUMBAR SPINE SAG T1 25-FEB-2024",
+     "wording": "MRILUMBAR SPINE SAG T1 25-FEB-2024",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P09-D03",
+     "page": 1,
+     "date": "2018-01-28",
+     "document_date": null,
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "28.01.2018",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.824,
+    "min_chars": 542
+   }
+  }
+ ],
+ "unmapped": []
+}

@@ -1,0 +1,100 @@
+{
+ "prompt_version": "clinexus-extract-v2",
+ "document_id": "CLX-P15-D02",
+ "model": "gemini-3.5-flash-lite",
+ "header": {
+  "document_type": "prescription",
+  "document_date": "2018-01-26",
+  "document_date_text": "26 Jap 2918",
+  "patient_name": "Medarl Saju",
+  "date_of_birth": "1966-12-23",
+  "hospital": "KRISHNA SYNTHRTIC MULTISPECIALITY CLINIC",
+  "hospital_number": "ME-913956"
+ },
+ "facts": [
+  {
+   "fact_type": "condition",
+   "text": "Type 1 diabetas malliine",
+   "normalized": "Type 1 diabetes mellitus",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": "active",
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": null,
+   "modality": null,
+   "event_date": null,
+   "date_precision": "unknown",
+   "quote": "Type 1 diabetas malliine",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "type 1 diabetas malliine"
+   }
+  },
+  {
+   "fact_type": "medication",
+   "text": "3. 18j, Inmulip Kuhan İpophane unita ar direciad (onite per chabt)",
+   "normalized": "Insulin Isophane human",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": "prescribed",
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": null,
+   "frequency": "as directed",
+   "body_site": null,
+   "modality": null,
+   "event_date": "2018-01-26",
+   "date_precision": "day",
+   "quote": "3. 18j, Inmulip Kuhan İpophane unita ar direciad (onite per chabt)",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "3. 18j, inmulip kuhan i̇pophane unita ar direciad (onite per chabt)"
+   }
+  },
+  {
+   "fact_type": "medication",
+   "text": "2. Tab. hmlodipine 5 my - 1-0-0 30 daya",
+   "normalized": "Amlodipine",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": "prescribed",
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": "5 my",
+   "frequency": "1-0-0",
+   "body_site": null,
+   "modality": null,
+   "event_date": "2018-01-26",
+   "date_precision": "day",
+   "quote": "2. Tab. hmlodipine 5 my - 1-0-0 30 daya",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "2. tab. hmlodipine 5 my 1-0-0 30 daya"
+   }
+  }
+ ],
+ "rejected": [],
+ "injection_suspected": false,
+ "unreadable_notes": [],
+ "input_tokens": 3494,
+ "output_tokens": 10170,
+ "duration_ms": 16092
+}

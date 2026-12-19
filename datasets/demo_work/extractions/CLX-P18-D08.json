@@ -1,0 +1,48 @@
+{
+ "prompt_version": "clinexus-extract-v2",
+ "document_id": "CLX-P18-D08",
+ "model": "gemini-3.5-flash-lite",
+ "header": {
+  "document_type": "imaging_film",
+  "document_date": "2019-07-11",
+  "document_date_text": "11-JUL-2019",
+  "patient_name": "MADHAVI NAIDU",
+  "date_of_birth": null,
+  "hospital": "HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE",
+  "hospital_number": "HS-760640"
+ },
+ "facts": [
+  {
+   "fact_type": "imaging_study",
+   "text": "MRI BRAIN COR T2 11-JUL-2019",
+   "normalized": "MRI Brain Coronal T2",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": "Brain",
+   "modality": "MRI",
+   "event_date": "2019-07-11",
+   "date_precision": "day",
+   "quote": "MRI BRAIN COR T2 11-JUL-2019",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "mri brain cor t2 11-jul-2019"
+   }
+  }
+ ],
+ "rejected": [],
+ "injection_suspected": false,
+ "unreadable_notes": [],
+ "input_tokens": 3529,
+ "output_tokens": 10238,
+ "duration_ms": 19717
+}

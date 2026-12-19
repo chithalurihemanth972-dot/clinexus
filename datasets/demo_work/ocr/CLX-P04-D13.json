@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P04-D13",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# MUSI SYNTHETIC HEART & DIABETES CLINIC\n\n## ANL REDDY 53Y/M ID MS-517170 MRI BRAIN AX FLAIR 13-MAY-2021\n\nIm 1 Im 2\n\nIm 3 Im 4",
+   "confidence": {
+    "mean": 0.9689,
+    "min": 0.913,
+    "scored_items": 9
+   }
+  }
+ ]
+}

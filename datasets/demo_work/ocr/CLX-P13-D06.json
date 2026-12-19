@@ -1,0 +1,19 @@
+{
+ "doc_id": "CLX-P13-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nGodavari Synthetic General Hospital\nKukatpally, Hyderabad, Telangana\nDISCHARGE SUMMARY\nPatient: Sai Kumar Iyer Age/Sex: 53 / M\nDate of birth: 11/02/1968 Hospital No: GS-291280\nDate: 28/02/2021 Consultant: Dr. R. Chandrasekhar\nDate of admission: 28/02/2021 Date of discharge: 28/02/2021\nDiagnosis at discharge:\n- Emergency room admission\nPast medical history:\n- HTN (since 1986)\n- T2DM (since 2005)\n- Pre-DM (since 2006)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 2006)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2006)\n- CKD stage 1 (since 2011)\n- Dyslipidaemia (since 2012)\n- No history of asthma or COPD.\nCourse in hospital:\nAdmitted for emergency room admission. Managed with supportive care and monitoring. Condition\nimproved and stable at discharge.\nCLX-P13-D06  |  page 1 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  },
+  {
+   "page": 2,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nGodavari Synthetic General Hospital\nKukatpally, Hyderabad, Telangana\nDISCHARGE SUMMARY (continued)\nAllergies:\n- NKDA (no known drug allergies)\nMedications at discharge:\n- Tab. Simvastatin 10 mg 0-0-1\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Hydrochlorothiazide 25 mg 1-0-0\n- Tab. Metformin 500 mg 1-0-1 after food\nFollow-up:\nReview in outpatient clinic after 2 weeks with blood reports.\nCLX-P13-D06  |  page 2 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

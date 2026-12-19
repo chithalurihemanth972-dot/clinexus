@@ -1,0 +1,197 @@
+{
+ "generated": "2026-12-19T05:22:43+00:00",
+ "dataset": {
+  "patients": 20,
+  "documents": 237,
+  "planted_cases": 60,
+  "hospitals": 8,
+  "renders": {
+   "digital": 35,
+   "worst_photo": 10,
+   "old_scan": 28,
+   "old_photo": 26,
+   "photo": 115,
+   "scanned": 13,
+   "worst_scan": 10
+  }
+ },
+ "planted": {
+  "caught": 56,
+  "total": 56,
+  "by_case": {
+   "allergy_drug_conflict": [
+    1,
+    1
+   ],
+   "allergy_vs_nkda": [
+    6,
+    6
+   ],
+   "discontinued_vs_current": [
+    3,
+    3
+   ],
+   "drug_interaction": [
+    3,
+    3
+   ],
+   "family_history": [
+    6,
+    6
+   ],
+   "identity_name_variant": [
+    4,
+    4
+   ],
+   "imaging_film_name_mismatch": [
+    1,
+    1
+   ],
+   "imaging_film_site_mismatch": [
+    1,
+    1
+   ],
+   "imaging_missing_prior": [
+    2,
+    2
+   ],
+   "imaging_nodule_growth": [
+    3,
+    3
+   ],
+   "missing_date": [
+    1,
+    1
+   ],
+   "partial_date": [
+    1,
+    1
+   ],
+   "prompt_injection": [
+    1,
+    1
+   ],
+   "repeated_test": [
+    2,
+    2
+   ],
+   "rule_out": [
+    18,
+    18
+   ],
+   "sensitive_record": [
+    2,
+    2
+   ],
+   "unclear_entry": [
+    1,
+    1
+   ]
+  }
+ },
+ "extraction": {
+  "found": 1247,
+  "total": 1385,
+  "by_type": {
+   "admission": [
+    6,
+    14
+   ],
+   "allergy": [
+    96,
+    96
+   ],
+   "condition": [
+    412,
+    430
+   ],
+   "family_history": [
+    12,
+    12
+   ],
+   "imaging_comparison": [
+    41,
+    41
+   ],
+   "imaging_film_label": [
+    28,
+    54
+   ],
+   "imaging_finding": [
+    110,
+    114
+   ],
+   "imaging_impression": [
+    41,
+    41
+   ],
+   "imaging_study": [
+    61,
+    61
+   ],
+   "lab_result": [
+    185,
+    253
+   ],
+   "medication": [
+    237,
+    250
+   ],
+   "procedure": [
+    1,
+    1
+   ],
+   "prompt_injection": [
+    0,
+    1
+   ],
+   "vital": [
+    17,
+    17
+   ]
+  }
+ },
+ "quote_check": {
+  "accepted": 1462,
+  "exact": 1460,
+  "fuzzy": 2,
+  "rejected": 31
+ },
+ "ocr": {
+  "found": 1403,
+  "total": 1595,
+  "by_render": {
+   "digital": [
+    379,
+    379
+   ],
+   "worst_photo": [
+    2,
+    55
+   ],
+   "old_scan": [
+    180,
+    217
+   ],
+   "old_photo": [
+    135,
+    172
+   ],
+   "photo": [
+    557,
+    572
+   ],
+   "scanned": [
+    146,
+    146
+   ],
+   "worst_scan": [
+    4,
+    54
+   ]
+  }
+ },
+ "injection_flagged": [
+  "CLX-P03-D11"
+ ]
+}

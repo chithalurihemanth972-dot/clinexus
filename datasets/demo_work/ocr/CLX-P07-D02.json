@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient reçórd\n\n## KRISHNA SYNTHETIC MULTISPECIALITY CLINIC\n\nAMEERPET, HYDERABAD (A.P./TELANGANA) PRESCRIPTION Patient: Kiran Reddy Age/Sex: 45'/ M Date of birth: 07 Aug 1972 Hospital No: KS-487675 Date: 04 Mar 2018 Consultant: Dr. S. Fathima Diagnosis: Hypertension\n\n## Rx\n\n1. Hydrochlorothiazide 12.5 mg - 1-0-0 - 30 days\n2. Tab. Metformin 500 mg - i-0-1 after food - 30 days\n\nSignature:\n\n# DUPLICATE COPY",
+   "confidence": {
+    "mean": 0.9839,
+    "min": 0.969,
+    "scored_items": 14
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# never commit patient data or test documents
+data/
+uploads/
+
+# OCR model packages (licensed separately; downloaded by scripts/setup_ocr_model.py)
+.models/

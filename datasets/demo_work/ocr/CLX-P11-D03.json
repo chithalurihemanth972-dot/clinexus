@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P11-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "EpHETC DOCUDd garecaed tnt da, nt a nl paten raae\n\nDECCAN SYNTHETIC MEDICAL CENTRE plcONOERABAO, mbErÁsan (A.P.FTELANCANA)\n\nKeemage PRESCRIPTION Patijent : Fijay Pranid Age/Sek: 62/ M Date of bisth' 1995-05-18 Hompital No: D0-264417\n\n•Date: 2018-02-22 Consultanț: Dr. S. Pathima\n\nDiagnonis: Typk II Diabtes Mallitue\n\nBUN 2. Tab. Hydbochlorothiaride 25 mg - 1-p-8 Te aape NairD-\n\n3. tab. Metfoimis 509 ag - L.0.l aftei food\n\nBas\n\ndays\n\nSignagoré:",
+   "confidence": {
+    "mean": 0.6719,
+    "min": 0.29,
+    "scored_items": 18
+   }
+  }
+ ]
+}

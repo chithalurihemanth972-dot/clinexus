@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P11-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Godavari Synthetic General Hospital\n\nKukatpally, Hyderabad, Telangana\n\n## PRESCRIPTION - CARDIOLOGY\n\nPatient: Vijay Prasad Age/Sex: 67 / M Date of birth: 18/05/1955 Hospital No: GS-604491 Date: 13/01/2023 Consultant: Dr. P. Lavanya Diagnosis: Atrial fibrillation\n\n1. Tab. Warfarin 5 mg - 0-0-1 - INR monitoring\n\nSignature:",
+   "confidence": {
+    "mean": 0.9944,
+    "min": 0.984,
+    "scored_items": 11
+   }
+  }
+ ]
+}

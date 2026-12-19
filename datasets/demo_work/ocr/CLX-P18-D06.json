@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P18-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Madhavi Naidu Age/Sex: 66 / F\n\nDate of birth: 24/08/1958 Hospital No: HS-760640\n\nDate: 25/05/2025 Consultant: Dr. K. Srinivasa Rao Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion. Impression:\n\nNo radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9929,
+    "min": 0.986,
+    "scored_items": 15
+   }
+  }
+ ]
+}

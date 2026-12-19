@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Deccan Synthetic Medical Centre\n\nSecunderabad, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - CT CHEST\n\nPatient: Jyothi Goud Age/Sex: 27 / F Date of birth: 1994-10-28 Hospital No: DS-688435 Date: 2022-02-27 Consultant: Dr. S. Fathima Examination: CT - Chest Clinical indication: Fever and cough for 5 days. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nConsolidation in the right lower lobe with air bronchograms.\n\nImpression: Right lower lobe pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9923,
+    "min": 0.971,
+    "scored_items": 16
+   }
+  }
+ ]
+}

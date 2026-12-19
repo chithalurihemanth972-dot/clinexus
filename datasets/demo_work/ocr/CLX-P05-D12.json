@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P05-D12",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nBanjara Synthetic Hospital\nBanjara Hills, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Jyothi Goud Age/Sex: 31 / F\nDate of birth: 28-10-1994 Hospital No: BS-563159\nDate: 15-11-2025 Consultant: Dr. R. Chandrasekhar\nReason for visit:\nNormal pregnancy.\nPast medical history:\n- HTN (since 2012)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\n- Shellfish (non-drug)\nCurrent medications:\n- Tab. Lisinopril 10 mg 1-0-0\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P05-D12  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

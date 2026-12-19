@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P11-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Vijay Prasad Age/Sex: 69 / M Date of birth: 18/05/1955 Hospital No: HS-810120\n\nDate: 17/01/2025 Consultant: Dr. N. Deepthi Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9939,
+    "min": 0.983,
+    "scored_items": 15
+   }
+  }
+ ]
+}

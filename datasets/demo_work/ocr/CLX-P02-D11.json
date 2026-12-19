@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SAMPLE MRI IMAGES - public de-identified dataset; patient name, hospital and labels are synthetic\n\n# HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE\n\n### RAVI ACHARI 43Y/M ID HS-573288\n\n# MRI BRAIN COR SURVEY 13-SEP-2021\n\nTE 150\n\nIm\n\nPeA0\n\nbsne\n\nTAE\n\nm 4",
+   "confidence": {
+    "mean": 0.748,
+    "min": 0.314,
+    "scored_items": 11
+   }
+  }
+ ]
+}

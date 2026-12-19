@@ -1,0 +1,27 @@
+{
+ "doc_id": "CLX-P08-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "### DISCHARGE SUMMARY Patient: Mahesh Yadav Age/Sex: 69 / M Date of birth: 18 Sep 1955 Hospital No: KS-824542\n\nDate: 22 Dec 2024 Consultant: Dr. V. Sowmya Date of admission: 22 Dec 2024 Date of discharge: 22 Dec 2024\n\nDiagnosis at discharge:\n\n- Emergency Encounter Past medical history: Hypertension (since 1973) Type 2 diabetes mellitus (since 1989) Prediabetes (since 1990)\n\n•Neuropathy due to type 2 diabetes mellitus (since 1991) Diabetic retinopathy associated with type II diabetes mellitus (since 2005) •Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2005) Chronic kidney disease stage 1 (since 2006) Coronary Heart Disease (since 2013)\n\nNo history of asthma or COPD.\n\n-N\n\n###### Course in hospital:\n\nAdmitted for emergency encounter. Managed with supportive care and monitoring. Condition improved and stable at discharge.",
+   "confidence": {
+    "mean": 0.9941,
+    "min": 0.986,
+    "scored_items": 25
+   }
+  },
+  {
+   "page": 2,
+   "method": "ocr",
+   "status": "completed",
+   "content": "### DISCHARGE SUMMARY (continued)\n\nAllergies:\n\n- NKDA (no known drug allergies) Medications at discharge:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Simvastatin 20 mg 0-0-1\n- Tab. Metformin 500 mg 1-0-1 after food\n- Tab. Lisinopril 10 mg 1-0-0\n\nStopped: Tab. Amlodipine 5 mg - discontinued at discharge.\n\nFollow-up:\n\nReview in outpatient clinic after 2 weeks with blood reports.",
+   "confidence": {
+    "mean": 0.9961,
+    "min": 0.988,
+    "scored_items": 15
+   }
+  }
+ ]
+}

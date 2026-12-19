@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient relbord\n\nDECCAN SYNTHETIC MEDICAL CENTRE\n\nSECUNDERABAD, HYDERABAD (A.P./TELANGANA)\n\n1402ema\n\nOUTPATIENT CONSULTATION\n\nPatient: Ravi Achari Age/Sex: 40 / M Date of birth: 1977-10-14 Hospital No: DS-748856 Date: 2018-03-05 Consultant: Dr. R. Chandrasekhar. Reason for visit: Viral sinusitis. Past medical history:\n\nHypertension (since 1995) No history of asthma or COPD.\n\nAllergies:\n\nPenicillin 4 - reaction not recorded Eggs (edible) (non-drug)\n\nCurrent medications: Tab. Hydrochlorothiazide 25 mg 1-0-0\n\nMed\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.\n\nMRD\n\n# CERTIFIED COP",
+   "confidence": {
+    "mean": 0.9259,
+    "min": 0.167,
+    "scored_items": 24
+   }
+  }
+ ]
+}

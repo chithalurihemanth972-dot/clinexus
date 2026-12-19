@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - genprated test data, not a real patient record\n\nBANJARA SYNTHETIC HOSPITAL\n\nBANJARA HILLS, HYDERABAD (A.P./TELANGANA)\n\nPRESCRIPTION\n\nPatient: Anil Murthy Age/Sex: 34 / M Date of birth: 26-09-1983 Hospital No: BS-978241 Date: 08-01-2018 Consultant: Dr. V. Sowmya\n\nDiagnosis: T2DM\n\nRx\n\n. Tab. Anlodipine 2.5 m - 1-- - 30 EC 1. Tab. Metformin 500 mg - 1-0-1'after food - 30 days\n\n# ICAL BECORDS\n\nCOPy\n\nSignature:",
+   "confidence": {
+    "mean": 0.9517,
+    "min": 0.716,
+    "scored_items": 15
+   }
+  }
+ ]
+}

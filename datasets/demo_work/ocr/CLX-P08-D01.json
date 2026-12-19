@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, hot a real patient record\n\nGODAVARI SYNTHETIC GENERAL HOSPITAL\n\nKUKATPALLY, HYDERABAD (A.P./TELANGANA)\n\nHALLY cwnln\n\nM0a\n\nOUTPATIENT CONSULTATION\n\nPatiént: Mahesh Yadav Age/Sex: 62 / M Date of birth: 18/09/1955 Hospital No: GS-200831\n\nDate: 06/02/2018 Consultant: Dr. P. Lavanya Reason for visit: Routine review and medication check. Past medical history:\n\nHTN (since 1973)\n\n- T2DM (since 1989)\n- Pre-DM (since 1990) Neuropathy due to type 2 diabetes mellitus (since 1991) Diabetic retinopathy associated with type II diabetes mellitus (since 2005) Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2005\n\n- CKD stage 1 (since 2006) Coronary Heart Disease (since 2013) No history of asthma or COPD. Allergies:\n- NKDA' (no known drug allergies) Current medications:\n\n-Inj. Insulin Human Isophane 70 units as directed (units per chast)\n\nTab. Simvastatin 20 mg 0-0-1 MEDICAL RECORDS - COPY Tab. Metformin 500 mg 1-0-1 after food Tab. Lisinopril 10 mg 1-0-0\n\n- Tab. Amlodipine 5 mg 1-0-0\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9321,
+    "min": 0.249,
+    "scored_items": 35
+   }
+  }
+ ]
+}

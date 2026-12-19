@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# Deccan Synthetic Medical Centre\n\nSecunderabad, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - CT CHEST\n\nPatient: Kiran Reddy Age/Sex: 48 / M Date of birth: 1972-08-07 Hospital No: DS-210879 Date: 2020-12-28 Consultant: Dr. K. Srinivasa Rao Examination: CT - Chest Clinical indication: Follow-up of lung nodule. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nA 10 mm solid nodule is seen in the right upper lobe. No mediastinal lymphadenopathy. No pleural effusion.\n\nImpression:\n\nSolitary right upper lobe pulmonary nodule. Clinical correlation and follow-up advised. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9915,
+    "min": 0.977,
+    "scored_items": 17
+   }
+  }
+ ]
+}

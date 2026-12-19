@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUIMENT - generated test data, not a real patient record\n\n# MUSI SYNTHETIC HEART &p; DIABETES CLINIC\n\nDILSUKHNAGAR, HYDERABAD (A,P./TELANGANA)\n\n0 20 0\n\n# RADIOLOGY REPORT - MRI BRAIN Patient: Anil Murthy Age/Sex: 35 / M Date of birth: 26.09.1983 Hospital No: MS-365412\n\nDate: 19.03.2019 Consultant: Dr. V. Sowmya Examination: MRI - Brain Clinical indication: Headache and dizziness. Comparison: No prior imaging available for comparison. Findings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x\n\n0.45 cm.\n\nNo diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in\n\nsize.\n\nImpression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9646,
+    "min": 0.499,
+    "scored_items": 22
+   }
+  }
+ ]
+}

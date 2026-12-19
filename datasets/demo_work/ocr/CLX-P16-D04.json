@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P16-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nGolconda Synthetic Diagnostics Laboratory\nMadhapur, Hyderabad, Telangana\nLABORATORY REPORT\nPatient: Ravi Varma Age/Sex: 63 / M\nDate of birth: 26-Oct-1960 Hospital No: GS-166624\nDate: 10-Jul-2024 Consultant: Dr. A. Mohan Krishna\nSample collected: 10-Jul-2024 Report status: Final\nTest\nResult\nUnits\nReference range\nFlag\nHbA1c\n3.9\n%\n4.0 - 5.6\nL\nGlucose (fasting)\n113.5\nmg/dL\n70 - 100\nH\nTotal cholesterol\n233.4\nmg/dL\n< 200\nH\nLDL cholesterol\n144.8\nmg/dL\n< 100\nH\nHDL cholesterol\n56.0\nmg/dL\n> 40\nTriglycerides\n163.3\nmg/dL\n< 150\nH\neGFR\n57.8\nmL/min/1.73m2\n> 60\nL\nVerified by: Lab-in-charge (synthetic)\nCLX-P16-D04  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

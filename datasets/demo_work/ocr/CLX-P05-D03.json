@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# BANJARA SYNTHETIC HOSPITAL\n\nBANJARA HILLS, HYDERABAD (A.P./TELANGANA)\n\nCa Et\n\nPRESCRIPTION Patient: Jyothi Goud Age/Sex: 24 / F Date of birth: 28-10-1994 Hospital No: BS-563159\n\nDate: 08-12-2018 Consultant: Dr. A. Mohan Krishna\n\nDiagnosis: HTN\n\n## Rx\n\n1. Tab. Lisinopril 10 mg - 1-0-0 - 30 days\n\nSignature:\n\n# MEDICAL RECORDS - COPY",
+   "confidence": {
+    "mean": 0.9302,
+    "min": 0.264,
+    "scored_items": 14
+   }
+  }
+ ]
+}

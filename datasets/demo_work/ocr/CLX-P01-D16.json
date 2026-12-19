@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D16",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Deccan Synthetic Medical Centre\n\nSecunderabad, Hyderabad, Telangana\n\n## PRESCRIPTION\n\nPatient: Venkatesh Varma Age/Sex: 68 / M Date of birth: 1956-07-28 Hospital No: DS-683592 Date: 2024-09-05 Consultant: Dr. N. Deepthi Diagnosis: Acute pharyngitis Allergies: Not known\n\nRx\n\n1. Cap. Amoxicillin 500 mg - 1-1-1 - 5 days\n2. Tab. Paracetamol 650 mg - SOS\n\nSignature:",
+   "confidence": {
+    "mean": 0.991,
+    "min": 0.962,
+    "scored_items": 14
+   }
+  }
+ ]
+}

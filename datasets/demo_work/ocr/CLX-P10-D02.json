@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "DC D0QT-peran e ds, n aead pacd meand NALLAMALA SYNTHETIC FAMILY CLINIC\n\n## UPPAL, STDERARÃO (N.P.ATELANCANAO PRESCRIPTION\n\nPalient:, Brigivas Chowdary Age/Sex: 62./ Date of birth: 20/09/55'Hospital Nol 88-222420 Datke: 10/07/16 Consultanty Dr. M. Harsha Vardhan Diagnosis: Type II. Diabetes Mallitus\n\n4is\n\n1. Tab. Metförmin 500 mg - 1-0-1 after food - 30 days\n\nSignature::\n\nMEDICAL RECORDS -.COPY\n\nCLPs02 |sape1 |alel aas aerdeion Syrtea Ppate2",
+   "confidence": {
+    "mean": 0.7874,
+    "min": 0.174,
+    "scored_items": 14
+   }
+  }
+ ]
+}

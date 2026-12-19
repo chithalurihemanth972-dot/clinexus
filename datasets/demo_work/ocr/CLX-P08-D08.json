@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Godavari Synthetic General Hospital\n\nKukatpally, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI LUMBAR SPINE\n\nPatient: Mahesh Yadav Age/Sex: 68 / M Date of birth: 18/09/1955 Hospital No: GS-200831 Date: 22/08/2024 Consultant: Dr. S. Fathima Examination: MRI - Lumbar Spine Clinical indication: Low back pain radiating to left leg. Comparison: Previous MRI dated 24/01/2021 (outside hospital). Findings:\n\nL4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study.\n\nL5-S1 disc desiccation. Impression:\n\nProgressive L4-L5 disc bulge. No cord compression. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9929,
+    "min": 0.966,
+    "scored_items": 17
+   }
+  }
+ ]
+}

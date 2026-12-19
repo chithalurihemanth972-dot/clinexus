@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P11-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\n# Ameerpet, Hyderabad, Telangana\n\nPRESCRIPTION\n\nPatient: Vijay Prasad Age/Sex: 67 / M Date of birth: 18 May 1955 Hospital No: KS-562155 Date: 14 Mar 2023 Consultant: Dr. K. Srinivasa Rao\n\n1. Tab. Aspirin 150 mg - 0-1-0 - 30 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.9875,
+    "min": 0.963,
+    "scored_items": 10
+   }
+  }
+ ]
+}

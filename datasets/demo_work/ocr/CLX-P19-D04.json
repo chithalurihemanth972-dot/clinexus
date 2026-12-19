@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P19-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n## LABORATORY REPORT\n\nPatient: Sravani Reddy Age/Sex: 53 / F Date of birth: 01-Apr-1971 Hospital No: GS-270534 Date: 27-Jul-2024 Consultant: Dr. M. Harsha Vardhan\n\nSample collected: 27-Jul-2024 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 7.2 | % | 4.0 - 5.6 | H |\n| Glucose (fasting) | 113.7 | mg/dL | 70 - 100 |  |\n| Total cholesterol | 235.9 | mg/dL | < 200 | H |\n| LDL cholesterol | 144.5 | mg/dL | < 100 | H |\n| HDL cholesterol | 53.6 | mg/dL | > 40 |  |\n| Triglycerides | 189.2 | mg/dL | < 150 | H |\n| eGFR | 131.0 | mL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9841,
+    "min": 0.896,
+    "scored_items": 47
+   }
+  }
+ ]
+}

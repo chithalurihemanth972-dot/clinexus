@@ -1,0 +1,35 @@
+{
+ "sheet_hash": "565ecbd8fb22ac6b",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This record describes a 31-year-old woman based on 12 documents from 5 hospitals covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Hypertension was first recorded in 2012, and a key event of pregnancy occurred in April 2024.",
+   "cites": [
+    "C1",
+    "H1"
+   ]
+  },
+  {
+   "text": "Documented allergies include Penicillin V and Shellfish. Records show allergy records disagree: Penicillin V versus NKDA.",
+   "cites": [
+    "A1",
+    "A2",
+    "X1"
+   ]
+  },
+  {
+   "text": "LDL cholesterol was 78.2 in March 2025, and triglycerides were 98.4 milligrams per stone in March 2025.",
+   "cites": [
+    "L1",
+    "L2"
+   ]
+  }
+ ]
+}

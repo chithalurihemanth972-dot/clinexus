@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC IMAGE - generated test data, not a real scan\n\n# BANJARA SYNTHETIC HOSPITAL RAVI ACHARI 46Y/M ID BS-142104 MRI LUMBAR SPINE 26-JUN-2024\n\nIm 1 Im 2 Im 3\n\nIm 4\n\nIm 7\n\nIm 10\n\nIm 5\n\nIm 8\n\nIm 11\n\nim 6\n\nIm 9",
+   "confidence": {
+    "mean": 0.9472,
+    "min": 0.809,
+    "scored_items": 16
+   }
+  }
+ ]
+}

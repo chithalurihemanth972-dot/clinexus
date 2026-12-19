@@ -1,0 +1,38 @@
+{
+ "sheet_hash": "c0c1ced930a26e6e",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 52-year-old man has 14 documents from 4 hospitals covering the years 2017 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1990, prediabetes since 1995, diabetes mellitus type 2 since 2000, diabetic retinopathy since 2006, diabetic macular oedema since 2008, and diabetic neuropathy since 2009.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "text": "No allergy is documented in these records. Records show alert high nodule size increasing: 8 mm in 2017 to 10 mm in 2020 to 14 mm in 2024.",
+   "cites": [
+    "A1",
+    "X1"
+   ]
+  },
+  {
+   "text": "Notable test changes include HbA1c from 2.7 in Jun 2024 to 2.9 in May 2025 and eGFR from 33.7 mL/min/1.73m2 in Jun 2024 to 47.4 mL/min/1.73m2 in May 2025.",
+   "cites": [
+    "L1",
+    "L4"
+   ]
+  }
+ ]
+}

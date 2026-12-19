@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P20-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Madhavi Patnaik Age/Sex: 50 / F Date of birth: 24/09/1973 Hospital No: HS-832589 Date: 01/04/2024 Consultant: Dr. A. Mohan Krishna Examination: MRI - Brain Clinical indication: Giddiness on standing. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size.\n\nImpression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9943,
+    "min": 0.982,
+    "scored_items": 18
+   }
+  }
+ ]
+}

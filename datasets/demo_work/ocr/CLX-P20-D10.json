@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P20-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Nallamala Synthetic Family Clinic\n\nUppal, Hyderabad, Telangana\n\n## OUTPATIENT FOLLOW-UP NOTE\n\nPatient: Madhavi Patnaik Age/Sex: 51 / F Date of birth: 24/09/73 Hospital No: NS-391102 Date: 19/05/25 Consultant: Dr. R. Chandrasekhar\n\nReason for visit:\n\nReview of chronic conditions. Past medical history:\n\n- Hypertension (since 1991)\n- Type II Diabetes Mellitus (since 2010) Diabetic retinopathy associated with type II diabetes mellitus (since 2013) -Neuropathy due to type 2 diabetes mellitus (since 2015)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2016) -Chronic Kidney Disease Stage I (since 2019)\n- Hyperlipidaemia (since 2021)\n- No history of asthma or COPD.\n\nAllergies:\n\n- NKDA (no known drug allergies)\n- Allergy to mould (non-drug)\n- House dust mite allergy (non-drug) Current medications:\n- Tab. Simvastatin 10 mg 0-0-1\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Atenolol 50 mg 1-0-0\n- Inh. Fluticasone Propionate 0.044 mg 1-0-0\n- Inh. Albuterol 0.09 mg 1-0-0 Vitals: BP 122/78 mmHg, BMI 28.9 kg/m2\n\nPlan: Continue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9898,
+    "min": 0.976,
+    "scored_items": 32
+   }
+  }
+ ]
+}

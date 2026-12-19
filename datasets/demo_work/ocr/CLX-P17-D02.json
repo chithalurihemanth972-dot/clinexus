@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P17-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# DECCAN SYNTHETIC MEDICAL CENTRE\n\nSECUNDERABAD, HYDERABAD (A.P./TELANGANA)\n\n2\\*\\*\\*-\\*-\\*-\\*\\*\\*-\\*\\*\\*\\*-\\*-2=--\\*\\*\\*\\*\\*\\*-\\*=2\\*\\*---\\*\\*\\* P 00\n\nPRESCRIPTION Patient: Anusha Kumar Age/Sex: 56 / F Date of Birth: 1962-03-08 Hospital No: DS-694754 Date: 2018-06-18 Consultant: Dr. R. Chandrasekhar Diagnosis: Hypertension\n\nRx\n\n1. Tab. Atenolol 50 mg - 1-0-0 - 30 days\n2. Tab. Metformin 500 mg - 1-0-1 after food - 30 days\n\nSignature:\n\nRECEIVED",
+   "confidence": {
+    "mean": 0.9018,
+    "min": 0.307,
+    "scored_items": 16
+   }
+  }
+ ]
+}

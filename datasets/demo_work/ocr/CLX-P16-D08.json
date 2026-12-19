@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P16-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# BANJARA SYNTHETIC HOSPITAL RAVI VARMA 59Y/M ID BS-521277\n\nMRI BRAIN AX FLAIR 03-FEB-2020\n\nIm 1 Im 2\n\nIm 3 Im 4",
+   "confidence": {
+    "mean": 0.956,
+    "min": 0.884,
+    "scored_items": 9
+   }
+  }
+ ]
+}

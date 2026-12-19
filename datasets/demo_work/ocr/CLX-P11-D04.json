@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P11-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n## LABORATORY REPORT\n\nPatient: Vijay Prasad Age/Sex: 69 / M Date of birth: 18-May-1955 Hospital No: GS-864547 Date: 19-Jul-2024 Consultant: Dr. S. Fathima\n\nSample collected: 19-Jul-2024 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 3.0 | % | 4.0 - 5.6 | L |\n| Glucose (fasting) | 69.7 | mg/dL | 70 - 100 | L |\n| Total cholesterol | 165.9 | mg/dL | < 200 |  |\n| LDL cholesterol | 71.0 | mg/dL | < 100 |  |\n| HDL cholesterol | 73.0 | mg/dL | > 40 |  |\n| Triglycerides | 109.8 | mg/dL | < 150 |  |\n| eGFR | 75.9 | mL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9863,
+    "min": 0.883,
+    "scored_items": 45
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P17-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nMusi Synthetic Heart & Diabetes Clinic\nDilsukhnagar, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Anusha Kumar Age/Sex: 62 / F\nDate of birth: 08.03.1962 Hospital No: MS-154328\nDate: 10.01.2025 Consultant: Dr. R. Chandrasekhar\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- Hypertension (since 1980)\n- Type 2 diabetes mellitus (since 1993)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 2007)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2007)\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2012)\n- Chronic kidney disease stage 1 (since 2024)\n- Prediabetes (since 2024)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\nCurrent medications:\n- Tab. Atenolol 50 mg 1-0-0\n- Inj. Insulin Lispro 100 units as directed (units per chart)\n- Tab. Metformin 500 mg 1-0-1 after food\nVitals: BP 104/77 mmHg, BMI 41.0 kg/m2\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P17-D09  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

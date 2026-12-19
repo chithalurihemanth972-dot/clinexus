@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n## LABORATORY REPORT\n\nPatient: Kiran Reddy Age/Sex: 51 / M Date of birth: 07-Aug-1972 Hospital No: GS-819352 Date: 17-Jun-2024 Consultant: Dr. P. Lavanya\n\nSample collected: 17-Jun-2024 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 2.7 |  | 4.0 - 5.6 | L |\n| Glucose (fasting) | 70.0 | mg/dL | 70 - 100 |  |\n| Total cholesterol | 172.0 | mg/dL | < 200 |  |\n| LDL cholesterol | 68.5 | mg/dL | < 100 |  |\n| HDL cholesterol | 76.3 | mg/dL | > 40 |  |\n| Triglycerides | 135.9 | mg/dL | < 150 |  |\n| eGFR | 33.7 | mL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9885,
+    "min": 0.941,
+    "scored_items": 43
+   }
+  }
+ ]
+}

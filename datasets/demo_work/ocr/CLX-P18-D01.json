@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P18-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nMUSI SYNTHETIC HEART &; DIABETES CLINIC\n\nDILSUKHNAGAR, HYDERABAD (A.P./TELANGANA)\n\n2 0 e\n\n# OUTPATIENT CONSULTATION\n\nPatient: Madhavi Naidu Age/Sex: 59 / F Date of birth: 24.08.1958 Hospital No: MS-913179 Date: 01.04.2018 Consultant: Dr. V. Sowmya\n\nReason for visit: Routine review and medication check. Past medical history: Hypertension (since 1976)\n\n- Type 2 diabetes mellitus (since 1995) Neuropathy due to type 2 diabetes mellitus (ince 2002) Diabetic retinopathy associated with type II diabetes mellitus (since 2004)\n- CorQnary Heart Disease (since 2013) Nonproliferative diabetic retinopathy due to type.2 diabetes mellitus (since\n\n2014\n\n- Chronic kidney disease stage 1 (since 2018) No history of asthma or COPD. RECEIVED Family history:\n- Mother: type 2 diabetes mellitus. Father: hypertension. Allergies:\n- NKDA (no known drug allergies)\n\nCurrent medications: Tab. Amlodipine 5 mg 1-0-0 Tab. Simvastatin 20 mg 0-0-1 Plan: Continue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9658,
+    "min": 0.447,
+    "scored_items": 31
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P04-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "BANJARA SYNTHETIC HOSPITAL\n\nBANJARA HILLS, HYDERABAD (A.P./TELANGANÁ)\n\n## RADIOLOGY REPORT - CT CHEST\n\nPatient: Anil Reddy Age/Sex: 49 / M Date of birth: 23-04-1968 Hospital No: BS-926471 Date: 03-06-2017 Consultant: Dr. N. Deepthi Examination: CT - Chest Clinical indication: Chronic cough. Smoker. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nA 8 mm solid nodule is seen in the right upper lobe. No mediastinal lymphadenopathy. No pleural effusion.\n\nImpression:\n\nSolitary right upper lobe pulmonary nodule. Clinical correlation and follow-up advised.\n\n# DUPLICATE COPY\n\nReported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9838,
+    "min": 0.948,
+    "scored_items": 19
+   }
+  }
+ ]
+}

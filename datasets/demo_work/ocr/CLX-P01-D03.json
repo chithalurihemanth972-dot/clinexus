@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCÚMENT - generated test data, not a real patient record\n\nGODAVARI SYNTHETIC GENERAL HOSPITAL\n\nKUKATPALLY, HYDERABAD (A.P./TELANGANA)\n\n2 a aa\n\nPRESCRIPTION Patient: Venkatesh Varma Age/Sex: 63 / M Date of birth: 28/07/1956 Hospital No: GS-404083\n\nDate: 14/12/2019 Consultant: Dr. S. Fathima Diagnosis: T2DM\n\nRx\n\n1. Tab. Metformin 500 mg - 1-0-1 after food 30 days\n2. Tab. Amlodipine 2.5 mg - 1-0-0 - 30 days\n\nSignature:\n\n# DUPLICATE COPY",
+   "confidence": {
+    "mean": 0.9496,
+    "min": 0.411,
+    "scored_items": 16
+   }
+  }
+ ]
+}

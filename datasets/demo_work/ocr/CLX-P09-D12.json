@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P09-D12",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Godavari Synthetic General Hospital\n\n## Kukatpally, Hyderabad, Telangana\n\n## ART CENTRE PRESCRIPTION - CONFIDENTIAL\n\nPatient: Rajesh Kumar Age/Sex: 61 / M Date of birth: 11/10/1959 Hospital No: GS-948384 Date: 10/05/2021 Consultant: Dr. M. Harsha Vardhan\n\n1. Tab. Tenofovir/Lamivudine/Dolutegravir (TLD) - 1-0-0 - 30 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.9905,
+    "min": 0.971,
+    "scored_items": 10
+   }
+  }
+ ]
+}

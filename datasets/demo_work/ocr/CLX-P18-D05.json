@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P18-D05",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "арю рр оwс\n\n# Golconda Synthetic Diagnostics Laboratory\n\nMaghapur, Hylerabet, Talangaht\n\nLABORATORY REPORT\n\nPatlent: Madhavi Naidu Age/Sex: 06 / F Date of birth: 24-Aug-1958 Hoapital No.: G8-609256\n\nDate: 27-Agr-2025 Conscltant: Dr. B. Dhandrasekhar\n\nSample collected: 27-Ag-2025 Report alatus: Final\n\nTeat\n\n<table>\n<tr>\n<td>HOASE</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td>Raeult</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Ghicoee (ealing)</td>\n<td></td>\n<td>Units</td>\n<td></td>\n</tr>\n<tr>\n<td>Totael cholestenol</td>\n<td>1229</td>\n<td></td>\n<td>Reference range</td>\n</tr>\n<tr>\n<td>LDX choldint</td>\n<td>226</td>\n<td>mgnt</td>\n<td>4.0-56</td>\n</tr>\n<tr>\n<td>HOL cholestersl</td>\n<td>140S</td>\n<td>mgat</td>\n<td>78 -100</td>\n</tr>\n<tr>\n<td>Tngtycendes</td>\n<td></td>\n<td>mg/a</td>\n<td>• 200</td>\n</tr>\n<tr>\n<td>KGFR</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td>172.s</td>\n<td>mgnt</td>\n<td>Cha hande</td>\n</tr>\n<tr>\n<td rowspan=\"2\">Verifled by: Lab-in charge (tynthetic)</td>\n<td>54,4</td>\n<td>mgna</td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td>р9а/1 73н2</td>\n<td>• t5a</td>\n</tr>\n</table>\n\nthe\n\nDUPLICATE COPY",
+   "confidence": {
+    "mean": 0.6752,
+    "min": 0.262,
+    "scored_items": 41
+   }
+  }
+ ]
+}

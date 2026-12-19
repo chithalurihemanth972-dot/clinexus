@@ -1,0 +1,43 @@
+{
+ "sheet_hash": "462c166999fc7775",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 68-year-old man has 18 documents from 7 hospitals or centres covering the years 2017 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include prediabetes since 1993, diabetes mellitus type 2 since 1996, hypertension since 1996, and coronary artery disease in 2022, with an NSTEMI and angioplasty with stent in Feb 2022.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C5",
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "text": "Documented allergies include animal dander, mold, and penicillin V, and records show multiple alerts including amoxicillin prescribed despite allergy, allergy record disagreement, a drug interaction, and an increasing nodule size.",
+   "cites": [
+    "A1",
+    "A2",
+    "A3",
+    "X1",
+    "X2",
+    "X3",
+    "X4"
+   ]
+  },
+  {
+   "text": "Notable test changes include HbA1c from 6.0 % in Dec 2018 to 5.8 % in Jun 2025, and a solitary right upper lobe pulmonary nodule.",
+   "cites": [
+    "L1",
+    "I2"
+   ]
+  }
+ ]
+}

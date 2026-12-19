@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Deccan Synthetic Medical Centre\n\n## Secunderabad, Hyderabad, Telangana\n\nPRESCRIPTION Patient: Jyothi Goud Age/Sex: 23 / F Date of birth: 1994-10-28 Hospital No: DS-688435 Date: 2018-01-20 Consultant: Dr. M. Harsha Vardhan Diagnosis: Hypertension\n\nRx\n\n1. Tab. Lisinopril 10 mg - 1-0-0 - 30 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.9858,
+    "min": 0.962,
+    "scored_items": 12
+   }
+  }
+ ]
+}

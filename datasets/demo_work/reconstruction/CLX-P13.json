@@ -1,0 +1,1219 @@
+{
+ "patient": {
+  "patient_code": "CLX-P13",
+  "name": "Sai Kumar Iyer",
+  "birth_date": "1968-02-11",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P13-D01",
+   "hospital": "Nallamala Synthetic Family Clinic",
+   "doc_type": "consultation_note",
+   "document_date": "2018-02-12",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 14
+  },
+  {
+   "doc_id": "CLX-P13-D02",
+   "hospital": "Nallamala Synthetic Family Clinic",
+   "doc_type": "prescription",
+   "document_date": "2018-02-12",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P13-D03",
+   "hospital": "Nallamala Synthetic Family Clinic",
+   "doc_type": "prescription",
+   "document_date": "2018-02-12",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P13-D04",
+   "hospital": "Nallamala Synthetic Family Clinic",
+   "doc_type": "lab_report",
+   "document_date": "2024-06-11",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P13-D05",
+   "hospital": "Nallamala Synthetic Family Clinic",
+   "doc_type": "lab_report",
+   "document_date": "2025-03-04",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P13-D06",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "discharge_summary",
+   "document_date": "2021-02-28",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 15
+  },
+  {
+   "doc_id": "CLX-P13-D07",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2025-05-05",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P13-D08",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2022-12-11",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P13-D09",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2022-12-11",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P13-D10",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "follow_up_note",
+   "document_date": "1968-02-11",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 14
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "1986",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "1986",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Hypertension (since 1986)",
+      "wording": "Hypertension (since 1986)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 1,
+      "date": "1986",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "HTN (since 1986)",
+      "wording": "HTN (since 1986)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "1986",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hypertension (since 1986)",
+      "wording": "Hypertension (since 1986)",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DM2",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "2005",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Type II Diabetes Mellitus (since 2005)",
+      "wording": "Type II Diabetes Mellitus (since 2005)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "T2DM (since 2005)",
+      "wording": "T2DM (since 2005)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "2005",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Type 2 diabetes mellitus (since 2005)",
+      "wording": "Type 2 diabetes mellitus (since 2005)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D02",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Type II Diabetes Mellitus",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D03",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Type II Diabetes Mellitus",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DRETINO",
+    "display": "Diabetic retinopathy",
+    "first_seen": "2006",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Nonproliferative diabetic retinopathy due to type '2 diabetes mellitus (since\n\n2006",
+      "wording": "Nonproliferative diabetic retinopathy due to type '2 diabetes mellitus (since\n\n2006",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2006)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2006)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "2006",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "2006",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "•Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2006)",
+      "wording": "•Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2006)",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREDM",
+    "display": "Prediabetes",
+    "first_seen": "2006",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Prediabetes (since 2006)",
+      "wording": "Prediabetes (since 2006)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Pre-DM (since 2006)",
+      "wording": "Pre-DM (since 2006)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "2006",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Prediabetes (since 2006)",
+      "wording": "Prediabetes (since 2006)",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CKD1",
+    "display": "Chronic kidney disease stage 1",
+    "first_seen": "2011",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2011",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Chronic Kidney Disease Stage I (since 2011)",
+      "wording": "Chronic Kidney Disease Stage I (since 2011)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 1,
+      "date": "2011",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "CKD stage 1 (since 2011)",
+      "wording": "CKD stage 1 (since 2011)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "2011",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "•Chronic kidney disease stage 1 (since 2011)",
+      "wording": "•Chronic kidney disease stage 1 (since 2011)",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "HLD",
+    "display": "Hyperlipidaemia",
+    "first_seen": "2012",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Hyperlipidaemia (since 2012)",
+      "wording": "Hyperlipidaemia (since 2012)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Dyslipidaemia (since 2012)",
+      "wording": "Dyslipidaemia (since 2012)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "2012",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hyperlipidemia (since 2012)",
+      "wording": "Hyperlipidemia (since 2012)",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "1968-02-11",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "1968-02-11",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 2,
+      "date": "2021-02-28",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "HCTZ",
+    "display": "Hydrochlorothiazide",
+    "first_seen": "1968-02-11",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "1968-02-11",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "wording": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "wording": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D02",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tab. Hydrochlorothiazide 25 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Hydrochlorothiazide 25 mg - 1-0-0 - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D03",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tab. Hydrochlorothiazide 25 mg.- 1-0-0 -30 days",
+      "wording": "Tab. Hydrochlorothiazide 25 mg.- 1-0-0 -30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 2,
+      "date": "2021-02-28",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "wording": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "thiazide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "INSULIN",
+    "display": "Insulin",
+    "first_seen": "1968-02-11",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "1968-02-11",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D02",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays",
+      "wording": "Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D03",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays",
+      "wording": "Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30\n\ndays",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 2,
+      "date": "2021-02-28",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "insulin"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "METFORMIN",
+    "display": "Metformin",
+    "first_seen": "1968-02-11",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "1968-02-11",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D02",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D03",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 2,
+      "date": "2021-02-28",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "biguanide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "SIMVASTATIN",
+    "display": "Simvastatin",
+    "first_seen": "1968-02-11",
+    "last_seen": "2021-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital",
+     "Krishna Synthetic Multispeciality Clinic",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D10",
+      "page": 1,
+      "date": "1968-02-11",
+      "document_date": "1968-02-11",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Simvastatin 10 mg 0-0-1",
+      "wording": "Tab. Simvastatin 10 mg 0-0-1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D01",
+      "page": 1,
+      "date": "2018-02-12",
+      "document_date": "2018-02-12",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tab. Simvastatin 10 mg 0-0-1",
+      "wording": "Tab. Simvastatin 10 mg 0-0-1",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D06",
+      "page": 2,
+      "date": "2021-02-28",
+      "document_date": "2021-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "Tab. Simvastatin 10 mg 0-0-1",
+      "wording": "Tab. Simvastatin 10 mg 0-0-1",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "statin"
+    ],
+    "statuses": [
+     "current"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "GLUCOSE",
+    "display": "Glucose",
+    "first_seen": "2024-06-11",
+    "last_seen": "2025-03-04",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D04",
+      "page": 1,
+      "date": "2024-06-11",
+      "document_date": "2024-06-11",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Glucose (fasting)\n95.9\nmg/dL\n70 - 100",
+      "wording": "Glucose (fasting)\n95.9\nmg/dL\n70 - 100",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D05",
+      "page": 1,
+      "date": "2025-03-04",
+      "document_date": "2025-03-04",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Glucnse (fasting) | 973 | mg/t",
+      "wording": "Glucnse (fasting) | 973 | mg/t",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-11",
+      "value": "95.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P13-D04"
+     },
+     {
+      "date": "2025-03-04",
+      "value": "973",
+      "unit": "mg/t",
+      "flag": null,
+      "doc_id": "CLX-P13-D05"
+     }
+    ]
+   },
+   {
+    "key": "HDL",
+    "display": "HDL cholesterol",
+    "first_seen": "2024-06-11",
+    "last_seen": "2024-06-11",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D04",
+      "page": 1,
+      "date": "2024-06-11",
+      "document_date": "2024-06-11",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "HDL cholesterol\n73.3\nmg/dL\n> 40",
+      "wording": "HDL cholesterol\n73.3\nmg/dL\n> 40",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-11",
+      "value": "73.3",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P13-D04"
+     }
+    ]
+   },
+   {
+    "key": "HBA1C",
+    "display": "HbA1c",
+    "first_seen": "2024-06-11",
+    "last_seen": "2024-06-11",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D04",
+      "page": 1,
+      "date": "2024-06-11",
+      "document_date": "2024-06-11",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "HbA1c\n3.3\n%\n4.0 - 5.6\nL",
+      "wording": "HbA1c\n3.3\n%\n4.0 - 5.6\nL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-11",
+      "value": "3.3",
+      "unit": "%",
+      "flag": "L",
+      "doc_id": "CLX-P13-D04"
+     }
+    ]
+   },
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2024-06-11",
+    "last_seen": "2025-03-04",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D04",
+      "page": 1,
+      "date": "2024-06-11",
+      "document_date": "2024-06-11",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "LDL cholesterol\n61.1\nmg/dL\n< 100",
+      "wording": "LDL cholesterol\n61.1\nmg/dL\n< 100",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D05",
+      "page": 1,
+      "date": "2025-03-04",
+      "document_date": "2025-03-04",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "LD% choleaterct | 94.2 | TOe",
+      "wording": "LD% choleaterct | 94.2 | TOe",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-11",
+      "value": "61.1",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P13-D04"
+     },
+     {
+      "date": "2025-03-04",
+      "value": "94.2",
+      "unit": "TOe",
+      "flag": null,
+      "doc_id": "CLX-P13-D05"
+     }
+    ]
+   },
+   {
+    "key": "CHOL",
+    "display": "Total cholesterol",
+    "first_seen": "2024-06-11",
+    "last_seen": "2025-03-04",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D04",
+      "page": 1,
+      "date": "2024-06-11",
+      "document_date": "2024-06-11",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Total cholesterol\n161.4\nmg/dL\n< 200",
+      "wording": "Total cholesterol\n161.4\nmg/dL\n< 200",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D05",
+      "page": 1,
+      "date": "2025-03-04",
+      "document_date": "2025-03-04",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tosal choleatenst, | L1812 | mant",
+      "wording": "Tosal choleatenst, | L1812 | mant",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-11",
+      "value": "161.4",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P13-D04"
+     },
+     {
+      "date": "2025-03-04",
+      "value": "L1812",
+      "unit": "mant",
+      "flag": null,
+      "doc_id": "CLX-P13-D05"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2024-06-11",
+    "last_seen": "2025-03-04",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D04",
+      "page": 1,
+      "date": "2024-06-11",
+      "document_date": "2024-06-11",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Triglycerides\n135.1\nmg/dL\n< 150",
+      "wording": "Triglycerides\n135.1\nmg/dL\n< 150",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D05",
+      "page": 1,
+      "date": "2025-03-04",
+      "document_date": "2025-03-04",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Tingtycarides | 136.2 | Toue",
+      "wording": "Tingtycarides | 136.2 | Toue",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-11",
+      "value": "135.1",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P13-D04"
+     },
+     {
+      "date": "2025-03-04",
+      "value": "136.2",
+      "unit": "Toue",
+      "flag": null,
+      "doc_id": "CLX-P13-D05"
+     }
+    ]
+   },
+   {
+    "key": "EGFR",
+    "display": "eGFR",
+    "first_seen": "2024-06-11",
+    "last_seen": "2024-06-11",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D04",
+      "page": 1,
+      "date": "2024-06-11",
+      "document_date": "2024-06-11",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "eGFR\n47.8\nmL/min/1.73m2\n> 60\nL",
+      "wording": "eGFR\n47.8\nmL/min/1.73m2\n> 60\nL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-11",
+      "value": "47.8",
+      "unit": "mL/min/1.73m2",
+      "flag": "L",
+      "doc_id": "CLX-P13-D04"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P13-D08",
+    "display": "MRI Brain",
+    "first_seen": "2022-12-11",
+    "last_seen": "2022-12-11",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D08",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D08",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D08",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D08",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Midline structures are not displaced.",
+      "wording": "Midline structures are not displaced.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D08",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Ventricles are symmetrical and normal in size.",
+      "wording": "Ventricles are symmetrical and normal in size.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D08",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D08",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2022-12-11",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+     "No diffusion restriction on DWI.",
+     "Midline structures are not displaced.",
+     "Ventricles are symmetrical and normal in size.",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+     "No acute infarct."
+    ]
+   },
+   {
+    "key": "CLX-P13-D09",
+    "display": "MRI Brain",
+    "first_seen": "2022-12-11",
+    "last_seen": "2022-12-11",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D09",
+      "page": 1,
+      "date": "2022-12-11",
+      "document_date": "2022-12-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "MRI BRAIN AX T2 11-DEC-2022",
+      "wording": "MRI BRAIN AX T2 11-DEC-2022",
+      "verification": "exact"
+     }
+    ],
+    "date": "2022-12-11",
+    "findings": []
+   },
+   {
+    "key": "CLX-P13-D07",
+    "display": "DIGITAL RADIOGRAPHY Chest",
+    "first_seen": "2025-05-05",
+    "last_seen": "2025-05-05",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D07",
+      "page": 1,
+      "date": "2025-05-05",
+      "document_date": "2025-05-05",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Digital Radiography - Chest",
+      "wording": "Digital Radiography - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D07",
+      "page": 1,
+      "date": "2025-05-05",
+      "document_date": "2025-05-05",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Lung fields are clear.",
+      "wording": "Lung fields are clear.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D07",
+      "page": 1,
+      "date": "2025-05-05",
+      "document_date": "2025-05-05",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation or effusion.",
+      "wording": "No consolidation or effusion.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P13-D07",
+      "page": 1,
+      "date": "2025-05-05",
+      "document_date": "2025-05-05",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No radiological evidence of pneumonia.",
+      "wording": "No radiological evidence of pneumonia.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2025-05-05",
+    "findings": [
+     "Lung fields are clear.",
+     "No consolidation or effusion.",
+     "No radiological evidence of pneumonia."
+    ]
+   }
+  ],
+  "ruled_out_or_indications": [
+   {
+    "key": "pneumonia",
+    "display": "Pneumonia",
+    "first_seen": "2025-05-05",
+    "last_seen": "2025-05-05",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P13-D07",
+      "page": 1,
+      "date": "2025-05-05",
+      "document_date": "2025-05-05",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "pneumonia",
+      "wording": "pneumonia",
+      "verification": "exact"
+     }
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P13-D05",
+     "page": 1,
+     "date": "2025-03-04",
+     "document_date": null,
+     "hospital": "Nallamala Synthetic Family Clinic",
+     "quote": "64/03/25",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.687,
+    "min_chars": 653
+   }
+  }
+ ],
+ "unmapped": []
+}

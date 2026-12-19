@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC IMAGE - generated test data, not a real scan\n\nGODAVARI SYNTHETIC GENERAL HOSPITAL MAHESH YADAV 68Y/M ID GS-200831 MRI LUMBAR SPINE 22-AUG-2024\n\nIm 1 Im 2 im 3\n\nIm 5 Im 6\n\nmna\n\nIm 7 Im 8 Im 9\n\nIm 10 Im 11 Im 12",
+   "confidence": {
+    "mean": 0.9234,
+    "min": 0.417,
+    "scored_items": 17
+   }
+  }
+ ]
+}

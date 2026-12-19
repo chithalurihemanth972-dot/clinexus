@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "cocsni, zotoak, gesante nas rarg sn aaden nang\n\nGODAVARI SYNTRETIC GENERAL ROSPITAL\n\nCOOIA, ATNIANE 1.4 /TEANNN gpg ange\n\nPretient: Venkateah Varma Aupe/Deg: 42 / m PRESCRIPTION Date of KLrtho D4/27/1956 Rpspital Ber-05-4r40s\n\nDater 08712/50l8 Comsultaer: Qy. R. Brieieans Rab\n\nDіаріокія: 720M 2.'Tab. mitformin 500 my - 1-0:t aftay Tond - 30 days\n\n2. Tab. Amlodiginw 2.5 mg 1-0-6 - 00 days\n\naghatse\n\n# DUPUCATE COR\n\nSpha Apatlh",
+   "confidence": {
+    "mean": 0.5871,
+    "min": 0.224,
+    "scored_items": 16
+   }
+  }
+ ]
+}

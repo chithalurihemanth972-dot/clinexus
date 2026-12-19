@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P17-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Anusha Kumar Age/Sex: 62 / F Date of birth: 08/03/1962 Hospital No: HS-416696 Date: 10/01/2025 Consultant: Dr. N. Deepthi Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9899,
+    "min": 0.974,
+    "scored_items": 15
+   }
+  }
+ ]
+}

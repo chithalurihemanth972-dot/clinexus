@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE\n\n## MADHAVI RAJU 53Y/F ID HS-197087 MRI BRAIN SAG T1 19-APR-2020\n\nIm 1 Im 2\n\nm 3",
+   "confidence": {
+    "mean": 0.9596,
+    "min": 0.865,
+    "scored_items": 8
+   }
+  }
+ ]
+}

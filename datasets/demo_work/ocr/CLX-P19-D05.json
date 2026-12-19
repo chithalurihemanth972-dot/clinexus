@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P19-D05",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nGolconda Synthetic Diagnostics Laboratory\nMadhapur, Hyderabad, Telangana\nLABORATORY REPORT\nPatient: Sravani Reddy Age/Sex: 53 / F\nDate of birth: 01-Apr-1971 Hospital No: GS-270534\nDate: 14-Dec-2024 Consultant: Dr. P. Lavanya\nSample collected: 14-Dec-2024 Report status: Final\nTest\nResult\nUnits\nReference range\nFlag\nHbA1c\n4.2\n%\n4.0 - 5.6\nGlucose (fasting)\n107.8\nmg/dL\n70 - 100\nH\nTotal cholesterol\n211.8\nmg/dL\n< 200\nH\nLDL cholesterol\n127.9\nmg/dL\n< 100\nH\nHDL cholesterol\n50.6\nmg/dL\n> 40\nTriglycerides\n166.3\nmg/dL\n< 150\nH\neGFR\n76.0\nmL/min/1.73m2\n> 60\nVerified by: Lab-in-charge (synthetic)\nCLX-P19-D05  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

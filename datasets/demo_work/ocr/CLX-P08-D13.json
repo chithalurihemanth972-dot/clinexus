@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P08-D13",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nKrishna Synthetic Multispeciality Clinic\nAmeerpet, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Mahesh Yadav Age/Sex: 69 / M\nDate of birth: 18 Sep 1955 Hospital No: KS-824542\nDate: 17 Sep 2025 Consultant: Dr. K. Srinivasa Rao\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- Hypertension (since 1973)\n- Type 2 diabetes mellitus (since 1989)\n- Prediabetes (since 1990)\n- Neuropathy due to type 2 diabetes mellitus (since 1991)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 2005)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2005)\n- Chronic kidney disease stage 1 (since 2006)\n- Coronary Heart Disease (since 2013)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\nCurrent medications:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Simvastatin 20 mg 0-0-1\n- Tab. Metformin 500 mg 1-0-1 after food\n- Tab. Lisinopril 10 mg 1-0-0\n- Tab. Amlodipine 5 mg 1-0-0\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P08-D13  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

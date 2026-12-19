@@ -1,0 +1,1115 @@
+{
+ "patient": {
+  "patient_code": "CLX-P02",
+  "name": "Ravi Achari",
+  "birth_date": "1977-10-14",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P02-D01",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "consultation_note",
+   "document_date": "2018-03-05",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P02-D02",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "prescription",
+   "document_date": "2018-04-14",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P02-D03",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "prescription",
+   "document_date": null,
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P02-D04",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2020-04-25",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P02-D05",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "lab_report",
+   "document_date": "2025-05-24",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P02-D06",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "discharge_summary",
+   "document_date": "2025-06-30",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P02-D07",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2019-07-15",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P02-D08",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "radiology_report",
+   "document_date": "2024-06-26",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P02-D09",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "imaging_film",
+   "document_date": "2024-06-26",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P02-D10",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2021-09-13",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P02-D11",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2021-09-13",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P02-D12",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2023-04-26",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P02-D13",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "lab_report",
+   "document_date": "2023-05-05",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P02-D14",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "lab_report",
+   "document_date": "2023-05-14",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P02-D15",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "follow_up_note",
+   "document_date": "2025-05-24",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 9
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "1995",
+    "last_seen": "2025-06-30",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D01",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2018-03-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension (since 1995)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D06",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2025-06-30",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Hypertension (since 1995)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D15",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2025-05-24",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- HTN (since 1995)",
+      "wording": "HTN",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "SINUSITIS",
+    "display": "Sinusitis",
+    "first_seen": "2018-03-05",
+    "last_seen": "2018-03-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D01",
+      "page": 1,
+      "date": "2018-03-05",
+      "document_date": "2018-03-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Viral sinusitis.",
+      "wording": "Viral sinusitis",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREDM",
+    "display": "Prediabetes",
+    "first_seen": "2021",
+    "last_seen": "2025-06-30",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D06",
+      "page": 1,
+      "date": "2021",
+      "document_date": "2025-06-30",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Prediabetes (since 2021)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D15",
+      "page": 1,
+      "date": "2021",
+      "document_date": "2025-05-24",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Pre-DM (since 2021)",
+      "wording": "Pre-DM",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "ALG_EGGS",
+    "display": "Eggs",
+    "first_seen": "2018-03-05",
+    "last_seen": "2025-06-30",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D01",
+      "page": 1,
+      "date": "2018-03-05",
+      "document_date": "2018-03-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Eggs (edible) (non-drug)",
+      "wording": "Eggs (edible) (non-drug)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D15",
+      "page": 1,
+      "date": "2025-05-24",
+      "document_date": "2025-05-24",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Eggs (edible) (non-drug)",
+      "wording": "Eggs (edible) (non-drug)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D06",
+      "page": 2,
+      "date": "2025-06-30",
+      "document_date": "2025-06-30",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Eggs (edible) (non-drug)",
+      "wording": "Eggs (edible) (non-drug)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "PENICILLINV",
+    "display": "Penicillin V",
+    "first_seen": "2018-03-05",
+    "last_seen": "2025-06-30",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D01",
+      "page": 1,
+      "date": "2018-03-05",
+      "document_date": "2018-03-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Penicillin 4 - reaction not recorded",
+      "wording": "Penicillin",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D06",
+      "page": 2,
+      "date": "2025-06-30",
+      "document_date": "2025-06-30",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Penicillin V - reaction not recorded",
+      "wording": "Penicillin V",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2025-05-24",
+    "last_seen": "2025-05-24",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D15",
+      "page": 1,
+      "date": "2025-05-24",
+      "document_date": "2025-05-24",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "HCTZ",
+    "display": "Hydrochlorothiazide",
+    "first_seen": "2018-03-05",
+    "last_seen": "2025-06-30",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D01",
+      "page": 1,
+      "date": "2018-03-05",
+      "document_date": "2018-03-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "wording": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D02",
+      "page": 1,
+      "date": "2018-04-14",
+      "document_date": "2018-04-14",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Tab. Hydrochlorothiazide 25 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Hydrochlorothiazide 25 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D15",
+      "page": 1,
+      "date": "2025-05-24",
+      "document_date": "2025-05-24",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "wording": "Tab. Hydrochlorothiazide 25 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D06",
+      "page": 2,
+      "date": "2025-06-30",
+      "document_date": "2025-06-30",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Stopped: Tab. Hydrochlorothiazide 25 mg - discontinued at discharge.",
+      "wording": "Tab. Hydrochlorothiazide 25 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "thiazide"
+    ],
+    "statuses": [
+     "current",
+     "discontinued",
+     "prescribed"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "HDL",
+    "display": "HDL cholesterol",
+    "first_seen": "2020-04-25",
+    "last_seen": "2020-04-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D04",
+      "page": 1,
+      "date": "2020-04-25",
+      "document_date": "2020-04-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HDL cholesterol | 70.9 | mg/dL",
+      "wording": "HDL cholesterol",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2020-04-25",
+      "value": "70.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P02-D04"
+     }
+    ]
+   },
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2020-04-25",
+    "last_seen": "2020-04-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D04",
+      "page": 1,
+      "date": "2020-04-25",
+      "document_date": "2020-04-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "LDL cholesterol | 71.8 | mg/dL",
+      "wording": "LDL cholesterol",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2020-04-25",
+      "value": "71.8",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P02-D04"
+     }
+    ]
+   },
+   {
+    "key": "CHOL",
+    "display": "Total cholesterol",
+    "first_seen": "2020-04-25",
+    "last_seen": "2020-04-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D04",
+      "page": 1,
+      "date": "2020-04-25",
+      "document_date": "2020-04-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Total cholesterol | 170.4 | mg/dL",
+      "wording": "Total cholesterol",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2020-04-25",
+      "value": "170.4",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P02-D04"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2020-04-25",
+    "last_seen": "2020-04-25",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D04",
+      "page": 1,
+      "date": "2020-04-25",
+      "document_date": "2020-04-25",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Triglycerides | 138.1 | mg/dL",
+      "wording": "Triglycerides",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2020-04-25",
+      "value": "138.1",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P02-D04"
+     }
+    ]
+   },
+   {
+    "key": "HBA1C",
+    "display": "HbA1c",
+    "first_seen": "2023-04-26",
+    "last_seen": "2025-05-24",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Godavari Synthetic General Hospital",
+     "Golconda Synthetic Diagnostics Laboratory",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D12",
+      "page": 1,
+      "date": "2023-04-26",
+      "document_date": "2023-04-26",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HbA1c: 7.8 % (reference 4.0 - 5.6) H",
+      "wording": "HbA1c",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D13",
+      "page": 1,
+      "date": "2023-05-05",
+      "document_date": "2023-05-05",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "HbA1c: 7.9 % (reference 4.0 - 5.6) H",
+      "wording": "HbA1c",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D14",
+      "page": 1,
+      "date": "2023-05-14",
+      "document_date": "2023-05-14",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "HbA1c: 7.7 % (reference 4.0 - 5.6) H",
+      "wording": "HbA1c",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D05",
+      "page": 1,
+      "date": "2025-05-24",
+      "document_date": "2025-05-24",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "HbA1c\n6.2\n%\n4.0 - 5.6\nH",
+      "wording": "HbA1c",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2023-04-26",
+      "value": "7.8",
+      "unit": "%",
+      "flag": "H",
+      "doc_id": "CLX-P02-D12"
+     },
+     {
+      "date": "2023-05-05",
+      "value": "7.9",
+      "unit": "%",
+      "flag": "H",
+      "doc_id": "CLX-P02-D13"
+     },
+     {
+      "date": "2023-05-14",
+      "value": "7.7",
+      "unit": "%",
+      "flag": "H",
+      "doc_id": "CLX-P02-D14"
+     },
+     {
+      "date": "2025-05-24",
+      "value": "6.2",
+      "unit": "%",
+      "flag": "H",
+      "doc_id": "CLX-P02-D05"
+     }
+    ]
+   },
+   {
+    "key": "GLUCOSE",
+    "display": "Glucose",
+    "first_seen": "2025-05-24",
+    "last_seen": "2025-05-24",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D05",
+      "page": 1,
+      "date": "2025-05-24",
+      "document_date": "2025-05-24",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Glucose (fasting)\n94.9\nmg/dL\n70 - 100",
+      "wording": "Glucose (fasting)",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2025-05-24",
+      "value": "94.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P02-D05"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P02-D07",
+    "display": "DIGITAL RADIOGRAPHY Clavicle",
+    "first_seen": "2019-07-15",
+    "last_seen": "2019-07-15",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D07",
+      "page": 1,
+      "date": "2019-07-15",
+      "document_date": "2019-07-15",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: Digital Radiography - Clavicle",
+      "wording": "Digital Radiography - Clavicle",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D07",
+      "page": 1,
+      "date": "2019-07-15",
+      "document_date": "2019-07-15",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No fracture or dislocation.",
+      "wording": "No fracture or dislocation",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D07",
+      "page": 1,
+      "date": "2019-07-15",
+      "document_date": "2019-07-15",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Soft tissues unremarkable.",
+      "wording": "Soft tissues unremarkable",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D07",
+      "page": 1,
+      "date": "2019-07-15",
+      "document_date": "2019-07-15",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Impression: No acute bony abnormality.",
+      "wording": "No acute bony abnormality",
+      "verification": "exact"
+     }
+    ],
+    "date": "2019-07-15",
+    "findings": [
+     "No fracture or dislocation",
+     "Soft tissues unremarkable",
+     "No acute bony abnormality"
+    ]
+   },
+   {
+    "key": "CLX-P02-D10",
+    "display": "MRI Brain",
+    "first_seen": "2021-09-13",
+    "last_seen": "2021-09-13",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D10",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D10",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D10",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D10",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Midline structures are not displaced.",
+      "wording": "Midline structures are not displaced",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D10",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Ventricles are symmetrical and normal in size.",
+      "wording": "Ventricles are symmetrical and normal in size",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D10",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D10",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct",
+      "verification": "exact"
+     }
+    ],
+    "date": "2021-09-13",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+     "No diffusion restriction on DWI",
+     "Midline structures are not displaced",
+     "Ventricles are symmetrical and normal in size",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+     "No acute infarct"
+    ]
+   },
+   {
+    "key": "CLX-P02-D11",
+    "display": "MRI Brain",
+    "first_seen": "2021-09-13",
+    "last_seen": "2021-09-13",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D11",
+      "page": 1,
+      "date": "2021-09-13",
+      "document_date": "2021-09-13",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "MRI BRAIN COR SURVEY 13-SEP-2021",
+      "wording": "MRI BRAIN COR SURVEY 13-SEP-2021",
+      "verification": "exact"
+     }
+    ],
+    "date": "2021-09-13",
+    "findings": []
+   },
+   {
+    "key": "CLX-P02-D08",
+    "display": "MRI Lumbar Spine",
+    "first_seen": "2024-06-26",
+    "last_seen": "2024-06-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D08",
+      "page": 1,
+      "date": "2024-06-26",
+      "document_date": "2024-06-26",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Examination: MRI - Lumbar Spine",
+      "wording": "MRI - Lumbar Spine",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D08",
+      "page": 1,
+      "date": "2024-06-26",
+      "document_date": "2024-06-26",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "L4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study.",
+      "wording": "L4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D08",
+      "page": 1,
+      "date": "2024-06-26",
+      "document_date": "2024-06-26",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "L5-S1 disc desiccation.",
+      "wording": "L5-S1 disc desiccation",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D08",
+      "page": 1,
+      "date": "2024-06-26",
+      "document_date": "2024-06-26",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "Progressive L4-L5 disc bulge.",
+      "wording": "Progressive L4-L5 disc bulge",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P02-D08",
+      "page": 1,
+      "date": "2024-06-26",
+      "document_date": "2024-06-26",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "No cord compression.",
+      "wording": "No cord compression",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-06-26",
+    "findings": [
+     "L4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study",
+     "L5-S1 disc desiccation",
+     "Progressive L4-L5 disc bulge",
+     "No cord compression"
+    ]
+   },
+   {
+    "key": "CLX-P02-D09",
+    "display": "MRI Lumbar Spine",
+    "first_seen": "2024-06-26",
+    "last_seen": "2024-06-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P02-D09",
+      "page": 1,
+      "date": "2024-06-26",
+      "document_date": "2024-06-26",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "MRI LUMBAR SPINE 26-JUN-2024",
+      "wording": "MRI LUMBAR SPINE 26-JUN-2024",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-06-26",
+    "findings": []
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "allergy_status_conflict",
+   "severity": "high",
+   "title": "Allergy records disagree: Penicillin V vs NKDA",
+   "detail": "One record documents a drug allergy; another says no known drug allergies. Both shown with sources.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D01",
+     "page": 1,
+     "date": "2018-03-05",
+     "document_date": "2018-03-05",
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "Penicillin 4 - reaction not recorded",
+     "wording": "Penicillin",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P02-D15",
+     "page": 1,
+     "date": "2025-05-24",
+     "document_date": "2025-05-24",
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "- NKDA (no known drug allergies)",
+     "wording": "NKDA (no known drug allergies)",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P02-D06",
+     "page": 2,
+     "date": "2025-06-30",
+     "document_date": "2025-06-30",
+     "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+     "quote": "Penicillin V - reaction not recorded",
+     "wording": "Penicillin V",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "missing_prior_study",
+   "severity": "medium",
+   "title": "Report compares with a study dated 2021-09-06 that is not in the record",
+   "detail": "Request the earlier study/report to verify the comparison.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D08",
+     "page": 1,
+     "date": "2021-09-06",
+     "document_date": "2024-06-26",
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "Comparison: Previous MRI dated 06/09/2021 (outside hospital).",
+     "wording": "Previous MRI dated 06/09/2021 (outside hospital)",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "repeated_test",
+   "severity": "medium",
+   "title": "HbA1c repeated 3 times within 30 days",
+   "detail": "Done at: Godavari Synthetic General Hospital, Golconda Synthetic Diagnostics Laboratory, Krishna Synthetic Multispeciality Clinic. May be a duplicate test; check before ordering again.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D12",
+     "page": 1,
+     "date": "2023-04-26",
+     "document_date": "2023-04-26",
+     "hospital": "Golconda Synthetic Diagnostics Laboratory",
+     "quote": "HbA1c: 7.8 % (reference 4.0 - 5.6) H",
+     "wording": "HbA1c",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P02-D13",
+     "page": 1,
+     "date": "2023-05-05",
+     "document_date": "2023-05-05",
+     "hospital": "Godavari Synthetic General Hospital",
+     "quote": "HbA1c: 7.9 % (reference 4.0 - 5.6) H",
+     "wording": "HbA1c",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P02-D14",
+     "page": 1,
+     "date": "2023-05-14",
+     "document_date": "2023-05-14",
+     "hospital": "Krishna Synthetic Multispeciality Clinic",
+     "quote": "HbA1c: 7.7 % (reference 4.0 - 5.6) H",
+     "wording": "HbA1c",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "unclear_entry",
+   "severity": "medium",
+   "title": "Unreadable entry: N7W",
+   "detail": "Part of this entry cannot be read; it was not guessed. Check the original.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D03",
+     "page": 1,
+     "date": null,
+     "document_date": null,
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "Diaginela: N7W",
+     "wording": "N7W",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "unclear_entry",
+   "severity": "medium",
+   "title": "Unreadable entry: Tak. Apdrockiorothiatide 25.4",
+   "detail": "Part of this entry cannot be read; it was not guessed. Check the original.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D03",
+     "page": 1,
+     "date": null,
+     "document_date": null,
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "Tak. Apdrockiorothiatide 25.4 - 1.09 / 30 days",
+     "wording": "Tak. Apdrockiorothiatide 25.4",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "undated_document",
+   "severity": "medium",
+   "title": "Document has no date",
+   "detail": "Shown on the timeline as undated; no date was inferred.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D03",
+     "page": 1,
+     "date": null,
+     "document_date": null,
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "",
+     "wording": "",
+     "verification": "header"
+    }
+   ]
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D01",
+     "page": 1,
+     "date": "2018-03-05",
+     "document_date": null,
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "2018-03-05",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.926,
+    "min_chars": 659
+   }
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P02-D03",
+     "page": 1,
+     "date": null,
+     "document_date": null,
+     "hospital": "Banjara Synthetic Hospital",
+     "quote": "",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.534,
+    "min_chars": 169
+   }
+  }
+ ],
+ "unmapped": [
+  {
+   "doc_id": "CLX-P02-D03",
+   "page": 1,
+   "date": null,
+   "document_date": null,
+   "hospital": "Banjara Synthetic Hospital",
+   "quote": "Diaginela: N7W",
+   "wording": "N7W",
+   "verification": "exact",
+   "fact_type": "condition"
+  }
+ ]
+}

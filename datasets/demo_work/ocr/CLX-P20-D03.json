@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P20-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nMusi Synthetic Heart & Diabetes Clinic\nDilsukhnagar, Hyderabad, Telangana\nPRESCRIPTION\nPatient: Madhavi Patnaik Age/Sex: 45 / F\nDate of birth: 24.09.1973 Hospital No: MS-322028\nDate: 22.04.2019 Consultant: Dr. K. Srinivasa Rao\nDiagnosis: Hypertension\nRx\n1. Tab. Atenolol 50 mg - 1-0-0 - 30 days\n2. Inh. Fluticasone Propionate 0.044 mg - 1-0-0 - 30 days\n3. Inh. Albuterol 0.09 mg - 1-0-0 - 30 days\nSignature: ______________________\nCLX-P20-D03  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

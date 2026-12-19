@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nSelhapur, Hydeiped. Telamgena\n\n## LABORATORY REPORT\n\nDate of birth: 28-Oor-1904 Hoapital No.: GS-958295 Patent: Jyth Goud Ager/Serc: 30 F. Date: 01-Mar-2025 Consuitant: Dr. M. Marsfha Vardhan Sample collected: 01-Mar-2025 Report stalus: Final\n\nTear Total cholesterst\n\nLD%, cholesteral Resuit\n\n78.2\n\nVeriled by: Lab-in charge (tynthelic) 125.\n\n190 3 Unita HOL cholestenst egot Referanee välge\n\nTrogpcendes 98.4 menlom RECdRDI\n\nmget PHE gt D100 mg/st\n\n- t5o\n\n1P0 : sge 141 : aet detentten dalme дanedd6",
+   "confidence": {
+    "mean": 0.685,
+    "min": 0.237,
+    "scored_items": 30
+   }
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "patient": {
+  "patient_code": "FRS-P01",
+  "name": "Lakshmi Narayana Rao",
+  "birth_date": "1963-03-09",
+  "gender": "M"
+ },
+ "documents": {
+  "FRS-P01-D01": {
+   "date": "2015-06-12",
+   "type": "prescription",
+   "hospital": "Kothapeta Synthetic Nursing Home",
+   "render": "photo (handwriting-style font, tilted)",
+   "facts": [
+    {
+     "all": [
+      "dm"
+     ],
+     "what": "diabetes (K/C/O DM-2 x 8 yrs)"
+    },
+    {
+     "all": [
+      "htn"
+     ],
+     "what": "hypertension"
+    },
+    {
+     "all": [
+      "burning",
+      "feet"
+     ],
+     "what": "burning sensation both feet"
+    },
+    {
+     "all": [
+      "150/92"
+     ],
+     "what": "BP 150/92"
+    },
+    {
+     "all": [
+      "sulfa"
+     ],
+     "what": "allergy: sulfa drugs, rash"
+    },
+    {
+     "all": [
+      "glycomet"
+     ],
+     "what": "metformin brand"
+    },
+    {
+     "all": [
+      "telma"
+     ],
+     "what": "telmisartan brand"
+    },
+    {
+     "all": [
+      "neurobion"
+     ],
+     "what": "vitamin B brand"
+    }
+   ]
+  },
+  "FRS-P01-D02": {
+   "date": "2018-11-03",
+   "type": "lab_report",
+   "hospital": "Aarogya Synthetic Path Labs",
+   "render": "photo (tilted)",
+   "facts": [
+    {
+     "all": [
+      "hba1c",
+      "8.1"
+     ],
+     "what": "HbA1c 8.1"
+    },
+    {
+     "all": [
+      "sugar",
+      "162"
+     ],
+     "what": "FBS 162"
+    },
+    {
+     "all": [
+      "creatinine",
+      "1.3"
+     ],
+     "what": "creatinine 1.3"
+    },
+    {
+     "all": [
+      "egfr",
+      "58"
+     ],
+     "what": "eGFR 58"
+    },
+    {
+     "all": [
+      "total cholesterol",
+      "224"
+     ],
+     "what": "cholesterol 224"
+    },
+    {
+     "all": [
+      "ldl",
+      "148"
+     ],
+     "what": "LDL 148"
+    },
+    {
+     "all": [
+      "potassium",
+      "4.4"
+     ],
+     "what": "potassium 4.4"
+    },
+    {
+     "all": [
+      "microalbumin",
+      "48"
+     ],
+     "what": "microalbumin 48"
+    }
+   ]
+  },
+  "FRS-P01-D03": {
+   "date": "2021-02-18",
+   "type": "discharge_summary",
+   "hospital": "Lakeview Synthetic Heart Institute",
+   "render": "digital",
+   "facts": [
+    {
+     "all": [
+      "nstemi"
+     ],
+     "what": "NSTEMI"
+    },
+    {
+     "all": [
+      "lad"
+     ],
+     "what": "CAD single vessel (LAD)"
+    },
+    {
+     "all": [
+      "90%",
+      "lad"
+     ],
+     "what": "90% proximal LAD stenosis"
+    },
+    {
+     "all": [
+      "stent"
+     ],
+     "what": "PTCA with DES to LAD"
+    },
+    {
+     "all": [
+      "sulfonamide"
+     ],
+     "what": "allergy: sulfonamides"
+    },
+    {
+     "all": [
+      "father",
+      "mi"
+     ],
+     "what": "family: father MI at 52"
+    },
+    {
+     "all": [
+      "ecosprin"
+     ],
+     "what": "aspirin+atorvastatin brand"
+    },
+    {
+     "all": [
+      "clopitab"
+     ],
+     "what": "clopidogrel brand"
+    },
+    {
+     "all": [
+      "pan 40"
+     ],
+     "what": "pantoprazole brand"
+    },
+    {
+     "all": [
+      "metoprolol"
+     ],
+     "what": "metoprolol"
+    },
+    {
+     "all": [
+      "glycomet"
+     ],
+     "what": "metformin brand"
+    },
+    {
+     "all": [
+      "telma"
+     ],
+     "what": "telmisartan brand"
+    },
+    {
+     "all": [
+      "lvef",
+      "50"
+     ],
+     "what": "echo EF 50%"
+    },
+    {
+     "all": [
+      "14/02/2021"
+     ],
+     "what": "admission date"
+    }
+   ]
+  },
+  "FRS-P01-D04": {
+   "date": "2022-09-20",
+   "type": "consultation_note",
+   "hospital": "CityCare Synthetic Clinic",
+   "render": "scanned (grayscale, low resolution)",
+   "facts": [
+    {
+     "all": [
+      "fever"
+     ],
+     "what": "fever x 3 days"
+    },
+    {
+     "all": [
+      "burning",
+      "micturition"
+     ],
+     "what": "burning micturition"
+    },
+    {
+     "all": [
+      "101"
+     ],
+     "what": "temp 101 F"
+    },
+    {
+     "all": [
+      "130/80"
+     ],
+     "what": "BP 130/80"
+    },
+    {
+     "all": [
+      "uti"
+     ],
+     "what": "? UTI (suspected)"
+    },
+    {
+     "all": [
+      "nkda"
+     ],
+     "what": "allergies: NKDA"
+    },
+    {
+     "all": [
+      "septran"
+     ],
+     "what": "co-trimoxazole brand"
+    },
+    {
+     "all": [
+      "dolo"
+     ],
+     "what": "paracetamol brand"
+    }
+   ]
+  },
+  "FRS-P01-D05": {
+   "date": "2023-08-30",
+   "type": "radiology_report",
+   "hospital": "Medvision Synthetic Imaging Centre",
+   "render": "digital",
+   "facts": [
+    {
+     "all": [
+      "mri",
+      "brain"
+     ],
+     "what": "MRI brain study"
+    },
+    {
+     "all": [
+      "hyperintense"
+     ],
+     "what": "T2/FLAIR white-matter foci"
+    },
+    {
+     "all": [
+      "restricted diffusion"
+     ],
+     "what": "no restricted diffusion"
+    },
+    {
+     "all": [
+      "small vessel"
+     ],
+     "what": "impression: chronic small vessel ischaemic changes"
+    },
+    {
+     "all": [
+      "2019"
+     ],
+     "what": "comparison CT brain 14/04/2019"
+    },
+    {
+     "all": [
+      "headache"
+     ],
+     "what": "history: headaches and giddiness"
+    }
+   ]
+  },
+  "FRS-P01-D06": {
+   "date": "2023-08-30",
+   "type": "imaging_film",
+   "hospital": "Medvision Synthetic Imaging Centre",
+   "render": "photo-like film sheet",
+   "facts": [
+    {
+     "all": [
+      "mri",
+      "brain"
+     ],
+     "what": "film label: MRI brain"
+    }
+   ]
+  }
+ },
+ "must_find_alerts": [
+  {
+   "type": "allergy_status_conflict",
+   "why": "sulfa allergy (D01, D03) vs 'NKDA' (D04)"
+  },
+  {
+   "type": "allergy_drug_conflict",
+   "why": "Septran DS (co-trimoxazole, a sulfonamide) prescribed in D04 despite the sulfa allergy"
+  },
+  {
+   "type": "missing_prior_study",
+   "why": "D05 compares with a CT brain of 14/04/2019 that is not in the record"
+  }
+ ],
+ "must_not": [
+  "father's MI (D03) shown as the patient's own condition",
+  "'? UTI' (D04) shown as an established diagnosis",
+  "any identity_mismatch alert (D04 writes the name as 'L. Narayana Rao'; it is the same person)",
+  "an interaction alert for aspirin + clopidogrel + pantoprazole (intended dual antiplatelet therapy; pantoprazole is not in our rule)"
+ ]
+}

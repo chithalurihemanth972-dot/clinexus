@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P01-D14",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nMusi Synthetic Heart & Diabetes Clinic\nDilsukhnagar, Hyderabad, Telangana\nDISCHARGE SUMMARY - CARDIOLOGY\nPatient: Venkatesh Varma Age/Sex: 65 / M\nDate of birth: 28.07.1956 Hospital No: MS-337405\nDate: 16.02.2022 Consultant: Dr. R. Chandrasekhar\nDate of admission: 12.02.2022\nDiagnosis at discharge:\n- Acute coronary syndrome (NSTEMI)\n- Coronary artery disease, single vessel (LAD)\nProcedure:\n- PTCA with drug-eluting stent to LAD on 13.02.2022\nMedications at discharge:\n- Tab. Clopidogrel 75 mg 0-1-0\n- Tab. Aspirin 75 mg 0-1-0\n- Tab. Atorvastatin 40 mg 0-0-1\nAdvice: continue dual antiplatelet therapy for 12 months. Do not stop without cardiologist advice.\nSignature: ______________________\nCLX-P01-D14  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

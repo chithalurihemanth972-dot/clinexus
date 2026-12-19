@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P14-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE\n\nKAVITHA IYER 60Y/F ID HS-232449 MRI BRAIN COR SURVEY 03-MAY-2024\n\nIm 2\n\nIm 4",
+   "confidence": {
+    "mean": 0.961,
+    "min": 0.909,
+    "scored_items": 7
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P20-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "стет росй-рон тнс ваь ноу ренноя\n\n# Nallamala Synthetic Family Clinic\n\n## Uppal, Hyderabad, Tetangans\n\nLABORATORY REPORT\n\n<table>\n<tr>\n<th colspan=\"2\">Date: 04/06/24 Consultant: Dr. S. Fathima Siample collected: 04/06/24 Fleport status: Final</th>\n<th></th>\n<th>Reference range</th>\n<th>FaG</th>\n</tr>\n<tr>\n<th></th>\n<th>Resufl</th>\n<th>Unita</th>\n<th>40-58</th>\n<th></th>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td>7-100</td>\n<td></td>\n</tr>\n<tr>\n<td>Tasl</td>\n<td></td>\n<td>engidk</td>\n<td>200</td>\n<td></td>\n</tr>\n<tr>\n<td>HATC</td>\n<td></td>\n<td>mpit.</td>\n<td>100</td>\n<td></td>\n</tr>\n<tr>\n<td>Glucose (Tasting)</td>\n<td>215.0</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td rowspan=\"2\">Total cholesteřoi</td>\n<td>118.9</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td>H00</td>\n<td></td>\n</tr>\n<tr>\n<td>LDI, cholěstéroi</td>\n<td>589</td>\n<td></td>\n<td>E</td>\n<td></td>\n</tr>\n<tr>\n<td>HDL cholesteroi-</td>\n<td>186.0</td>\n<td>fe ed</td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Triglycerides</td>\n<td>g1.5</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>JGFR</td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</table>\n\nPatient: Madhavi Patnaik Age/Sex: 50 / F Date of birth: 24/09/73 Holpital No: NS-391102\n\nJGFR Veriied by: Lab-in-charge (syithetic)\n\nGu/rfdes | page 19)| spmde tes tervet ton Spstun Peste 20r",
+   "confidence": {
+    "mean": 0.7918,
+    "min": 0.381,
+    "scored_items": 36
+   }
+  }
+ ]
+}

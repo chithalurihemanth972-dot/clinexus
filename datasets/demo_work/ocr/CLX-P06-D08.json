@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "Musi Synthetic Heart & Diabetes Clinic\n\nDilsukhnagar, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - ULTRASOUND ABDOMEN\n\nPatient: Anil Murthy Age/Sex: 40 / M Date of birth: 26.09.1983 Hospital No: MS-365412 Date: 13.05.2024 Consultant: Dr. R. Chandrasekhar Examination: Ultrasound - Abdomen Clinical indication: Abdominal discomfort. Comparison: No prior imaging available for comparison. Findings:\n\nLiver is enlarged (16.2 cm) with diffusely increased echogenicity.\n\nImpression:\n\nGrade II fatty liver with hepatomegaly. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9946,
+    "min": 0.982,
+    "scored_items": 16
+   }
+  }
+ ]
+}

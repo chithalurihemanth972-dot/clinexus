@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Deccan Synthetic Medical Centre\n\nSecunderabad, Hyderabad, Telangana\n\n## PRESCRIPTION Patient: Mahesh Yadav Age/Sex: 62 / M Date of birth: 1955-09-18 Hospital No: DS-633036\n\nDate: 2018-07-22 Consultant: Dr. A. Mohan Krishna Diagnosis: Type II Diabetes Mellitus\n\n## Rx\n\n1. Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30 days\n2. Tab. Simvastatin 20 mg - 0-0-1 - 30 days\n3. Tab. Metformin 500 mg - 1-0-1 after food - 30 days\n4. Tab. Lisinopril 10 mg - 1-0-0 - 30 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.9885,
+    "min": 0.96,
+    "scored_items": 15
+   }
+  }
+ ]
+}

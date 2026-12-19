@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P17-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## MUSI SYNTHETIC HEART & DIABETES CLINIC\n\n## DILSUKHNAGAR, HYDERABAD (A.P./TELANGANA)\n\n20N4\n\nPRESCRIPTION Patienț: Anusha Kumar Age/Sex: 56 / F Date of birth: 08.03.1962 Hospital No: MS-154328 Date: 06.12.2018 Consultant: Dr. K. Srinivasa Rao Diagnosis: Hypertension\n\nRx\n\n1. Tab. Atenolol 50 mg - 1-0-0 - 30 days\n2. Tab. Metformin 500 mg - 1-0-1 after food - 30 days\n\nSignature:\n\n# MRD - CERTIFIED COPY\n\nCLX-P17-D03 | page 1 of 1 | syathetic data derived from Synthea (Apache-2.0),",
+   "confidence": {
+    "mean": 0.9257,
+    "min": 0.172,
+    "scored_items": 15
+   }
+  }
+ ]
+}

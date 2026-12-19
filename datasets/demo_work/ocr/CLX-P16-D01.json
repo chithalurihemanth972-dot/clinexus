@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P16-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## KRISHNA SYNTHETIC MULTISPECIALITY CLINIC\n\nAMEERPET, HYDERABAD (A.P./TELANGANA)\n\nLo0\n\nOUTPATIENT CONSULTATION\n\nPatient: Ravi Varma Age/Sex: 57 / M Date of birth: 26 Oct 1960 Hospital No: KS-763518 Date: 17 Apr-2018 Consultant: Dr. S. Fathima Reason for visit: Routine review and medication check. Past medical history:\n\n- Type 2 diabetes mellitus (since 1985) Hypertension (since 1985)\n\nDiabetic retinopathy associated with type II diabetes mellitus (since 1993) Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n)EATECO 1993\n\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 1995)\n\n1998\n\n- Chronic kidney disease stage 1 (since 1998)\n- No history of asthma or COPD.\n\nAllergies:\n\n- NKDA (no known drug allergies) Allergy to mould (non-drug)\n\nCurrent medications: Inj. Insulin Human Isophane 70 units as directed (units per chart)\n\nTab. Amlodipine 5 mg 1-0-0\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9428,
+    "min": 0.118,
+    "scored_items": 30
+   }
+  }
+ ]
+}

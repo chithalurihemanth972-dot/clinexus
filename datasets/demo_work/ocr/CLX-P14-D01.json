@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P14-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nNALLAMALA SYNTHETIC FAMILY CLINIC\n\nUPPAL, HYDERABAD (A.P./TELANGANA)\n\nOUTPATIENT CONSULTATION Patient: Kavitha Iyer Age/Sex: 54 / F Date of birth: 01/06/63 Hospital No: NS-906751 Date: 28/04/18 Consultant: Dr. P. Lavanya Reason for visit: Routine review and medication check. Past medical history:\n\n- Type II Diabetes Mellitus (since 1988)\n- Neuropathy due to type 2 diabetes mellitus (since 1994) -.Prediabetes (since 2000)\n\nDiabetic repinopathy associated with type II diabetes mellitus (since 2007)\n\nNonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2011\n\nChronic.Kidney Disease Stage I (since 2015) Macular edema and retinopathy due to type 2 diabetes mellitus (since 2015)\n\n-Nac\n\n- No history of asthma or COPD.\n\nAllergies:\n\n- NKDA (no known drug allergies) Current medications:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart) Tab. Metformin 500 mg 1-0-1 after food\n\nPlan:\n\nContinue current treatment. Review with reports in:\n\n3\n\nTIFIED\n\nCo",
+   "confidence": {
+    "mean": 0.961,
+    "min": 0.537,
+    "scored_items": 31
+   }
+  }
+ ]
+}

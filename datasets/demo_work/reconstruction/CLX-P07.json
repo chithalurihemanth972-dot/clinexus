@@ -1,0 +1,1603 @@
+{
+ "patient": {
+  "patient_code": "CLX-P07",
+  "name": "Kiran Reddy",
+  "birth_date": "1972-08-07",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P07-D01",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "consultation_note",
+   "document_date": "2018-03-04",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 13
+  },
+  {
+   "doc_id": "CLX-P07-D02",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "prescription",
+   "document_date": "2018-03-04",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 3
+  },
+  {
+   "doc_id": "CLX-P07-D03",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "prescription",
+   "document_date": "2018-04-15",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 3
+  },
+  {
+   "doc_id": "CLX-P07-D04",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2024-06-17",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P07-D05",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2025-05-18",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P07-D06",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "discharge_summary",
+   "document_date": "2025-03-31",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 18
+  },
+  {
+   "doc_id": "CLX-P07-D07",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2025-05-11",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P07-D08",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "radiology_report",
+   "document_date": "2017-05-21",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P07-D09",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2020-12-28",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P07-D10",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2024-11-28",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 6
+  },
+  {
+   "doc_id": "CLX-P07-D11",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "imaging_film",
+   "document_date": "2024-11-28",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P07-D12",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "radiology_report",
+   "document_date": "2024-10-09",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P07-D13",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "imaging_film",
+   "document_date": "2024-10-09",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P07-D14",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "follow_up_note",
+   "document_date": "2025-05-18",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 18
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "1990",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "1990",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hypertension (since 1990)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "1990",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension (since 1990)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "1990",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension (since 1990)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hypertension",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D03",
+      "page": 1,
+      "date": "2018-04-15",
+      "document_date": "2018-04-15",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension",
+      "wording": "Hypertension",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREDM",
+    "display": "Prediabetes",
+    "first_seen": "1995",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Prediabetes (since 1995)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Prediabetes (since 1995)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "1995",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Prediabetes (since 1995)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DM2",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "2000",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2000",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Type 2 diabetes mellítus (since 2000)",
+      "wording": "Type 2 diabetes mellítus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2000",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus (since 2000)",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2000",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus (since 2000)",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DRETINO",
+    "display": "Diabetic retinopathy",
+    "first_seen": "2006",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2006",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 2006)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2008",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2008",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2008",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2008)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2008",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2008)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2015",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Proliferative diabetic retinopathy due to type II diabetes mellitus (since\n\n2015",
+      "wording": "Proliferative diabetic retinopathy due to type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2015",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Proliferative diabetic retinopathy due to type II diabetes mellitus (since 2015)",
+      "wording": "Proliferative diabetic retinopathy due to type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2015",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Proliferative diabetic retinopathy due to type II diabetes mellitus (since 2015)",
+      "wording": "Proliferative diabetic retinopathy due to type II diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DMACULA",
+    "display": "Diabetic macular oedema",
+    "first_seen": "2008",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2008",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Macular edema and retinopathy due to type 2 diabetes mellitus (since 2008)",
+      "wording": "Macular edema and retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2008",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Macular edema and retinopathy due to type 2 diabetes mellitus (since 2008)",
+      "wording": "Macular edema and retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2008",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Macular edema and retinopathy due to type 2 diabetes mellitus (since 2008)",
+      "wording": "Macular edema and retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DNEURO",
+    "display": "Diabetic neuropathy",
+    "first_seen": "2009",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2009",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 2009)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2009",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 2009)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2009",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 2009)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CKD2",
+    "display": "Chronic kidney disease stage 2",
+    "first_seen": "2019",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2019",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Chronic Kidney Disease Stage II (since 2019)",
+      "wording": "Chronic Kidney Disease Stage II",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2019",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Chronic Kidney Disease Stage II (since 2019)",
+      "wording": "Chronic Kidney Disease Stage II",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "MICROALB",
+    "display": "Microalbuminuria",
+    "first_seen": "2019",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2019",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Microalbuminuria due to type 2 diabetes mellitus (since 2019)",
+      "wording": "Microalbuminuria due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2019",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Microalbuminuria due to type 2 diabetes mellitus (since 2019)",
+      "wording": "Microalbuminuria due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "COVID19",
+    "display": "COVID-19",
+    "first_seen": "2025-03-31",
+    "last_seen": "2025-03-31",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 1,
+      "date": "2025-03-31",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "COVID-19",
+      "wording": "COVID-19",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2018-03-04",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 2,
+      "date": "2025-03-31",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "NKDA (no known drug allergies)",
+      "wording": "NKDA (no known drug allergies)",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   }
+  ],
+  "medications": [
+   {
+    "key": "HCTZ",
+    "display": "Hydrochlorothiazide",
+    "first_seen": "2018-03-04",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hydrochlorothiazide 12.5 mg 1-0-0",
+      "wording": "Hydrochlorothiazide 12.5 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Hydrochlorothiazide 12.5 mg - 1-0-0 - 30 days",
+      "wording": "Hydrochlorothiazide 12.5 mg - 1-0-0 - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D03",
+      "page": 1,
+      "date": "2018-04-15",
+      "document_date": "2018-04-15",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hydrochlorothiazide 12.5 mg - 1-0-0 - 30 days",
+      "wording": "Hydrochlorothiazide 12.5 mg - 1-0-0 - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 2,
+      "date": "2025-03-31",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hydrochlorothiazide 12.5 mg 1-0-0",
+      "wording": "Hydrochlorothiazide 12.5 mg 1-0-0",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hydrochlorothiazide 12.5 mg 1-0-0",
+      "wording": "Hydrochlorothiazide 12.5 mg 1-0-0",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "thiazide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "METFORMIN",
+    "display": "Metformin",
+    "first_seen": "2018-03-04",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre",
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D01",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D02",
+      "page": 1,
+      "date": "2018-03-04",
+      "document_date": "2018-03-04",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Tab. Metformin 500 mg - i-0-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg - i-0-1 after food - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D03",
+      "page": 1,
+      "date": "2018-04-15",
+      "document_date": "2018-04-15",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 2,
+      "date": "2025-03-31",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg 1-0-1 after food",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "biguanide"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "INSULIN",
+    "display": "Insulin",
+    "first_seen": "2025-03-31",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D06",
+      "page": 2,
+      "date": "2025-03-31",
+      "document_date": "2025-03-31",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D14",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "insulin"
+    ],
+    "statuses": [
+     "current"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "GLUCOSE",
+    "display": "Glucose",
+    "first_seen": "2024-06-17",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D04",
+      "page": 1,
+      "date": "2024-06-17",
+      "document_date": "2024-06-17",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Glucose (fasting) | 70.0 | mg/dL | 70 - 100",
+      "wording": "Glucose (fasting) | 70.0 | mg/dL",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D05",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Glucose (fasting) | 87.9 | mg/dL | 70 - 100",
+      "wording": "Glucose (fasting) | 87.9 | mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-17",
+      "value": "70.0",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D04"
+     },
+     {
+      "date": "2025-05-18",
+      "value": "87.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D05"
+     }
+    ]
+   },
+   {
+    "key": "HDL",
+    "display": "HDL cholesterol",
+    "first_seen": "2024-06-17",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D04",
+      "page": 1,
+      "date": "2024-06-17",
+      "document_date": "2024-06-17",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HDL cholesterol | 76.3 | mg/dL | > 40",
+      "wording": "HDL cholesterol | 76.3 | mg/dL",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D05",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HDL cholesterol | 64.1 | mg/dL | > 40",
+      "wording": "HDL cholesterol | 64.1 | mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-17",
+      "value": "76.3",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D04"
+     },
+     {
+      "date": "2025-05-18",
+      "value": "64.1",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D05"
+     }
+    ]
+   },
+   {
+    "key": "HBA1C",
+    "display": "HbA1c",
+    "first_seen": "2024-06-17",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D04",
+      "page": 1,
+      "date": "2024-06-17",
+      "document_date": "2024-06-17",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HbA1c | 2.7 |  | 4.0 - 5.6 | L",
+      "wording": "HbA1c | 2.7",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D05",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "HbA1c | 2.9 |  | 4.0 - 5.6 | L",
+      "wording": "HbA1c | 2.9",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-17",
+      "value": "2.7",
+      "unit": null,
+      "flag": "L",
+      "doc_id": "CLX-P07-D04"
+     },
+     {
+      "date": "2025-05-18",
+      "value": "2.9",
+      "unit": null,
+      "flag": "L",
+      "doc_id": "CLX-P07-D05"
+     }
+    ]
+   },
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2024-06-17",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D04",
+      "page": 1,
+      "date": "2024-06-17",
+      "document_date": "2024-06-17",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "LDL cholesterol | 68.5 | mg/dL | < 100",
+      "wording": "LDL cholesterol | 68.5 | mg/dL",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D05",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "LDL cholesterol | 81.9 | mg/dL | < 100",
+      "wording": "LDL cholesterol | 81.9 | mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-17",
+      "value": "68.5",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D04"
+     },
+     {
+      "date": "2025-05-18",
+      "value": "81.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D05"
+     }
+    ]
+   },
+   {
+    "key": "CHOL",
+    "display": "Total cholesterol",
+    "first_seen": "2024-06-17",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D04",
+      "page": 1,
+      "date": "2024-06-17",
+      "document_date": "2024-06-17",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Total cholesterol | 172.0 | mg/dL | < 200",
+      "wording": "Total cholesterol | 172.0 | mg/dL",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D05",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Total cholesterol | 174.5 | mg/dL | < 200",
+      "wording": "Total cholesterol | 174.5 | mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-17",
+      "value": "172.0",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D04"
+     },
+     {
+      "date": "2025-05-18",
+      "value": "174.5",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D05"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2024-06-17",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D04",
+      "page": 1,
+      "date": "2024-06-17",
+      "document_date": "2024-06-17",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Triglycerides | 135.9 | mg/dL | < 150",
+      "wording": "Triglycerides | 135.9 | mg/dL",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D05",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Triglycerides | 142.2 | mg/dL | < 150",
+      "wording": "Triglycerides | 142.2 | mg/dL",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-17",
+      "value": "135.9",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D04"
+     },
+     {
+      "date": "2025-05-18",
+      "value": "142.2",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P07-D05"
+     }
+    ]
+   },
+   {
+    "key": "EGFR",
+    "display": "eGFR",
+    "first_seen": "2024-06-17",
+    "last_seen": "2025-05-18",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D04",
+      "page": 1,
+      "date": "2024-06-17",
+      "document_date": "2024-06-17",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "eGFR | 33.7 | mL/min/1.73m2 | > 60",
+      "wording": "eGFR | 33.7 | mL/min/1.73m2",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D05",
+      "page": 1,
+      "date": "2025-05-18",
+      "document_date": "2025-05-18",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "eGFR | 47.4 | mL/min/1.73m2 | > 60 | L",
+      "wording": "eGFR | 47.4 | mL/min/1.73m2",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-17",
+      "value": "33.7",
+      "unit": "mL/min/1.73m2",
+      "flag": null,
+      "doc_id": "CLX-P07-D04"
+     },
+     {
+      "date": "2025-05-18",
+      "value": "47.4",
+      "unit": "mL/min/1.73m2",
+      "flag": "L",
+      "doc_id": "CLX-P07-D05"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P07-D08",
+    "display": "CT Chest",
+    "first_seen": "2017-05-21",
+    "last_seen": "2017-05-21",
+    "hospitals": [
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D08",
+      "page": 1,
+      "date": "2017-05-21",
+      "document_date": "2017-05-21",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Examination: CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D08",
+      "page": 1,
+      "date": "2017-05-21",
+      "document_date": "2017-05-21",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "A 8 mm solid nodule is seen in the right upper lobe.",
+      "wording": "A 8 mm solid nodule is seen in the right upper lobe.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D08",
+      "page": 1,
+      "date": "2017-05-21",
+      "document_date": "2017-05-21",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "No mediastinal lymphadenopathy.",
+      "wording": "No mediastinal lymphadenopathy.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D08",
+      "page": 1,
+      "date": "2017-05-21",
+      "document_date": "2017-05-21",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "No pleural effusion.",
+      "wording": "No pleural effusion.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D08",
+      "page": 1,
+      "date": "2017-05-21",
+      "document_date": "2017-05-21",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Solitary right upper lobe pulmonary nodule.",
+      "wording": "Solitary right upper lobe pulmonary nodule.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2017-05-21",
+    "findings": [
+     "A 8 mm solid nodule is seen in the right upper lobe.",
+     "No mediastinal lymphadenopathy.",
+     "No pleural effusion.",
+     "Solitary right upper lobe pulmonary nodule."
+    ]
+   },
+   {
+    "key": "CLX-P07-D09",
+    "display": "CT Chest",
+    "first_seen": "2020-12-28",
+    "last_seen": "2020-12-28",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D09",
+      "page": 1,
+      "date": "2020-12-28",
+      "document_date": "2020-12-28",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Examination: CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D09",
+      "page": 1,
+      "date": "2020-12-28",
+      "document_date": "2020-12-28",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "A 10 mm solid nodule is seen in the right upper lobe.",
+      "wording": "A 10 mm solid nodule is seen in the right upper lobe.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D09",
+      "page": 1,
+      "date": "2020-12-28",
+      "document_date": "2020-12-28",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "No mediastinal lymphadenopathy.",
+      "wording": "No mediastinal lymphadenopathy.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D09",
+      "page": 1,
+      "date": "2020-12-28",
+      "document_date": "2020-12-28",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "No pleural effusion.",
+      "wording": "No pleural effusion.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D09",
+      "page": 1,
+      "date": "2020-12-28",
+      "document_date": "2020-12-28",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Solitary right upper lobe pulmonary nodule.",
+      "wording": "Solitary right upper lobe pulmonary nodule.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2020-12-28",
+    "findings": [
+     "A 10 mm solid nodule is seen in the right upper lobe.",
+     "No mediastinal lymphadenopathy.",
+     "No pleural effusion.",
+     "Solitary right upper lobe pulmonary nodule."
+    ]
+   },
+   {
+    "key": "CLX-P07-D12",
+    "display": "MRI Brain",
+    "first_seen": "2024-10-09",
+    "last_seen": "2024-10-09",
+    "hospitals": [
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D12",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Examination: MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D12",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D12",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D12",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Midline structures are not displaced.",
+      "wording": "Midline structures are not displaced.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D12",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Ventricles are symmetrical and normal in size.",
+      "wording": "Ventricles are symmetrical and normal in size.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D12",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D12",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-10-09",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+     "No diffusion restriction on DWI.",
+     "Midline structures are not displaced.",
+     "Ventricles are symmetrical and normal in size.",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+     "No acute infarct."
+    ]
+   },
+   {
+    "key": "CLX-P07-D13",
+    "display": "MRI Brain",
+    "first_seen": "2024-10-09",
+    "last_seen": "2024-10-09",
+    "hospitals": [
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D13",
+      "page": 1,
+      "date": "2024-10-09",
+      "document_date": "2024-10-09",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "KIRAN REDDY 52Y/M ID KS-487675 MRI BRAIN AXT2 09-OCT-2024",
+      "wording": "MRI BRAIN AXT2 09-OCT-2024",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-10-09",
+    "findings": []
+   },
+   {
+    "key": "CLX-P07-D10",
+    "display": "CT Chest",
+    "first_seen": "2024-11-28",
+    "last_seen": "2024-11-28",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D10",
+      "page": 1,
+      "date": "2024-11-28",
+      "document_date": "2024-11-28",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: CT - Chest",
+      "wording": "CT - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D10",
+      "page": 1,
+      "date": "2024-11-28",
+      "document_date": "2024-11-28",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "A 14 mm solid nodule is seen in the right upper lobe.",
+      "wording": "A 14 mm solid nodule is seen in the right upper lobe.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D10",
+      "page": 1,
+      "date": "2024-11-28",
+      "document_date": "2024-11-28",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No mediastinal lymphadenopathy.",
+      "wording": "No mediastinal lymphadenopathy.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D10",
+      "page": 1,
+      "date": "2024-11-28",
+      "document_date": "2024-11-28",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No pleural effusion.",
+      "wording": "No pleural effusion.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D10",
+      "page": 1,
+      "date": "2024-11-28",
+      "document_date": "2024-11-28",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Solitary right upper lobe pulmonary nodule.",
+      "wording": "Solitary right upper lobe pulmonary nodule.",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-11-28",
+    "findings": [
+     "A 14 mm solid nodule is seen in the right upper lobe.",
+     "No mediastinal lymphadenopathy.",
+     "No pleural effusion.",
+     "Solitary right upper lobe pulmonary nodule."
+    ]
+   },
+   {
+    "key": "CLX-P07-D11",
+    "display": "CT Chest",
+    "first_seen": "2024-11-28",
+    "last_seen": "2024-11-28",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D11",
+      "page": 1,
+      "date": "2024-11-28",
+      "document_date": "2024-11-28",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "CT CHEST 28-NOV-2024",
+      "wording": "CT CHEST 28-NOV-2024",
+      "verification": "exact"
+     }
+    ],
+    "date": "2024-11-28",
+    "findings": []
+   },
+   {
+    "key": "CLX-P07-D07",
+    "display": "DIGITAL RADIOGRAPHY Chest",
+    "first_seen": "2025-05-11",
+    "last_seen": "2025-05-11",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P07-D07",
+      "page": 1,
+      "date": "2025-05-11",
+      "document_date": "2025-05-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: Digital Radiography - Chest",
+      "wording": "Digital Radiography - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D07",
+      "page": 1,
+      "date": "2025-05-11",
+      "document_date": "2025-05-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Lung feids ane clear.",
+      "wording": "Lung feids ane clear.",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D07",
+      "page": 1,
+      "date": "2025-05-11",
+      "document_date": "2025-05-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Ne consolidation",
+      "wording": "No consolidation",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D07",
+      "page": 1,
+      "date": "2025-05-11",
+      "document_date": "2025-05-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "or eftusion",
+      "wording": "eftusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P07-D07",
+      "page": 1,
+      "date": "2025-05-11",
+      "document_date": "2025-05-11",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No radiological evidence of preurtonie",
+      "wording": "No radiological evidence of preurtonie",
+      "verification": "exact"
+     }
+    ],
+    "date": "2025-05-11",
+    "findings": [
+     "Lung feids ane clear.",
+     "No consolidation",
+     "eftusion",
+     "No radiological evidence of preurtonie"
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "imaging_size_increase",
+   "severity": "high",
+   "title": "Nodule size increasing: 8 mm (2017) -> 10 mm (2020) -> 14 mm (2024)",
+   "detail": "Measured in 3 studies at 3 place(s). Compare the original reports; no single report may mention the change.",
+   "sources": [
+    {
+     "doc_id": "CLX-P07-D08",
+     "page": 1,
+     "date": "2017-05-21",
+     "document_date": "2017-05-21",
+     "hospital": "Krishna Synthetic Multispeciality Clinic",
+     "quote": "A 8 mm solid nodule is seen in the right upper lobe.",
+     "wording": "A 8 mm solid nodule is seen in the right upper lobe.",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P07-D09",
+     "page": 1,
+     "date": "2020-12-28",
+     "document_date": "2020-12-28",
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "A 10 mm solid nodule is seen in the right upper lobe.",
+     "wording": "A 10 mm solid nodule is seen in the right upper lobe.",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P07-D10",
+     "page": 1,
+     "date": "2024-11-28",
+     "document_date": "2024-11-28",
+     "hospital": "Hussain Sagar Synthetic Imaging Centre",
+     "quote": "A 14 mm solid nodule is seen in the right upper lobe.",
+     "wording": "A 14 mm solid nodule is seen in the right upper lobe.",
+     "verification": "exact"
+    }
+   ]
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P07-D03",
+     "page": 1,
+     "date": "2018-04-15",
+     "document_date": null,
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "2018-04-15",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.901,
+    "min_chars": 479
+   }
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P07-D07",
+     "page": 1,
+     "date": "2025-05-11",
+     "document_date": null,
+     "hospital": "Hussain Sagar Synthetic Imaging Centre",
+     "quote": "11/05/2025",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.747,
+    "min_chars": 537
+   }
+  }
+ ],
+ "unmapped": []
+}

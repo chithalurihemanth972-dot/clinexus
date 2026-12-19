@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P03-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Jyothi Iyer Age/Sex: 53 / F Date of birth: 06/11/1970 Hospital No: HS-800677 Date: 26/03/2024 Consultant: Dr. N. Deepthi Examination: MRI - Brain Clinical indication: Recurrent headache. Comparison: MRI brain dated 26/08/2019.\n\nFindings:\n\nFoci of gliosis in the left frontal and parietal white matter are unchanged. No diffusion restriction on DWI. Impression: Stable nonspecific white matter gliotic foci compared with previous. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9915,
+    "min": 0.962,
+    "scored_items": 17
+   }
+  }
+ ]
+}

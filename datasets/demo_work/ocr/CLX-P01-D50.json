@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P01-D50",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nNallamala Synthetic Family Clinic\nUppal, Hyderabad, Telangana\nOUTPATIENT CONSULTATION\nPatient: Venkatesh Varma Age/Sex: 61 / M\nDate of birth: 28/07/56 Hospital No: NS-690986\nDate: 05/02/18 Consultant: Dr. K. Srinivasa Rao\nReason for visit:\nRoutine review and medication check.\nPast medical history:\n- Prediabetes (since 1993)\n- Type II Diabetes Mellitus (since 1996)\n- Hypertension (since 1996)\n- Neuropathy due to type 2 diabetes mellitus (since 2009)\n- No history of asthma or COPD.\nAllergies:\n- Penicillin V - eruption of skin\n- Mold (non-drug)\n- Animal dander (non-drug)\nCurrent medications:\n- Tab. Metformin 500 mg 1-0-1 after food\n- Tab. Amlodipine 2.5 mg 1-0-0\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P01-D01  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

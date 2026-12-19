@@ -1,0 +1,19 @@
+{
+ "doc_id": "CLX-P04-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nBanjara Synthetic Hospital\nBanjara Hills, Hyderabad, Telangana\nDISCHARGE SUMMARY\nPatient: Anil Reddy Age/Sex: 57 / M\nDate of birth: 23-04-1968 Hospital No: BS-926471\nDate: 19-11-2025 Consultant: Dr. K. Srinivasa Rao\nDate of admission: 18-11-2025 Date of discharge: 19-11-2025\nDiagnosis at discharge:\n- Encounter for problem\nPast medical history:\n- HTN (since 1986)\n- Coronary Heart Disease (since 2007)\n- No history of asthma or COPD.\nCourse in hospital:\nAdmitted for encounter for problem. Managed with supportive care and monitoring. Condition\nimproved and stable at discharge.\nCLX-P04-D06  |  page 1 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  },
+  {
+   "page": 2,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nBanjara Synthetic Hospital\nBanjara Hills, Hyderabad, Telangana\nDISCHARGE SUMMARY (continued)\nAllergies:\n- Penicillin V - dizziness\n- Tree pollen (non-drug)\n- Eggs (edible) (non-drug)\nMedications at discharge:\n- Tab. Simvastatin 20 mg 0-0-1\n- Tab. Lisinopril 10 mg 1-0-0\nStopped: Tab. Amlodipine 5 mg - discontinued at discharge.\nFollow-up:\nReview in outpatient clinic after 2 weeks with blood reports.\nCLX-P04-D06  |  page 2 of 2  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

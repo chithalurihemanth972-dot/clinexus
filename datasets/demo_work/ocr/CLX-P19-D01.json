@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P19-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nMUSI SYNTHETIC HEART &p; DIABETES CLINIC\n\nDILSUKHNAGAR, HYDERABAD (A.P./TELANGANA)\n\n120\n\n## OUTPATIENT CONSULTATION Patient: Sravani Reddy Age/Sex: 47 / F Date of birth: 01.04.1971 Hospital No: MS-767122\n\nDate: 09.11.2018 Consultant: Dr. S. Fathima Reason for visit: Routine review and medication check.\n\n# MRD - CERTIFIED COPY\n\nPast medical history: Hýpertension (since 1989) Prediabetes (since 2005)\n\n- Type 2 diabetes mellitus (since 2009) Diabetic retinopathy associated with type II diabetes mellitus (since 2013)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2014\n\nMacular edema and retinopathy due to type 2 diabetes mellitus (since 2014) No history of asthma or COPD.\n\nAllergies:\n\n- NKDA (no known drug allergies) Current medications: Tab. Amlodipine 5 mg 1-0-0\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9683,
+    "min": 0.512,
+    "scored_items": 27
+   }
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "sheet_hash": "87e2cbbaa5b2db1b",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 58-year-old man has 13 documents from 8 hospitals covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1984, diabetes mellitus type 2 since 1991, and heart failure in 2023.",
+   "cites": [
+    "C1",
+    "C2",
+    "C7"
+   ]
+  },
+  {
+   "text": "Documented allergies include Latex and Tree pollen. Records show a critical alert for a possible interaction between Enalapril and Spironolactone.",
+   "cites": [
+    "A1",
+    "A2",
+    "X1"
+   ]
+  },
+  {
+   "text": "Notable test values include LDL cholesterol at 105.6 mg/dL and Potassium at 5.9 mmol/L.",
+   "cites": [
+    "L2",
+    "L4"
+   ]
+  }
+ ]
+}

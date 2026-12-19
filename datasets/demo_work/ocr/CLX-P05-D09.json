@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "DECCAN SYNTHETIC MEDICAL CENTRE JYOTHI GOUD 27Y/F ID DS-688435\n\nCT CHEST 27-FEB-2022\n\n# OOC\n\nIm 1 Im 2 Im 3 m 4\n\nEEC\n\nIm 8\n\nIm\n\nIm 10 Im 12\n\nCLX-P05-D09 | film sheet, Se 2 | synthetic image, no diagnostic content",
+   "confidence": {
+    "mean": 0.874,
+    "min": 0.189,
+    "scored_items": 15
+   }
+  }
+ ]
+}

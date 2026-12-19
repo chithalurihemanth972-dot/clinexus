@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P19-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Sravani Reddy Age/Sex: 53 / F Date of birth: 01/04/1971 Hospital No: HS-114722 Date: 15/02/2025 Consultant: Dr. S. Fathima Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion.\n\nImpression:\n\nNo radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9929,
+    "min": 0.986,
+    "scored_items": 15
+   }
+  }
+ ]
+}

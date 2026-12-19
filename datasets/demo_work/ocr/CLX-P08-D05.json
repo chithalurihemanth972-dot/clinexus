@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D05",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "hegt oocUMENT- galated ea dea. iet a ma patent ecae\n\nGolconda Synthetic'Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telynğjana\n\nLABORATORY REPORT\n\nPatient: Mahesh Yadav Age/Ser; 70 / M Date of birf: 18-Sep-1955 Hospetal No.: GS-626930 Date: 21-Sep-2025 Consuitant: Dir. N. Deeptts\n\nSample collected: 21-Sep-2025 Report status: Final.\n\nTeup\n\nGlucose (fasting) Total cholesteroi Result\n\n| Result |  |  |  |\n|---|---|---|---|\n| 78.5 |  |  |  |\n| 198.4 | Toue | Reference range |  |\n| 95 g | mg/t | 70 -100 | Fiag |\n| 736 | Toe | = 200 |  |\n| N45 | mg/l | • 1op |  |\n|  |  | 40 |  |\n|  | 1L/00/9.7362 | < 150 |  |\n\nL.DL dholesteral\n\nHDL cholesteral 198.4 Toue Trglycerides 95 g\n\nFGPR\n\nVerified by: Lab-in-charge (syothetic)\n\nMEDICAL RECORDS - COPY\n\nC13 P8-006 | aage 181 | sptaloaatenedge tyrtes eate 28",
+   "confidence": {
+    "mean": 0.7694,
+    "min": 0.289,
+    "scored_items": 36
+   }
+  }
+ ]
+}

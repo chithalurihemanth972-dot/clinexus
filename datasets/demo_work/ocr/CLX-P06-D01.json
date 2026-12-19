@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record,\n\nBANJARA SYNTHETIC HOSPITAL\n\nBANJARA HILLS, HYDERABAD'(A.P./TELANGANA)\n\n20 0\n\n# OUTPATIENT CONSULTATION Patient: Anil Murthy Age/Sex: 34 / M Date of birth: 26-09-1983 Hospital No: BS-978241\n\nDate: 08-01-2018 Consultant: Dr. A. Mohan Krishna\n\nReason for visit: Routine review and medication check. Past medical history:\n\nT2DM (since 2011)\n\nHTN (since 2011)\n\n- Pre-DM (since 2012) Neuropathy due to type 2 diabetes mellitus (since 2013)\n- No history of asthma or COPD. Family history: Mother: type 2 diabetes mellitus. Father: hypertension.\n\nAllergies:\n\nAspirin - reaction not recorded Shellfish (non-drug) Current medications:\n\nTab. Metformin 500 mg 1-0-1 after food CERTIFIED Tab. Amlodipine 2.5 mg 1-0-0 Vitals: BP 186/101 mmHg, BMI 31.8 kg/m2\n\nMRI\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9655,
+    "min": 0.516,
+    "scored_items": 30
+   }
+  }
+ ]
+}

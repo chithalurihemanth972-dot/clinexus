@@ -1,0 +1,27 @@
+{
+ "doc_id": "CLX-P10-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\n## DISCHARGE SUMMARY\n\nPatient: Srinivas Chowdary Age/Sex: 68 / M Date of birth: 20 Sep 1955 Hospital No: KS-440110 Date: 21 Aug 2024 Consultant: Dr. N. Deepthi Date of admission: 21 Aug 2024 Date of discharge: 21 Aug 2024 Diagnosis at discharge:\n\n- Emergency Encounter Past medical history: Type 2 diabetes mellitus (since 1977)\n\n-Tyi\n\nDiabetic retinopathy associated with type II diabetes mellitus (since 1981) Neuropathy due to type 2 diabetes mellitus (since 1981) •Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1985) Prediabetes (since 1986) Proliferative diabetic retinopathy due to type II diabetes mellitus (since 1987) Macular edema and retinopathy due to type 2 diabetes mellitus (since 2015) •Chronic kidney disease stage 1 (since 2024)\n\n- No history of asthma or COPD. Course in hospital: Admitted for emergency encounter. Managed with supportive care and monitoring. Condition improved and stable at discharge.",
+   "confidence": {
+    "mean": 0.9802,
+    "min": 0.692,
+    "scored_items": 25
+   }
+  },
+  {
+   "page": 2,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\n# DISCHARGE SUMMARY (continued)\n\nAllergies:\n\n- NKDA (no known drug allergies) Medications at discharge:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart) Stopped: Tab. Metformin 500 mg - discontinued at discharge.\n\nFollow-up:\n\nReview in outpatient clinic after 2 weeks with blood reports.",
+   "confidence": {
+    "mean": 0.9934,
+    "min": 0.986,
+    "scored_items": 12
+   }
+  }
+ ]
+}

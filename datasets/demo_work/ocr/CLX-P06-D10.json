@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SAMPLE MRI IMAGES - public de-identified dataset; patient name, hospital and labels are synthetic\n\n# MUSI SYNTHETIC HEART & DIABETES CLINIC\n\nANIL MURTHY 35Y/M ID MS-365412 MRI BRAIN COR T2 19-MAR-2019\n\nIm 1 Im 2\n\nIm 3 Im 4",
+   "confidence": {
+    "mean": 0.9622,
+    "min": 0.904,
+    "scored_items": 9
+   }
+  }
+ ]
+}

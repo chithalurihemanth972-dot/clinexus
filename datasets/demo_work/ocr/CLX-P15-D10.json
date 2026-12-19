@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Musi Synthetic Heart & Diabetes Clinic\n\nDilsukhnagar, Hyderabad, Telangana\n\n# OUTPATIENT FOLLOW-UP NOTE\n\nPatient: Madhavi Raju Age/Sex: 58 / F Date of birth: 23.12.1966 Hospital No: MS-564679 Date: 12.03.2025 Consultant: Dr. K. Srinivasa Rao\n\nReason for visit: Review of chronic conditions. Past medical history:\n\n- Prediabetes (since 1998)\n- Type 2 diabetes mellitus (since 2001)\n- Hypertension (since 2001)\n- Neuropathy due to type 2 diabetes mellitus (since 2013) •Chronic kidney disease stage 2 (since 2017)\n\nCh\n\n- Microalbuminuria due to type 2 diabetes mellitus (since 2017)\n- No history of asthma or COPD.\n\nAllergies:\n\n- NKDA (no known drug allergies) Current medications: Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Amlodipine 5 mg 1-0-0 Vitals: BP 183/110 mmHg\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9855,
+    "min": 0.859,
+    "scored_items": 27
+   }
+  }
+ ]
+}

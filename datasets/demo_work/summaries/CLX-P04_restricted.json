@@ -1,0 +1,37 @@
+{
+ "sheet_hash": "bfcce9ef46c4ee6c",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 57-year-old man has 15 documents from 5 hospitals covering the years 2017 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Hypertension was first recorded in 1986 and coronary artery disease was first recorded in 2007.",
+   "cites": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "text": "Documented allergies include eggs, penicillin V, and tree pollen. Records show high-priority alerts for allergy record disagreement and increasing nodule size.",
+   "cites": [
+    "A1",
+    "A2",
+    "A3",
+    "X1",
+    "X2"
+   ]
+  },
+  {
+   "text": "Notable test results include eGFR at 28.6 mL/min/1.73m2 and a pulmonary nodule increasing from 8 mm in 2017 to 14 mm in 2024.",
+   "cites": [
+    "L1",
+    "X2"
+   ]
+  }
+ ]
+}

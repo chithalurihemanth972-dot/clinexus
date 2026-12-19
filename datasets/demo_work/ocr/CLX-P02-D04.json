@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n# LABORATORY REPORT\n\nPatient: Ravi Achari Age/Sex: 42 / M Date of birth: 14-Oct-1977 Hospital No: GS-813627 Date: 25-Apr-2020 Consultant: Dr. M. Harsha Vardhan Sample collected: 25-Apr-2020 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| Total cholesterol | 170.4 | mg/dL | < 200 |  |\n| LDL cholesterol | 71.8 | mg/dL | < 100 |  |\n| HDL cholesterol | 70.9 | mg/dL | > 40 |  |\n| Triglycerides | 138.1 | mg/dL | < 150 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9884,
+    "min": 0.892,
+    "scored_items": 31
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P08-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SAMPLE MRI IMAGES - public de-identified dataset; patient name, hospital and labels are synthetic\n\n# DECCAN SYNTHETIC MEDICAL CENTRE MAHESH YADAV 65Y/M ID DS-633036 MRI BRAIN COR SURVEY 03-JUL-2021\n\nIm Im 2\n\nIm 4\n\nctn",
+   "confidence": {
+    "mean": 0.8826,
+    "min": 0.296,
+    "scored_items": 9
+   }
+  }
+ ]
+}

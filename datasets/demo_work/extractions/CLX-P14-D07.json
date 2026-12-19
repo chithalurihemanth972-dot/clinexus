@@ -1,0 +1,100 @@
+{
+ "prompt_version": "clinexus-extract-v2",
+ "document_id": "CLX-P14-D07",
+ "model": "gemini-3.5-flash-lite",
+ "header": {
+  "document_type": "radiology_report",
+  "document_date": "2025-03-07",
+  "document_date_text": "07/03/2025",
+  "patient_name": "Kavitha Iyer",
+  "date_of_birth": "1963-06-01",
+  "hospital": "Hussain Sagar Synthetic Imaging Centre",
+  "hospital_number": "HS-232449"
+ },
+ "facts": [
+  {
+   "fact_type": "imaging_study",
+   "text": "Digital Radiography - Chest",
+   "normalized": "Chest X-ray",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": "Chest",
+   "modality": "X-ray",
+   "event_date": "2025-03-07",
+   "date_precision": "day",
+   "quote": "Digital Radiography - Chest",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "digital radiography chest"
+   }
+  },
+  {
+   "fact_type": "imaging_finding",
+   "text": "Patchy consolidation in the right lower zone.",
+   "normalized": "Consolidation",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": "right lower zone",
+   "modality": null,
+   "event_date": "2025-03-07",
+   "date_precision": "day",
+   "quote": "Patchy consolidation in the right lower zone.",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "patchy consolidation in the right lower zone."
+   }
+  },
+  {
+   "fact_type": "imaging_impression",
+   "text": "Findings consistent with right lower lobe pneumonia.",
+   "normalized": "Pneumonia",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": null,
+   "unit": null,
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": "right lower lobe",
+   "modality": null,
+   "event_date": "2025-03-07",
+   "date_precision": "day",
+   "quote": "Findings consistent with right lower lobe pneumonia.",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "findings consistent with right lower lobe pneumonia."
+   }
+  }
+ ],
+ "rejected": [],
+ "injection_suspected": false,
+ "unreadable_notes": [],
+ "input_tokens": 4116,
+ "output_tokens": 10217,
+ "duration_ms": 16717
+}

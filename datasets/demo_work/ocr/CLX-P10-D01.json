@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, pot a real patient record\n\nNALLAMALA SYNTHETIC FAMILY CLINIC\n\nDPPAL, HYDERABAD (A.P./TELANGANA)\n\n234\n\n## OUTPATIENT CONSULTATION\n\nPatient: Srinivas Chowdary Age/Sex: 62 / M Date of birth: 20/09/55 Hospital No: NS-222620 Date: 10/07/18. Consultant: Dr. P. Lavanya\n\nReason for visit:\n\nRoutine review and medication check.\n\nPast medical history:\n\n- Type II Diabetes Mellitus (since 1977)\n\nDiabetic retinopathy associated with type II diabetes mellitus (since 1981)\n\n- Neuropathy due to type 2 diabetes mellitus (since 1981) Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n1985\n\n- Prediabetes (since 1986)\n- Proliferative diabetic retinopathy due to type II diabetes mellitus (since\n\n1987\n\n# MEDICAL RECORDS - COP\n\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2015).\n\nNo history of asthma or COPD.\n\nAllergies:\n\n- NKDA (no known drug allergies)\n\nCurrent medications:\n\nTab. Metformin 500 mg 1-0-1 after food\n\nTa\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.9539,
+    "min": 0.25,
+    "scored_items": 30
+   }
+  }
+ ]
+}

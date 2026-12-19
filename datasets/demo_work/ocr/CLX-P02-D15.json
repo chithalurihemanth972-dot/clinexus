@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P02-D15",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nBanjara Synthetic Hospital\nBanjara Hills, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Ravi Achari Age/Sex: 47 / M\nDate of birth: 14-10-1977 Hospital No: BS-142104\nDate: 24-05-2025 Consultant: Dr. M. Harsha Vardhan\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- HTN (since 1995)\n- Pre-DM (since 2021)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\n- Eggs (edible) (non-drug)\nCurrent medications:\n- Tab. Hydrochlorothiazide 25 mg 1-0-0\nVitals: BP 114/76 mmHg, BMI 28.6 kg/m2\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P02-D15  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

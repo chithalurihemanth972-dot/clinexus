@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P16-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Banjara Synthetic Hospital\n\nBanjara Hills, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Ravi Varma Age/Sex: 59 / M Date of birth: 26-10-1960 Hospital No: BS-521277 Date: 03-02-2020 Consultant: Dr. V. Sowmya Examination: MRI - Brain Clinical indication: Tinnitus and headache. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size.\n\nImpression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9914,
+    "min": 0.956,
+    "scored_items": 18
+   }
+  }
+ ]
+}

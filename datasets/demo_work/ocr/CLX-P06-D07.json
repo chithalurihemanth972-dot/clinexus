@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nBANJARA SYNTHETIC HOSPITAL\n\nBANJARA HILLS, HYDERABAD (A.P./TELANGANA)\n\nRADIOLOGY REPORT - ULTRASOUND ABDOMEN\n\nPatient: Anil Murthy Age/ex: 34 / M\n\nDate of birth: 26-09-1983 Hospital No: BS-978241 Date: 11-01-2018 Consultant: Dr. M. Harsha Vardhan Examination: Ultrasound - Abdomen Clinical indication: Routine check-up. Comparison: No prior imaging available for comparison.\n\nFindings: Liver is normal in size with mildly increased echogenicity. Impression: Grade I fatty liver. Reported by: Consultant Radiologist (synthetic)\n\nME\n\nL RECORDS\n\nCop",
+   "confidence": {
+    "mean": 0.9689,
+    "min": 0.804,
+    "scored_items": 19
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P20-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nMUSI SYNTHETIC HEART &ap; DIABETES CLINIC\n\nDILSUKHNAGAR, HYDERABAD (A.P./TELANGANA)\n\nе--енае--а--аен-- 0 s20\n\nOUTPATIENT CONSULTATION\n\nPatient: Madhavi Patnaik Age/Sex: 44 / F Date of birth: 24.09.1973 Hospital No: MS-322028 Date: 16.04.2018 Consultant: Dr. N. Deepthi Reason for visit: Routine review and medication check. Past medical history:\n\n- Hypertension (since 1991) Type 2 diabetes mellitus (since 2010)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 2013) Neuropathy due to type 2 diabetes mellitus (since 2015)\n- Nonproliferative diabetic řetinopathy due to type 2 diabetes mellitus (since\n\n2016\n\n- No history.of asthma or COPD. Allergies:\n- NKDA (no known drug allergies) Allergy to mould (non-drug) RECEVED House dust mite allergy (non-drug)\n\nCurrent medications:\n\nTab. Atenolol 50 mg 1-0-0\n\n- Inh. Fluticasone Propionate 0.044 mg 1-0-0 Inh. Albuterol 0.09 mg 1-0-0\n\nPlan:\n\nContinue current treatment. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.942,
+    "min": 0.288,
+    "scored_items": 31
+   }
+  }
+ ]
+}

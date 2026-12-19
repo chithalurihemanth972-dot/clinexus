@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P03-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Jyothi Iyer Age/Sex: 52 / F Date of birth: 06/11/1970 Hospital No: HS-800677 Date: 01/07/2023 Consultant: Dr. R. Chandrasekhar\n\nExamination: Digital Radiography - Chest\n\nClinical indication: Cough and fever. Rule out pneumonia.\n\nFindings: Lung fields are clear. No consolidation or effusion. Impression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9863,
+    "min": 0.949,
+    "scored_items": 15
+   }
+  }
+ ]
+}

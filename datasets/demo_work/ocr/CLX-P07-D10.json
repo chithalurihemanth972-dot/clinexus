@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P07-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - CT CHEST\n\nPatient: Kiran Reddy Age/Sex: 52 / M Date of birth: 07/08/1972 Hospital No: HS-173450 Date: 28/11/2024 Consultant: Dr. P. Lavanya Examination: CT - Chest Clinical indication: Follow-up of lung nodule. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nA 14 mm solid nodule is seen in the right upper lobe. No mediastinal lymphadenopathy. No pleural effusion.\n\nImpression:\n\nSolitary right upper lobe pulmonary nodule. Clinical correlation and follow-up advised. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9923,
+    "min": 0.979,
+    "scored_items": 17
+   }
+  }
+ ]
+}

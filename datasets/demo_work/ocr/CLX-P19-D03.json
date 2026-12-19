@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P19-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nMusi Synthetic Heart & Diabetes Clinic\nDilsukhnagar, Hyderabad, Telangana\nPRESCRIPTION\nPatient: Sravani Reddy Age/Sex: 48 / F\nDate of birth: 01.04.1971 Hospital No: MS-767122\nDate: 15.11.2019 Consultant: Dr. S. Fathima\nDiagnosis: Hypertension\nRx\n1. Tab. Amlodipine 5 mg - 1-0-0 - 30 days\nSignature: ______________________\nCLX-P19-D03  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P12-D12",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n## LABORATORY REPORT\n\nPatient: Rajesh Varma Age/Sex: 56 / M Date of birth: 15-Aug-1966 Hospital No: GS-826163 Date: 14-May-2023 Consultant: Dr. N. Deepthi Serum potassium: 5.9 mmol/L (reference 3.5 - 5.1) H\n\nSignature:",
+   "confidence": {
+    "mean": 0.9928,
+    "min": 0.973,
+    "scored_items": 10
+   }
+  }
+ ]
+}

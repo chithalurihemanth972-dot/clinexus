@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Madhavi Raju Age/Sex: 58 / F Date of birth: 23/12/1966 Hospital No: HS-197087 Date: 23/05/2025 Consultant: Dr. S. Fathima Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion.\n\nImpression:\n\nNo radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9939,
+    "min": 0.984,
+    "scored_items": 15
+   }
+  }
+ ]
+}

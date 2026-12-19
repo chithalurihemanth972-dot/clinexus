@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P04-D14",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Godavari Synthetic General Hospital\n\nKukatpally, Hyderabad, Telangana\n\nPRESCRIPTION Patient: Anil Reddy Age/Sex: 53 / M Date of birth: 23/04/1968 Hospital No: GS-458348 Date: Consultant: Dr. M. Harsha Vardhan\n\nRx\n\n1. Tab. Glimepiride 2 mg - 1-0-0 before food - 30 days\n2. Tab. Telmisartan 40 mg - 1-0-0 - 30 days Signature:",
+   "confidence": {
+    "mean": 0.9825,
+    "min": 0.95,
+    "scored_items": 13
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P16-D09",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nDeccan Synthetic Medical Centre\nSecunderabad, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Ravi Varma Age/Sex: 63 / M\nDate of birth: 1960-10-26 Hospital No: DS-226079\nDate: 2024-08-07 Consultant: Dr. A. Mohan Krishna\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- Type II Diabetes Mellitus (since 1985)\n- Hypertension (since 1985)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 1993)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1993)\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 1995)\n- Proliferative diabetic retinopathy due to type II diabetes mellitus (since 1998)\n- Chronic Kidney Disease Stage I (since 1998)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\n- Allergy to mould (non-drug)\nCurrent medications:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Amlodipine 5 mg 1-0-0\nVitals: BP 124/83 mmHg, BMI 27.5 kg/m2\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P16-D09  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

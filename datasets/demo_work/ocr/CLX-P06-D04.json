@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P06-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n# LABORATORY REPORT\n\nPatient: Anil Murthy Age/Sex: 34 / M Date of birth: 26-Sep-1983 Hospital No: GS-984716 Date: 08-Jan-2018 Consultant: Dr. S. Fathima\n\nSample collected: 08-Jan-2018 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 6.5 | % | 4.0 - 5.6 | H |\n| Glucose (fasting) | 67.4 | mg/dL | 70 - 100 | L |\n| Total cholesterol | 162.3 | mg/dL | < 200 |  |\n| LDL cholesterol | 71.6 | mg/dL | < 100 |  |\n| HDL cholesterol | 65.9 | mg/dL | > 40 |  |\n| Triglycerides | 124.2 | mg/dL | < 150 |  |\n| eGFR | 114.0 | mL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9864,
+    "min": 0.879,
+    "scored_items": 45
+   }
+  }
+ ]
+}

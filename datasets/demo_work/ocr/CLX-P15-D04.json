@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P15-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Krishna Synthetic Multispeciality Clinic\n\nAmeerpet, Hyderabad, Telangana\n\n# LABORATORY REPORT\n\nPatient: Madhavi Raju Age/Sex: 57 / F Date of birth: 23 Dec 1966 Hospital No: KS-913956 Date: 29 Jun 2024 Consultant: Dr. A. Mohan Krishna\n\nSample collected: 29 Jun 2024 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 4.0 |  | 4.0 - 5.6 |  |\n| Glucose (fasting) | 114.4 | mg/dL | 70 - 100 | H |\n| Total cholesterol | 226.9 | mg/dL | < 200 | H |\n| LDL cholesterol | 142.0 | mg/dL | < 100 | H |\n| HDL cholesterol | 51.4 | mg/dL | > 40 |  |\n| Triglycerides | 167.2 | mg/dL | < 150 | H |\n| eGFR | 24.9 | mL/min/1.73m2 | > 60 | L |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9784,
+    "min": 0.835,
+    "scored_items": 47
+   }
+  }
+ ]
+}

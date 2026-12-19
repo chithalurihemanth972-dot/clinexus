@@ -1,0 +1,33 @@
+{
+ "sheet_hash": "ccddc65733b23a74",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This record covers a 70-year-old man using 13 documents from 6 hospitals and centres spanning 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1973 and diabetes mellitus type 2 since 1989.",
+   "cites": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "text": "There are no documented allergies, and records show high-priority alert that amlodipine was listed after it was stopped.",
+   "cites": [
+    "A1",
+    "X1"
+   ]
+  },
+  {
+   "text": "LDL cholesterol was 95 g in Sep 2025.",
+   "cites": [
+    "L1"
+   ]
+  }
+ ]
+}

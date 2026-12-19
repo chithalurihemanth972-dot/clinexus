@@ -1,0 +1,122 @@
+[
+ {
+  "doc_id": "FRS-P01-D01",
+  "patient_code": "FRS-P01",
+  "doc_type": "prescription",
+  "hospital": "Kothapeta Synthetic Nursing Home",
+  "document_date": "2015-06-12",
+  "render": "photo",
+  "style": "fresh",
+  "effects": [],
+  "sensitivity": null,
+  "image_source": null,
+  "pages": 1,
+  "files": [
+   {
+    "path": "patients/FRS-P01/D01.jpg",
+    "mime": "image/jpeg",
+    "sha256": "ebec9bfbc58c709f9406173c63abb1928261fef7906d8b332b1456832f7c9795"
+   }
+  ]
+ },
+ {
+  "doc_id": "FRS-P01-D02",
+  "patient_code": "FRS-P01",
+  "doc_type": "lab_report",
+  "hospital": "Aarogya Synthetic Path Labs",
+  "document_date": "2018-11-03",
+  "render": "photo",
+  "style": "fresh",
+  "effects": [],
+  "sensitivity": null,
+  "image_source": null,
+  "pages": 1,
+  "files": [
+   {
+    "path": "patients/FRS-P01/D02.jpg",
+    "mime": "image/jpeg",
+    "sha256": "471d05e3849d692c4d7fd1c029613430460d40a80e3fdd6e028aad82694116d6"
+   }
+  ]
+ },
+ {
+  "doc_id": "FRS-P01-D03",
+  "patient_code": "FRS-P01",
+  "doc_type": "discharge_summary",
+  "hospital": "Lakeview Synthetic Heart Institute",
+  "document_date": "2021-02-18",
+  "render": "digital",
+  "style": "fresh",
+  "effects": [],
+  "sensitivity": null,
+  "image_source": null,
+  "pages": 1,
+  "files": [
+   {
+    "path": "patients/FRS-P01/D03.pdf",
+    "mime": "application/pdf",
+    "sha256": "87476bd30f111e4de27c8c44e1a419bb633bd07f1a1c3565bce6b9c99a894a77"
+   }
+  ]
+ },
+ {
+  "doc_id": "FRS-P01-D04",
+  "patient_code": "FRS-P01",
+  "doc_type": "consultation_note",
+  "hospital": "CityCare Synthetic Clinic",
+  "document_date": "2022-09-20",
+  "render": "scanned",
+  "style": "fresh",
+  "effects": [],
+  "sensitivity": null,
+  "image_source": null,
+  "pages": 1,
+  "files": [
+   {
+    "path": "patients/FRS-P01/D04.jpg",
+    "mime": "image/jpeg",
+    "sha256": "7a248ab8102150abc156223201d4a48be9d608b9129b6f4c314f765cc2dbb372"
+   }
+  ]
+ },
+ {
+  "doc_id": "FRS-P01-D05",
+  "patient_code": "FRS-P01",
+  "doc_type": "radiology_report",
+  "hospital": "Medvision Synthetic Imaging Centre",
+  "document_date": "2023-08-30",
+  "render": "digital",
+  "style": "fresh",
+  "effects": [],
+  "sensitivity": null,
+  "image_source": null,
+  "pages": 1,
+  "files": [
+   {
+    "path": "patients/FRS-P01/D05.pdf",
+    "mime": "application/pdf",
+    "sha256": "1ec6ce77dc7b4facb67f0b0e80309dc4f31fdbde4f64de989270cf9126e4cf99"
+   }
+  ]
+ },
+ {
+  "doc_id": "FRS-P01-D06",
+  "patient_code": "FRS-P01",
+  "doc_type": "imaging_film",
+  "hospital": "Medvision Synthetic Imaging Centre",
+  "document_date": "2023-08-30",
+  "render": "photo-like",
+  "style": "fresh",
+  "effects": [],
+  "sensitivity": null,
+  "image_source": "real de-identified MRI JPGs",
+  "pages": 1,
+  "files": [
+   {
+    "path": "patients/FRS-P01/D06.jpg",
+    "mime": "image/jpeg",
+    "sha256": "2eb874eda2e7b3c931f3d391f213dd1d0aa42e60c9a51efae5675dc53d5d6ea6"
+   }
+  ]
+ }
+]

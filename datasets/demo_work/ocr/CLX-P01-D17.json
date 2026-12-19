@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P01-D17",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Nallamala Synthetic Family Clinic\n\n### Uppal, Hyderabad, Telangana\n\n## PSYCHIATRY OUTPATIENT NOTE\n\nPatient: Venkatesh Varma Age/Sex: 66 / M Date of birth: 28/07/56 Hospital No: NS-690986 Date: 18/01/23 Consultant: Dr. N. Deepthi Diagnosis: Moderate depressive episode Low mood and poor sleep for 4 months after the cardiac event. Tab. Sertraline 50 mg 0-0-1 Review in 6 weeks. Confidential - mental health record.\n\nSignature:",
+   "confidence": {
+    "mean": 0.9935,
+    "min": 0.983,
+    "scored_items": 13
+   }
+  }
+ ]
+}

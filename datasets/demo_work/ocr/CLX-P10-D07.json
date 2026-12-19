@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - DIGITAL RADIOGRAPHY\n\nPatient: Srinivas Chowdary Age/Sex: 69 / M Date of birth: 20/09/1955 Hospital No: HS-180846 Date: 20/05/2025 Consultant: Dr. S. Fathima Examination: Digital Radiography - Chest Clinical indication: Cough and fever. Rule out pneumonia.\n\nFindings:\n\nLung fields are clear. No consolidation or effusion.\n\nImpression: No radiological evidence of pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9911,
+    "min": 0.979,
+    "scored_items": 15
+   }
+  }
+ ]
+}

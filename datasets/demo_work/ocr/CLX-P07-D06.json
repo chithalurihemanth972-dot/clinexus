@@ -1,0 +1,27 @@
+{
+ "doc_id": "CLX-P07-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "### DISCHARGE SUMMARY\n\nPatient: Kiran Reddy Age/Sex: 52 / M Date of birth: 1972-08-07 Hospital No: DS-210879 Date: 2025-03-31 Consultant: Dr. R. Chandrasekhar Date of admission: 2025-03-13 Date of discharge: 2025-03-31\n\nDiagnosis at discharge:\n\n- COVID-19 Past medical history: Hypertension (since 1990) Prediabetes (since 1995)\n- Type II Diabetes Mellitus (since 2000) -Dia Diabetic retinopathy associated with type II diabetes mellitus (since 2006)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2008)\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2008) -Neuropathy due to type 2 diabetes mellitus (since 2009)\n- Proliferative diabetic retinopathy due to type II diabetes mellitus (since 2015) Chronic Kidney Disease Stage II (since 2019)\n- Microalbuminuria due to type 2 diabetes mellitus (since 2019)\n- No history of asthma or COPD.\n\nCourse in hospital:\n\nAdmitted for covid-19. Managed with supportive care and monitoring. Condition improved and stable at discharge.",
+   "confidence": {
+    "mean": 0.9865,
+    "min": 0.877,
+    "scored_items": 27
+   }
+  },
+  {
+   "page": 2,
+   "method": "ocr",
+   "status": "completed",
+   "content": "### DISCHARGE SUMMARY (continued)\n\nAllergies:\n\n- NKDA (no known drug allergies) Medications at discharge:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Hydrochlorothiazide 12.5 mg 1-0-0\n- Tab. Metformin 500 mg 1-0-1 after food\n\nFollow-up:\n\nReview in outpatient clinic after 2 weeks with blood reports.",
+   "confidence": {
+    "mean": 0.9934,
+    "min": 0.978,
+    "scored_items": 13
+   }
+  }
+ ]
+}

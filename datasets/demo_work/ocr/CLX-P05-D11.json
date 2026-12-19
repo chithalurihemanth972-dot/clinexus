@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D11",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SAMPLE MRI IMAGES - public de-identified dataset; patient name, hospital and labels are synthetic\n\n# HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE JYOTHI GOUD 29Y/F ID HS-963798 MRI BRAIN AX DWI 19-OCT-2024\n\nIm 1 Im 2\n\nIm 3 Im 4",
+   "confidence": {
+    "mean": 0.9618,
+    "min": 0.868,
+    "scored_items": 9
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P19-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SAMPLE MRI IMAGES - public de-identified dataset; patient name, hospital and labels are synthetic\n\n# HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE SRAVANI REDDY 50Y/F ID HS-114722\n\n### MRI BRAIN AX T2 10-NOV-2021\n\nIm 1 Im 2\n\nIm 3 m 4",
+   "confidence": {
+    "mean": 0.9633,
+    "min": 0.865,
+    "scored_items": 9
+   }
+  }
+ ]
+}

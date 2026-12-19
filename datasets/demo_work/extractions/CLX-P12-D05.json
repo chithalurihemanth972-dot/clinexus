@@ -1,0 +1,94 @@
+{
+ "prompt_version": "clinexus-extract-v2",
+ "document_id": "CLX-P12-D05",
+ "model": "gemini-3.5-flash-lite",
+ "header": {
+  "document_type": "lab_report",
+  "document_date": "2025-03-25",
+  "document_date_text": "25-Mar-2025",
+  "patient_name": "Rajesh Varma",
+  "date_of_birth": "1966-08-19",
+  "hospital": "Golconda Synthetic Diagnostics Laboratory",
+  "hospital_number": "GS-826163"
+ },
+ "facts": [],
+ "rejected": [
+  {
+   "reason": "quote_not_found",
+   "raw": {
+    "fact_type": "lab_result",
+    "text": "HDATG\ng5.8\nmg/.",
+    "normalized": null,
+    "subject": "patient",
+    "polarity": "positive",
+    "certainty": "documented",
+    "value": "g5.8",
+    "unit": "mg/.",
+    "flag": null,
+    "event_date": "2025-03-25",
+    "date_precision": "day",
+    "quote": "HDATG\n\ng5.8\n\nmg/.",
+    "page": 1
+   }
+  },
+  {
+   "reason": "quote_not_found",
+   "raw": {
+    "fact_type": "lab_result",
+    "text": "Glucose (fasting)\n161.D\nmg/d.",
+    "normalized": "Glucose",
+    "subject": "patient",
+    "polarity": "positive",
+    "certainty": "documented",
+    "value": "161.D",
+    "unit": "mg/d.",
+    "flag": null,
+    "event_date": "2025-03-25",
+    "date_precision": "day",
+    "quote": "Glucose (fasting)\n\n161.D\n\nmg/d.",
+    "page": 1
+   }
+  },
+  {
+   "reason": "quote_not_found",
+   "raw": {
+    "fact_type": "lab_result",
+    "text": "Totll cholesteroi\n67.5\nmg/.",
+    "normalized": "Total cholesterol",
+    "subject": "patient",
+    "polarity": "positive",
+    "certainty": "documented",
+    "value": "67.5",
+    "unit": "mg/.",
+    "flag": null,
+    "event_date": "2025-03-25",
+    "date_precision": "day",
+    "quote": "Totll cholesteroi\n\n67.5\n\nmg/.",
+    "page": 1
+   }
+  },
+  {
+   "reason": "quote_not_found",
+   "raw": {
+    "fact_type": "lab_result",
+    "text": "LD% cholesterol\n102.1\n0,1.73,",
+    "normalized": "LDL cholesterol",
+    "subject": "patient",
+    "polarity": "positive",
+    "certainty": "documented",
+    "value": "102.1",
+    "unit": "0,1.73,",
+    "flag": null,
+    "event_date": "2025-03-25",
+    "date_precision": "day",
+    "quote": "LD% cholesterol\n\n102.1\n\n0,1.73,",
+    "page": 1
+   }
+  }
+ ],
+ "injection_suspected": false,
+ "unreadable_notes": [],
+ "input_tokens": 4498,
+ "output_tokens": 13761,
+ "duration_ms": 25327
+}

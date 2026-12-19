@@ -1,0 +1,128 @@
+{
+ "prompt_version": "clinexus-extract-v2",
+ "document_id": "CLX-P13-D05",
+ "model": "gemini-3.5-flash-lite",
+ "header": {
+  "document_type": "lab_report",
+  "document_date": "2025-03-04",
+  "document_date_text": "64/03/25",
+  "patient_name": "Sai Kumar Iyer",
+  "date_of_birth": "1968-02-11",
+  "hospital": "Nallamala Synthetic Family Clinic",
+  "hospital_number": "NS-222137"
+ },
+ "facts": [
+  {
+   "fact_type": "lab_result",
+   "text": "Glucnse (fasting) | 973 | mg/t",
+   "normalized": "Fasting glucose",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": "973",
+   "unit": "mg/t",
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": null,
+   "modality": null,
+   "event_date": "2025-03-04",
+   "date_precision": "day",
+   "quote": "Glucnse (fasting) | 973 | mg/t",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "glucnse (fasting) 973 mg/t"
+   }
+  },
+  {
+   "fact_type": "lab_result",
+   "text": "Tosal choleatenst, | L1812 | mant",
+   "normalized": "Total cholesterol",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": "L1812",
+   "unit": "mant",
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": null,
+   "modality": null,
+   "event_date": "2025-03-04",
+   "date_precision": "day",
+   "quote": "Tosal choleatenst, | L1812 | mant",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "tosal choleatenst, l1812 mant"
+   }
+  },
+  {
+   "fact_type": "lab_result",
+   "text": "LD% choleaterct | 94.2 | TOe",
+   "normalized": "Low-density lipoprotein cholesterol",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": "94.2",
+   "unit": "TOe",
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": null,
+   "modality": null,
+   "event_date": "2025-03-04",
+   "date_precision": "day",
+   "quote": "LD% choleaterct | 94.2 | TOe",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "ld% choleaterct 94.2 toe"
+   }
+  },
+  {
+   "fact_type": "lab_result",
+   "text": "Tingtycarides | 136.2 | Toue",
+   "normalized": "Triglycerides",
+   "subject": "patient",
+   "polarity": "positive",
+   "certainty": "documented",
+   "status": null,
+   "value": "136.2",
+   "unit": "Toue",
+   "flag": null,
+   "dose": null,
+   "frequency": null,
+   "body_site": null,
+   "modality": null,
+   "event_date": "2025-03-04",
+   "date_precision": "day",
+   "quote": "Tingtycarides | 136.2 | Toue",
+   "page": 1,
+   "verification": {
+    "status": "exact",
+    "score": 1.0,
+    "page": 1,
+    "matched_text": "tingtycarides 136.2 toue"
+   }
+  }
+ ],
+ "rejected": [],
+ "injection_suspected": false,
+ "unreadable_notes": [
+  "Header text and some lab rows have severe OCR artifacts."
+ ],
+ "input_tokens": 3871,
+ "output_tokens": 12603,
+ "duration_ms": 30032
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\n# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Ravi Achari Age/Sex: 43 / M Date of birth: 14/10/1977 Hospital No: HS-573288 Date: 13/09/2021 Consultant: Dr. P. Lavanya\n\nExamination: MRI - Brain Clinical indication: Giddiness on standing. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size.\n\nImpression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.993,
+    "min": 0.983,
+    "scored_items": 18
+   }
+  }
+ ]
+}

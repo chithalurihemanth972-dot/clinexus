@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P16-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "Krishna Synthetic Multispeciality Clinic\n\nAineeipet, Hyderabred, Teldlngana, tenpcons\n\nPRESCRIPTION Patient: Ravi Varma Age/Şex: 57 / M Date of birth: 26 Oct 1960 Hospital No: KS-763518 Date: 15 May 2018 Consultant Dr. S. Fathima Diagnosis: Typle 2 diabetes mellitus\n\nRx\n\n1/in): Insulin Human Isophane 70 units - as directed (units per chart) - 30 days -2. Tab. Amlodipine 5 mg, 1-0-0 - 30 daýis\n\nSignature\n\nRECEIVED\n\nCUPE/000 | aage 1 Y\") apteto momtenle ten fartes Apacte 28",
+   "confidence": {
+    "mean": 0.8721,
+    "min": 0.438,
+    "scored_items": 14
+   }
+  }
+ ]
+}

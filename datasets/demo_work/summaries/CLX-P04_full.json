@@ -1,0 +1,37 @@
+{
+ "sheet_hash": "bfcce9ef46c4ee6c",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This is a 57-year-old man with 15 documents from 5 hospitals/centres, covering the years 2017 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include hypertension since 1986 and coronary artery disease since 2007.",
+   "cites": [
+    "C1",
+    "C2"
+   ]
+  },
+  {
+   "text": "Documented allergies are Eggs, Penicillin V, and Tree pollen. Records show allergy records disagree and nodule size is increasing.",
+   "cites": [
+    "A1",
+    "A2",
+    "A3",
+    "X1",
+    "X2"
+   ]
+  },
+  {
+   "text": "Notable test or imaging findings include eGFR of 28.6 mL/min/1.73m2 and a solitary right upper lobe pulmonary nodule.",
+   "cites": [
+    "L1",
+    "I2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "NALLAMALA SYNTHETIC FAMILY CLINIC SRINIVAS CHOWDARY 66Y/M ID NS-222620 CT CHEST 27-JUN-2022\n\nIm 2 Im 3\n\nIm 4\n\nIm 8 Im 9\n\nIm 10 Im 11 m 12\n\nCLX-P10-D10 | film sheet, Se 2 | synthetic image, no diagnostic content",
+   "confidence": {
+    "mean": 0.9418,
+    "min": 0.725,
+    "scored_items": 13
+   }
+  }
+ ]
+}

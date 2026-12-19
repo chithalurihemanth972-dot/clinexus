@@ -1,0 +1,1471 @@
+{
+ "patient": {
+  "patient_code": "CLX-P12",
+  "name": "Rajesh Varma",
+  "birth_date": "1966-08-15",
+  "gender": "M"
+ },
+ "documents": [
+  {
+   "doc_id": "CLX-P12-D01",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "consultation_note",
+   "document_date": "2018-01-09",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 17
+  },
+  {
+   "doc_id": "CLX-P12-D02",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "prescription",
+   "document_date": "2018-01-09",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P12-D03",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "prescription",
+   "document_date": "2018-02-13",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 4
+  },
+  {
+   "doc_id": "CLX-P12-D04",
+   "hospital": "Deccan Synthetic Medical Centre",
+   "doc_type": "lab_report",
+   "document_date": "2024-06-05",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 7
+  },
+  {
+   "doc_id": "CLX-P12-D05",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2025-03-25",
+   "sensitivity": null,
+   "low_quality": true,
+   "facts": 0
+  },
+  {
+   "doc_id": "CLX-P12-D06",
+   "hospital": "Nallamala Synthetic Family Clinic",
+   "doc_type": "discharge_summary",
+   "document_date": "2025-03-26",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 17
+  },
+  {
+   "doc_id": "CLX-P12-D07",
+   "hospital": "Hussain Sagar Synthetic Imaging Centre",
+   "doc_type": "radiology_report",
+   "document_date": "2025-05-06",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 5
+  },
+  {
+   "doc_id": "CLX-P12-D08",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "radiology_report",
+   "document_date": "2022-08-23",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 8
+  },
+  {
+   "doc_id": "CLX-P12-D09",
+   "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+   "doc_type": "imaging_film",
+   "document_date": "2022-08-23",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P12-D10",
+   "hospital": "Godavari Synthetic General Hospital",
+   "doc_type": "prescription",
+   "document_date": "2023-02-28",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P12-D11",
+   "hospital": "Krishna Synthetic Multispeciality Clinic",
+   "doc_type": "prescription",
+   "document_date": "2023-04-14",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 2
+  },
+  {
+   "doc_id": "CLX-P12-D12",
+   "hospital": "Golconda Synthetic Diagnostics Laboratory",
+   "doc_type": "lab_report",
+   "document_date": "2023-05-14",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 1
+  },
+  {
+   "doc_id": "CLX-P12-D13",
+   "hospital": "Banjara Synthetic Hospital",
+   "doc_type": "follow_up_note",
+   "document_date": "2024-05-22",
+   "sensitivity": null,
+   "low_quality": false,
+   "facts": 15
+  }
+ ],
+ "timeline": {
+  "conditions": [
+   {
+    "key": "HTN",
+    "display": "Hypertension",
+    "first_seen": "1984",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "1984",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Hypertension (since 1984)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "1984",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Hypertension (since 1984)",
+      "wording": "Hypertension",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "1984",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- HTN (since 1984)",
+      "wording": "HTN",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DM2",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "1991",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "1991",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus (since 1991)",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "1991",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Type II Diabetes Mellitus (since 1991)",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "1991",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- T2DM (since 1991)",
+      "wording": "T2DM",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D02",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D03",
+      "page": 1,
+      "date": "2018-02-13",
+      "document_date": "2018-02-13",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Type II Diabetes Mellitus",
+      "wording": "Type II Diabetes Mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DRETINO",
+    "display": "Diabetic retinopathy",
+    "first_seen": "1994",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "1994",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 1994)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "1994",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Diabetic retinopathy associated with type II diabetes mellitus (since 1994)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "1994",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Diabetic retinopathy associated with type II diabetes mellitus (since 1994)",
+      "wording": "Diabetic retinopathy associated with type II diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n2005",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2005)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2005",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2005)",
+      "wording": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "DNEURO",
+    "display": "Diabetic neuropathy",
+    "first_seen": "2002",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2002",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 2002)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "2002",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Neuropathy due to type 2 diabetes mellitus (since 2002)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2002",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Neuropathy due to type 2 diabetes mellitus (since 2002)",
+      "wording": "Neuropathy due to type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "PREDM",
+    "display": "Prediabetes",
+    "first_seen": "2012",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Prediabetes (since 2012)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Prediabetes (since 2012)",
+      "wording": "Prediabetes",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2012",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Pre-DM (since 2012)",
+      "wording": "Pre-DM",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "CKD1",
+    "display": "Chronic kidney disease stage 1",
+    "first_seen": "2013",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Chronic Kidney Disease Stage I (since 2013)",
+      "wording": "Chronic Kidney Disease Stage I",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Chronic Kidney Disease Stage I (since 2013)",
+      "wording": "Chronic Kidney Disease Stage I",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2013",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- CKD stage 1 (since 2013)",
+      "wording": "CKD stage 1",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "HF",
+    "display": "Heart failure",
+    "first_seen": "2023-04-14",
+    "last_seen": "2023-04-14",
+    "hospitals": [
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D11",
+      "page": 1,
+      "date": "2023-04-14",
+      "document_date": "2023-04-14",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "Diagnosis: Heart failure with fluid overload",
+      "wording": "Heart failure with fluid overload",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "COVID19",
+    "display": "COVID-19",
+    "first_seen": "2025-03-26",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 1,
+      "date": "2025-03-26",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "COVID-19",
+      "wording": "COVID-19",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "family_history": [
+   {
+    "key": "family:mother|type 2 diabetes mellitus",
+    "display": "Diabetes mellitus type 2",
+    "first_seen": "2018-01-09",
+    "last_seen": "2018-01-09",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Mother: type 2 diabetes mellitus.",
+      "wording": "type 2 diabetes mellitus",
+      "verification": "exact"
+     }
+    ]
+   },
+   {
+    "key": "family:father|hypertension",
+    "display": "Hypertension",
+    "first_seen": "2018-01-09",
+    "last_seen": "2018-01-09",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Father: hypertension.",
+      "wording": "hypertension",
+      "verification": "exact"
+     }
+    ]
+   }
+  ],
+  "allergies": [
+   {
+    "key": "ALG_LATEX",
+    "display": "Latex",
+    "first_seen": "2018-01-09",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Latex allergy (non-drug)",
+      "wording": "Latex allergy",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2024-05-22",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Latex allergy (non-drug)",
+      "wording": "Latex allergy",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 2,
+      "date": "2025-03-26",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Latex allergy (non-drug)",
+      "wording": "Latex allergy",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   },
+   {
+    "key": "NKDA",
+    "display": "No known drug allergies",
+    "first_seen": "2018-01-09",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "-„NKDA (no known drug allergies)",
+      "wording": "NKDA",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2024-05-22",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- NKDA (no known drug allergies)",
+      "wording": "NKDA",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 2,
+      "date": "2025-03-26",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- NKDA (no known drug allergies)",
+      "wording": "NKDA",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "negative"
+   },
+   {
+    "key": "ALG_TREE_POLLEN",
+    "display": "Tree pollen",
+    "first_seen": "2018-01-09",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Allergy to tree pollen (non-drug)",
+      "wording": "Allergy to tree pollen",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2024-05-22",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Allergy to tree pollen (non-drug)",
+      "wording": "Allergy to tree pollen",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 2,
+      "date": "2025-03-26",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Allergy to tree pollen (non-drug)",
+      "wording": "Allergy to tree pollen",
+      "verification": "exact"
+     }
+    ],
+    "polarity": "positive"
+   }
+  ],
+  "medications": [
+   {
+    "key": "ATENOLOL",
+    "display": "Atenolol",
+    "first_seen": "2018-01-09",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "- Tab. Atenolol 50 mg 1-0-0",
+      "wording": "Tab. Atenolol 50 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D02",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "2. Tab. Atenolol 50 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Atenolol 50 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D03",
+      "page": 1,
+      "date": "2018-02-13",
+      "document_date": "2018-02-13",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "2. Tab. Atenolol 50.mg - 1-0-0 - 30 days RECEIVED",
+      "wording": "Tab. Atenolol 50.mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2024-05-22",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Tab. Atenolol 50 mg 1-0-0",
+      "wording": "Tab. Atenolol 50 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 2,
+      "date": "2025-03-26",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Tab. Atenolol 50 mg 1-0-0",
+      "wording": "Tab. Atenolol 50 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "beta_blocker"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "INSULIN",
+    "display": "Insulin",
+    "first_seen": "2018-01-09",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D02",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "1. Inj. Inaulin Human reophane 70 units - as directed (units per chart) - 30\ndays",
+      "wording": "Inj. Inaulin Human reophane 70 units",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D03",
+      "page": 1,
+      "date": "2018-02-13",
+      "document_date": "2018-02-13",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "1. Inj. Insulin Human Isophane 70 units - as directed (units per chart) - 30 days",
+      "wording": "Inj. Insulin Human Isophane 70 units",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2024-05-22",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 2,
+      "date": "2025-03-26",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "- Inj. Insulin Human Isophane 70 units as directed (units per chart)",
+      "wording": "Inj. Insulin Human Isophane",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "insulin"
+    ],
+    "statuses": [
+     "current",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "METFORMIN",
+    "display": "Metformin",
+    "first_seen": "2018-01-09",
+    "last_seen": "2025-03-26",
+    "hospitals": [
+     "Banjara Synthetic Hospital",
+     "Deccan Synthetic Medical Centre",
+     "Nallamala Synthetic Family Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D01",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "- Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D02",
+      "page": 1,
+      "date": "2018-01-09",
+      "document_date": "2018-01-09",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "3. Tab. Metformin 500 mg - 1-b-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D03",
+      "page": 1,
+      "date": "2018-02-13",
+      "document_date": "2018-02-13",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "3. Tab. Metformin 500 mg - 1-0-1 after food - 30 days",
+      "wording": "Tab. Metformin 500 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D13",
+      "page": 1,
+      "date": "2024-05-22",
+      "document_date": "2024-05-22",
+      "hospital": "Banjara Synthetic Hospital",
+      "quote": "- Tab. Metformin 500 mg 1-0-1 after food",
+      "wording": "Tab. Metformin 500 mg",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D06",
+      "page": 2,
+      "date": "2025-03-26",
+      "document_date": "2025-03-26",
+      "hospital": "Nallamala Synthetic Family Clinic",
+      "quote": "Stopped: Tab. Metformin 500 mg - discontinued at discharge.",
+      "wording": "Tab. Metformin 500 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "biguanide"
+    ],
+    "statuses": [
+     "current",
+     "discontinued",
+     "prescribed"
+    ]
+   },
+   {
+    "key": "ENALAPRIL",
+    "display": "Enalapril",
+    "first_seen": "2023-02-28",
+    "last_seen": "2023-02-28",
+    "hospitals": [
+     "Godavari Synthetic General Hospital"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D10",
+      "page": 1,
+      "date": "2023-02-28",
+      "document_date": "2023-02-28",
+      "hospital": "Godavari Synthetic General Hospital",
+      "quote": "1. Tab. Enalapril 10 mg - 1-0-1 - 30 days",
+      "wording": "Tab. Enalapril 10 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "ace_inhibitor"
+    ],
+    "statuses": [
+     "prescribed"
+    ]
+   },
+   {
+    "key": "SPIRONOLACTONE",
+    "display": "Spironolactone",
+    "first_seen": "2023-04-14",
+    "last_seen": "2023-04-14",
+    "hospitals": [
+     "Krishna Synthetic Multispeciality Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D11",
+      "page": 1,
+      "date": "2023-04-14",
+      "document_date": "2023-04-14",
+      "hospital": "Krishna Synthetic Multispeciality Clinic",
+      "quote": "1. Tab. Spironolactone 25 mg - 1-0-0 - 30 days",
+      "wording": "Tab. Spironolactone 25 mg",
+      "verification": "exact"
+     }
+    ],
+    "drug_classes": [
+     "potassium_sparing_diuretic"
+    ],
+    "statuses": [
+     "prescribed"
+    ]
+   }
+  ],
+  "labs": [
+   {
+    "key": "POTASSIUM",
+    "display": "Potassium",
+    "first_seen": "2023-05-14",
+    "last_seen": "2023-05-14",
+    "hospitals": [
+     "Golconda Synthetic Diagnostics Laboratory"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D12",
+      "page": 1,
+      "date": "2023-05-14",
+      "document_date": "2023-05-14",
+      "hospital": "Golconda Synthetic Diagnostics Laboratory",
+      "quote": "Serum potassium: 5.9 mmol/L (reference 3.5 - 5.1) H",
+      "wording": "Serum potassium: 5.9 mmol/L",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2023-05-14",
+      "value": "5.9",
+      "unit": "mmol/L",
+      "flag": "H",
+      "doc_id": "CLX-P12-D12"
+     }
+    ]
+   },
+   {
+    "key": "GLUCOSE",
+    "display": "Glucose",
+    "first_seen": "2024-06-05",
+    "last_seen": "2024-06-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D04",
+      "page": 1,
+      "date": "2024-06-05",
+      "document_date": "2024-06-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "| Glucose (fasting) | 4.4 | mmol/L | 3.9 - 5.6 |  |",
+      "wording": "Glucose (fasting) | 4.4",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-05",
+      "value": "4.4",
+      "unit": "mmol/L",
+      "flag": null,
+      "doc_id": "CLX-P12-D04"
+     }
+    ]
+   },
+   {
+    "key": "HDL",
+    "display": "HDL cholesterol",
+    "first_seen": "2024-06-05",
+    "last_seen": "2024-06-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D04",
+      "page": 1,
+      "date": "2024-06-05",
+      "document_date": "2024-06-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "| HDL cholesterol | 68.6 | mg/dL | > 40 |  |",
+      "wording": "HDL cholesterol | 68.6",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-05",
+      "value": "68.6",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P12-D04"
+     }
+    ]
+   },
+   {
+    "key": "HBA1C",
+    "display": "HbA1c",
+    "first_seen": "2024-06-05",
+    "last_seen": "2024-06-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D04",
+      "page": 1,
+      "date": "2024-06-05",
+      "document_date": "2024-06-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "| HbA1c | 2.9 |  | 4.0 - 5.6 | L |",
+      "wording": "HbA1c | 2.9",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-05",
+      "value": "2.9",
+      "unit": null,
+      "flag": "L",
+      "doc_id": "CLX-P12-D04"
+     }
+    ]
+   },
+   {
+    "key": "LDL",
+    "display": "LDL cholesterol",
+    "first_seen": "2024-06-05",
+    "last_seen": "2024-06-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D04",
+      "page": 1,
+      "date": "2024-06-05",
+      "document_date": "2024-06-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "| LDL cholesterol | 105.6 | mg/dL | < 100 | H |",
+      "wording": "LDL cholesterol | 105.6",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-05",
+      "value": "105.6",
+      "unit": "mg/dL",
+      "flag": "H",
+      "doc_id": "CLX-P12-D04"
+     }
+    ]
+   },
+   {
+    "key": "CHOL",
+    "display": "Total cholesterol",
+    "first_seen": "2024-06-05",
+    "last_seen": "2024-06-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D04",
+      "page": 1,
+      "date": "2024-06-05",
+      "document_date": "2024-06-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "| Total cholesterol | 195.4 | mg/dL | < 200 |  |",
+      "wording": "Total cholesterol | 195.4",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-05",
+      "value": "195.4",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P12-D04"
+     }
+    ]
+   },
+   {
+    "key": "TG",
+    "display": "Triglycerides",
+    "first_seen": "2024-06-05",
+    "last_seen": "2024-06-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D04",
+      "page": 1,
+      "date": "2024-06-05",
+      "document_date": "2024-06-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "| Triglycerides | 106.1 | mg/dL | < 150 |  |",
+      "wording": "Triglycerides | 106.1",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-05",
+      "value": "106.1",
+      "unit": "mg/dL",
+      "flag": null,
+      "doc_id": "CLX-P12-D04"
+     }
+    ]
+   },
+   {
+    "key": "EGFR",
+    "display": "eGFR",
+    "first_seen": "2024-06-05",
+    "last_seen": "2024-06-05",
+    "hospitals": [
+     "Deccan Synthetic Medical Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D04",
+      "page": 1,
+      "date": "2024-06-05",
+      "document_date": "2024-06-05",
+      "hospital": "Deccan Synthetic Medical Centre",
+      "quote": "| eGFR | 43.9 | mL/min/1.73m2 | > 60 | L |",
+      "wording": "eGFR | 43.9",
+      "verification": "exact"
+     }
+    ],
+    "series": [
+     {
+      "date": "2024-06-05",
+      "value": "43.9",
+      "unit": "mL/min/1.73m2",
+      "flag": "L",
+      "doc_id": "CLX-P12-D04"
+     }
+    ]
+   }
+  ],
+  "imaging": [
+   {
+    "key": "CLX-P12-D08",
+    "display": "MRI Brain",
+    "first_seen": "2022-08-23",
+    "last_seen": "2022-08-23",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D08",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Examination: MRI - Brain",
+      "wording": "MRI - Brain",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D08",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm.",
+      "wording": "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D08",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No diffusion restriction on DWI.",
+      "wording": "No diffusion restriction on DWI",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D08",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Midline structures are not displaced.",
+      "wording": "Midline structures are not displaced",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D08",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Ventricles are symmetrical and normal in size.",
+      "wording": "Ventricles are symmetrical and normal in size",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D08",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "Few nonspecific foci of gliosis in the left frontal and parietal white matter.",
+      "wording": "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D08",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "No acute infarct.",
+      "wording": "No acute infarct",
+      "verification": "exact"
+     }
+    ],
+    "date": "2022-08-23",
+    "findings": [
+     "Single foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm",
+     "No diffusion restriction on DWI",
+     "Midline structures are not displaced",
+     "Ventricles are symmetrical and normal in size",
+     "Few nonspecific foci of gliosis in the left frontal and parietal white matter",
+     "No acute infarct"
+    ]
+   },
+   {
+    "key": "CLX-P12-D09",
+    "display": "MRI Brain",
+    "first_seen": "2022-08-23",
+    "last_seen": "2022-08-23",
+    "hospitals": [
+     "Musi Synthetic Heart & Diabetes Clinic"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D09",
+      "page": 1,
+      "date": "2022-08-23",
+      "document_date": "2022-08-23",
+      "hospital": "Musi Synthetic Heart & Diabetes Clinic",
+      "quote": "MRI BRAIN COR T2 23-AUG-2022",
+      "wording": "MRI BRAIN COR T2 23-AUG-2022",
+      "verification": "exact"
+     }
+    ],
+    "date": "2022-08-23",
+    "findings": []
+   },
+   {
+    "key": "CLX-P12-D07",
+    "display": "X-RAY Chest",
+    "first_seen": "2025-05-06",
+    "last_seen": "2025-05-06",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D07",
+      "page": 1,
+      "date": "2025-05-06",
+      "document_date": "2025-05-06",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Examination: Digital Radiography - Chest",
+      "wording": "Digital Radiography - Chest",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D07",
+      "page": 1,
+      "date": "2025-05-06",
+      "document_date": "2025-05-06",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Lung fields are clear.",
+      "wording": "Lung fields are clear",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D07",
+      "page": 1,
+      "date": "2025-05-06",
+      "document_date": "2025-05-06",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No consolidation or effusion.",
+      "wording": "No consolidation or effusion",
+      "verification": "exact"
+     },
+     {
+      "doc_id": "CLX-P12-D07",
+      "page": 1,
+      "date": "2025-05-06",
+      "document_date": "2025-05-06",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "No radiological evidence of pneumonia.",
+      "wording": "No radiological evidence of pneumonia",
+      "verification": "exact"
+     }
+    ],
+    "date": "2025-05-06",
+    "findings": [
+     "Lung fields are clear",
+     "No consolidation or effusion",
+     "No radiological evidence of pneumonia"
+    ]
+   }
+  ],
+  "ruled_out_or_indications": [
+   {
+    "key": "pneumonia",
+    "display": "Pneumonia",
+    "first_seen": "2025-05-06",
+    "last_seen": "2025-05-06",
+    "hospitals": [
+     "Hussain Sagar Synthetic Imaging Centre"
+    ],
+    "sources": [
+     {
+      "doc_id": "CLX-P12-D07",
+      "page": 1,
+      "date": "2025-05-06",
+      "document_date": "2025-05-06",
+      "hospital": "Hussain Sagar Synthetic Imaging Centre",
+      "quote": "Rule out pneumonia.",
+      "wording": "pneumonia",
+      "verification": "exact"
+     }
+    ]
+   }
+  ]
+ },
+ "alerts": [
+  {
+   "type": "drug_interaction",
+   "severity": "critical",
+   "title": "Possible interaction: Enalapril + Spironolactone",
+   "detail": "ACE inhibitor with potassium-sparing diuretic: hyperkalaemia risk. Prescribed at 2 different places. A high potassium result is on record.",
+   "sources": [
+    {
+     "doc_id": "CLX-P12-D10",
+     "page": 1,
+     "date": "2023-02-28",
+     "document_date": "2023-02-28",
+     "hospital": "Godavari Synthetic General Hospital",
+     "quote": "1. Tab. Enalapril 10 mg - 1-0-1 - 30 days",
+     "wording": "Tab. Enalapril 10 mg",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P12-D11",
+     "page": 1,
+     "date": "2023-04-14",
+     "document_date": "2023-04-14",
+     "hospital": "Krishna Synthetic Multispeciality Clinic",
+     "quote": "1. Tab. Spironolactone 25 mg - 1-0-0 - 30 days",
+     "wording": "Tab. Spironolactone 25 mg",
+     "verification": "exact"
+    },
+    {
+     "doc_id": "CLX-P12-D12",
+     "page": 1,
+     "date": "2023-05-14",
+     "document_date": "2023-05-14",
+     "hospital": "Golconda Synthetic Diagnostics Laboratory",
+     "quote": "Serum potassium: 5.9 mmol/L (reference 3.5 - 5.1) H",
+     "wording": "Serum potassium: 5.9 mmol/L",
+     "verification": "exact"
+    }
+   ],
+   "sensitive": null
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P12-D02",
+     "page": 1,
+     "date": "2018-01-09",
+     "document_date": null,
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "2018-01-09",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.906,
+    "min_chars": 554
+   }
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P12-D03",
+     "page": 1,
+     "date": "2018-02-13",
+     "document_date": null,
+     "hospital": "Deccan Synthetic Medical Centre",
+     "quote": "2018-02-13",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.866,
+    "min_chars": 555
+   }
+  },
+  {
+   "type": "low_quality_document",
+   "severity": "info",
+   "title": "Low-quality scan: facts may be missing",
+   "detail": "Read the original document; automated text extraction was unreliable.",
+   "sources": [
+    {
+     "doc_id": "CLX-P12-D05",
+     "page": 1,
+     "date": "2025-03-25",
+     "document_date": null,
+     "hospital": "Golconda Synthetic Diagnostics Laboratory",
+     "quote": "25-Mar-2025",
+     "wording": "",
+     "verification": "header"
+    }
+   ],
+   "ocr": {
+    "mean_confidence": 0.813,
+    "min_chars": 1197
+   }
+  }
+ ],
+ "unmapped": []
+}

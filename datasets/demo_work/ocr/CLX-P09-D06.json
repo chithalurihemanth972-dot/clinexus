@@ -1,0 +1,27 @@
+{
+ "doc_id": "CLX-P09-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Nallamala Synthetic Family Clinic\n\nUppal, Hyderabad, Telangana\n\nDISCHARGE SUMMARY\n\nPatient: Rajesh Kumar Age/Sex: 63 / M Date of birth: 11/10/59 Hospital No: NS-423601 Date: 16/10/22 Consultant: Dr. N. Deepthi\n\nDate of admission: 16/10/22 Date of discharge: 16/10/22\n\nDiagnosis at discharge:\n\n- Stroke\n\nPast medical history:\n\n- Type II Diabetes Mellitus (since 1993)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 1993) Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1993)\n- Neuropathy due to type 2 diabetes mellitus (since 1999)\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2001)\n- Prediabetes (since 2002) -Hy Hyperlipidaemia (since 2009) Chronic Kidney Disease Stage I (since 2013)\n- No history of asthma or COPD. Course in hospital: Admitted for stroke. Managed with supportive care and monitoring. Condition improved and stable at discharge.",
+   "confidence": {
+    "mean": 0.9906,
+    "min": 0.964,
+    "scored_items": 25
+   }
+  },
+  {
+   "page": 2,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Nallamala Synthetic Family Clinic\n\nUppal, Hyderabad, Telangana\n\n## DISCHARGE SUMMARY (continued)\n\nAllergies:\n\n- NKDA (no known drug allergies) Medications at discharge:\n- Tab. Simvastatin 10 mg 0-0-1\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Metformin 500 mg 1-0-1 after food\n\nFollow-up:\n\nReview in outpatient clinic after 2 weeks with blood reports.",
+   "confidence": {
+    "mean": 0.9922,
+    "min": 0.978,
+    "scored_items": 13
+   }
+  }
+ ]
+}

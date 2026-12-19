@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P02-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Banjara Synthetic Hospital\n\nBanjara Hills, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI LUMBAR SPINE\n\nPatient: Ravi Achari Age/Sex: 46 / M Date of birth: 14-10-1977 Hospital No: BS-142104 Date: 26-06-2024 Consultant: Dr. S. Fathima Examination: MRI - Lumbar Spine Clinical indication: Low back pain radiating to left leg. Comparison: Previous MRI dated 06/09/2021 (outside hospital).\n\nFindings:\n\nL4-L5 disc bulge with mild left neural foraminal narrowing, increased since the previous study. L5-S1 disc desiccation.\n\nImpression:\n\nProgressive L4-L5 disc bulge. No cord compression. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9926,
+    "min": 0.985,
+    "scored_items": 17
+   }
+  }
+ ]
+}

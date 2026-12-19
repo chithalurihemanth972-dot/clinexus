@@ -1,0 +1,27 @@
+{
+ "doc_id": "CLX-P02-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "### DISCHARGE SUMMARY\n\nPatient: Ravi Achari Age/Sex: 47 / M Date of birth: 14.10.1977 Hospital No: MS-597469\n\nDate: 30.06.2025 Consultant: Dr. R. Chandrasekhar Date of admission: 30.06.2025 Date of discharge: 30.06.2025\n\nDiagnosis at discharge: Emergency room admission Past medical history: Hypertension (since 1995)\n\n-H\n\nPrediabetes (since 2021)\n\n-P\n\nNo history of asthma or COPD. Course in hospital:\n\nAdmitted for emergency room admission. Managed with supportive care and monitoring. Condition improved and stable at discharge.",
+   "confidence": {
+    "mean": 0.9938,
+    "min": 0.975,
+    "scored_items": 20
+   }
+  },
+  {
+   "page": 2,
+   "method": "ocr",
+   "status": "completed",
+   "content": "### DISCHARGE SUMMARY (continued)\n\nAllergies:\n\n- Penicillin V - reaction not recorded\n- Eggs (edible) (non-drug) Medications at discharge:\n- None\n\nStopped: Tab. Hydrochlorothiazide 25 mg - discontinued at discharge. Follow-up: Review in outpatient clinic after 2 weeks with blood reports.",
+   "confidence": {
+    "mean": 0.9843,
+    "min": 0.872,
+    "scored_items": 14
+   }
+  }
+ ]
+}

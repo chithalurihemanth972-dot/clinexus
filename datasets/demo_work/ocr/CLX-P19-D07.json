@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P19-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Sravani Reddy Age/Sex: 50 / F Date of birth: 01/04/1971 Hospital No: HS-114722 Date: 10/11/2021 Consultant: Dr. S. Fathima Examination: MRI - Brain Clinical indication: Tinnitus and headache. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size.\n\nImpression:\n\nFew nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9913,
+    "min": 0.968,
+    "scored_items": 18
+   }
+  }
+ ]
+}

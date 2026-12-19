@@ -1,0 +1,37 @@
+{
+ "sheet_hash": "65133474288b9fb3",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 67-year-old woman has 9 documents from 4 hospitals/centres, covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Conditions include hypertension since 1976, diabetes mellitus type 2 since 1995, diabetic neuropathy since 2002, diabetic retinopathy since 2004, coronary artery disease since 2013, and chronic kidney disease stage 1 since 2018.",
+   "cites": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "text": "No allergy is documented in these records, and records show no high-priority alerts.",
+   "cites": [
+    "A1"
+   ]
+  },
+  {
+   "text": "Notable test values include glucose at 124.7 mg/dL in Jul 2024 and LDL cholesterol at 146.3 mg/dL in Jul 2024.",
+   "cites": [
+    "L1",
+    "L2"
+   ]
+  }
+ ]
+}

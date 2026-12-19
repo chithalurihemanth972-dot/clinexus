@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P16-D05",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Golconda Synthetic Diagnostics Laboratory\n\nMadhapur, Hyderabad, Telangana\n\n## LABORATORY REPORT\n\nPatient: Ravi Verma Age/Sex: 64 / M Date of birth: 26-Oct-1960 Hospital No: GS-166624 Date: 06-May-2025 Consultant: Dr. N. Deepthi\n\n### Sample collected: 06-May-2025 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| HbA1c | 3.9 |  | 4.0 - 5.6 | L |\n| Glucose (fasting) | 118.9 | mg/dL | 70 - 100 | H |\n| Total cholesterol | 210.5 | mg/dL | < 200 | H |\n| LDL cholesterol | 121.6 | mg/dL | < 100 | H |\n| HDL cholesterol | 57.6 | mg/dL | > 40 |  |\n| Triglycerides | 156.4 | mg/dL | < 150 | H |\n| eGFR | 36.0 | mL/min/1.73m2 | > 60 |  |\n\nVerified by: Lab-in-charge (synthetic)",
+   "confidence": {
+    "mean": 0.9823,
+    "min": 0.893,
+    "scored_items": 47
+   }
+  }
+ ]
+}

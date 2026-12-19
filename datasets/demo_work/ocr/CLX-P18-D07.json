@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P18-D07",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## HUSSAIN SAGAR SYNTHETIC IMAGING CENTRE\n\nBEGUMPET, HYDERABAD (A.P./TELANGANA)\n\nc0007 --\n\nRADIOLOGY REPORT - MRI BRAIN\n\nPatient: Madhavi Naidu Age/Sex: 60 / F Date of birth: 24/08/1958 Hospital No: HS-760640 Date: 11/07/2019 Consultant: Dr. M. Harsha Vardhan\n\nExamination: MRI - Brain\n\nClinical' indication: Headache and dizziness. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x\n\n0.45 cm.\n\nNo diffusion restriction on DWI.\n\nMidline structures are not displaced. Ventricles afe aymmetrical and normal in\n\nsize.\n\n# MEDICAL REC\n\nImpression: EOORDS\n\nFew nonspecific foci of gliosis in the left frontal and parletaf mater. No acute infarct.\n\nReported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9311,
+    "min": 0.292,
+    "scored_items": 26
+   }
+  }
+ ]
+}

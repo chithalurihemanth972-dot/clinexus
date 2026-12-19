@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P09-D01",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient repord\n\nBANJARA SYNTHETIC HOSPITAL.\n\nBANJARA HILLS, HYDERABAD (A.P./TELANGANA)\n\n## OUTPATIENT CONSULTATION Patient: Rajesh Kumar Age/Sex: 58 / M Date of birth: 11-10-1959 Hospital No: BS-802427\n\nDate: 21-01-2018 Consultant: Dr. V. Sowmya Reason for visit: Routine review and medication check. Past medical history:\n\n- T2DM (since 1993)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 1993)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since\n\n1993\n\n- Neuropathy due to type 2 diabetes mellitus (since 1999) Macular edema and retinopathy due to type 2 diabetes mellitus.(since 2001) -.Pre-DM (since 2002) Dyslipidaemia (since 2009) CKD stage 1 (since 2013) No history of asthma or COPD.\n\n# DUPLICATE COPY\n\nFamily history:\n\n- Mother: type 2 diabetes mellitus. Father: hypertension. Allergies:\n\nNKDA (no known drug allergies) Current medications:\n\nTab.Simvastatin 10 mg Q-0-1\n\n- Inj. Insulin Human Isophane 70 units as directed (units per chart) Tab. Metformin 500 mg 1-0-1 after food\n\nPlan:\n\nContinue current treatmept. Review with reports in 3 months.",
+   "confidence": {
+    "mean": 0.984,
+    "min": 0.939,
+    "scored_items": 32
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P04-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "Imente Doc prmaa an ne a ndter part\n\nMUSI SYNTRETIC HRART & DIABETES CLINIĆ\n\nDELEORNRGAR, NEDRRD '1N.9./7ELANA\n\nPRESCRIPTION\n\nPatiqnt: Anil Haddy Ape/Sem: 50 / W. „Datg of birth: 23.04,1948 Rospiial No: MS-517170 Date: 19.12.2018 Consultant: Dr. p. Lavanya\n\nTab. Sievastatin 20 mq'- 0-0-1 - 30 days\n\n2. Tab. Lisinapri1,10 mq - 1-6.0 - 30 days\n3. Tab. Amlodipine 5 mq - 1-0-0 - 70 days. siankture:\n\nMRD - CERTIFIED COPY\n\nCLA/PO6.000 | sage 1 11 1| apfets aol derved han Synes (pecte-28)",
+   "confidence": {
+    "mean": 0.7954,
+    "min": 0.462,
+    "scored_items": 13
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P04-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\n\nGOLCONDA SYNTHETIC DIAGNOSTICS LABORATORY\n\nMADHAPUR, HYDERABAD (A.P./TELANGANA)\n\n0G20\n\nLABORATORY REPORT Patient: Anil Reddy Age/Sex: 51 / M Daté of birth: 23-Apr-1968 Hospital No: GS-831089 Date: 25-Dec-2019 Consultant: Dr. A. Mohan Krishna Sample collected: 25-Dec-2019 Report status: Final\n\n| Test | Result | Units | Reference range | Flag |\n|---|---|---|---|---|\n| Total cholesterol | 166.7 | mg/dL | < 200 |  |\n| LDL cholesterol | 64.5 | mg/dL | < 100 |  |\n| HDL cholesterol | 79.1 | mg /dL | >40 |  |\n| Triglycerides | 115:4 | mg/dL | < 150 |  |\n\nVerified by: Lab-in-charge (synthetic)\n\n# MEDICAL RECORDS\n\nLCOpy",
+   "confidence": {
+    "mean": 0.9447,
+    "min": 0.112,
+    "scored_items": 34
+   }
+  }
+ ]
+}

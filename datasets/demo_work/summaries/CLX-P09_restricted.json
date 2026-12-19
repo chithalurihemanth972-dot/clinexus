@@ -1,0 +1,34 @@
+{
+ "sheet_hash": "7f915c1c8f3c4faa",
+ "model": "gemini-3.5-flash-lite",
+ "dropped": [],
+ "sentences": [
+  {
+   "text": "This 65-year-old man has 11 documents from 5 hospitals covering the years 2018 to 2025.",
+   "cites": [
+    "P1"
+   ]
+  },
+  {
+   "text": "Long-term conditions include diabetes mellitus type 2 since 1993, with a stroke in Oct 2022.",
+   "cites": [
+    "C1",
+    "E1"
+   ]
+  },
+  {
+   "text": "Records show no allergy documented, and an alert for same-day imaging records disagree on body part on 2024-02-25.",
+   "cites": [
+    "A1",
+    "X1"
+   ]
+  },
+  {
+   "text": "Notable test changes include eGFR at 53.5 mL/min/1.73m2 to 32.3 mL/min/1.73m2, and HbA1c at 3.0 to 3.0.",
+   "cites": [
+    "L4",
+    "L1"
+   ]
+  }
+ ]
+}

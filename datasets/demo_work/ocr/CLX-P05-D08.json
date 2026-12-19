@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D08",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n# RADIOLOGY REPORT - CT CHEST\n\nPatient: Jyothi Goud Age/Sex: 27 / F Date of birth: 28/10/1994 Hospital No: HS-963798 Date: 10/04/2022 Consultant: Dr. A. Mohan Krishna\n\nExamination: CT - Chest Clinical indication: Follow-up after pneumonia. Comparison: CT chest dated 27/02/2022. Findings:\n\nPreviously seen right lower lobe consolidation has resolved. Impression: Resolved right lower lobe pneumonia. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9913,
+    "min": 0.974,
+    "scored_items": 16
+   }
+  }
+ ]
+}

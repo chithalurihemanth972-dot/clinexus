@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P14-D12",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nGodavari Synthetic General Hospital\nKukatpally, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Kavitha Iyer Age/Sex: 61 / F\nDate of birth: 01/06/1963 Hospital No: GS-631807\nDate: 19/01/2025 Consultant: Dr. K. Srinivasa Rao\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- T2DM (since 1988)\n- Neuropathy due to type 2 diabetes mellitus (since 1994)\n- Pre-DM (since 2000)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 2007)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2011)\n- CKD stage 1 (since 2015)\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2015)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\nCurrent medications:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Metformin 500 mg 1-0-1 after food\nVitals: BP 131/90 mmHg, BMI 27.7 kg/m2\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P14-D12  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

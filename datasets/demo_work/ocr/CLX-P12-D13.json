@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P12-D13",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nBanjara Synthetic Hospital\nBanjara Hills, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Rajesh Varma Age/Sex: 57 / M\nDate of birth: 15-08-1966 Hospital No: BS-736545\nDate: 22-05-2024 Consultant: Dr. M. Harsha Vardhan\nReason for visit:\nReview of chronic conditions.\nPast medical history:\n- HTN (since 1984)\n- T2DM (since 1991)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 1994)\n- Neuropathy due to type 2 diabetes mellitus (since 2002)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2005)\n- Pre-DM (since 2012)\n- CKD stage 1 (since 2013)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\n- Latex allergy (non-drug)\n- Allergy to tree pollen (non-drug)\nCurrent medications:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Atenolol 50 mg 1-0-0\n- Tab. Metformin 500 mg 1-0-1 after food\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P12-D13  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

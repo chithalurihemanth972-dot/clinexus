@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P05-D10",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Hussain Sagar Synthetic Imaging Centre\n\nBegumpet, Hyderabad, Telangana\n\n## RADIOLOGY REPORT - MRI BRAIN\n\nPatient: Jyothi Goud Age/Sex: 29 / F Date of birth: 28/10/1994 Hospital No: HS-963798 Date: 19/10/2024 Consultant: Dr. V. Sowmya Examination: MRI - Brain Clinical indication: Tinnitus and headache. Comparison: No prior imaging available for comparison.\n\nFindings:\n\nSingle foci of gliosis in the left frontal and left parietal white matter, 0.65 x 0.45 cm. No diffusion restriction on DWI. Midline structures are not displaced. Ventricles are symmetrical and normal in size. Impression: Few nonspecific foci of gliosis in the left frontal and parietal white matter. No acute infarct. Reported by: Consultant Radiologist (synthetic)",
+   "confidence": {
+    "mean": 0.9923,
+    "min": 0.983,
+    "scored_items": 18
+   }
+  }
+ ]
+}

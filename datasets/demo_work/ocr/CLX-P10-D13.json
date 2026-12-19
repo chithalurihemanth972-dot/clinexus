@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P10-D13",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nKrishna Synthetic Multispeciality Clinic\nAmeerpet, Hyderabad, Telangana\nOUTPATIENT FOLLOW-UP NOTE\nPatient: Srinivas Chowdary Age/Sex: 69 / M\nDate of birth: 20 Sep 1955 Hospital No: KS-440110\nDate: 21 Mar 2025 Consultant: Dr. A. Mohan Krishna\nReason for visit:\nFamilial Alzheimer's disease of early onset.\nPast medical history:\n- Type 2 diabetes mellitus (since 1977)\n- Diabetic retinopathy associated with type II diabetes mellitus (since 1981)\n- Neuropathy due to type 2 diabetes mellitus (since 1981)\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 1985)\n- Prediabetes (since 1986)\n- Proliferative diabetic retinopathy due to type II diabetes mellitus (since 1987)\n- Macular edema and retinopathy due to type 2 diabetes mellitus (since 2015)\n- Chronic kidney disease stage 1 (since 2024)\n- No history of asthma or COPD.\nAllergies:\n- NKDA (no known drug allergies)\nCurrent medications:\n- Inj. Insulin Human Isophane 70 units as directed (units per chart)\n- Tab. Metformin 500 mg 1-0-1 after food\nPlan:\nContinue current treatment. Review with reports in 3 months.\nCLX-P10-D13  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}

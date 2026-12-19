@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P18-D02",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Musi Synthetic Heart & Diabetes Clinic\n\nDilsukhnagar, Hyderabad, Telangana PRESCRIPTION\n\nPatient: Madhavi Naidu Age/Sex: 59 / F\n\nDate of birth: 24.08.1958 Hospital No: MS-913179 Date: 01.04.2018 Consultant: Dr. K. Srinivasa Rao\n\nRx\n\n1. Tab. Amlodipine 5 mg - 1-0-0 - 30 days\n2. Tab. Simvastatin 20 mg - 0-0-1 - 30 days\n\nSignature:",
+   "confidence": {
+    "mean": 0.9878,
+    "min": 0.98,
+    "scored_items": 12
+   }
+  }
+ ]
+}

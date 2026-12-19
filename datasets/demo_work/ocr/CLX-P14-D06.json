@@ -1,0 +1,27 @@
+{
+ "doc_id": "CLX-P14-D06",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Nallamala Synthetic Family Clinic\n\nUppal, Hyderabad, Telangana\n\nDISCHARGE SUMMARY Patient: Kavitha Iyer Age/Sex: 61 / F\n\nDate of birth: 01/06/63 Hospital No: NS-906751 Date: 24/03/25 Consultant: Dr. P. Lavanya Date of admission: 07/03/25 Date of discharge: 24/03/25\n\nDiagnosis at discharge:\n\nCOVID-19\n\nPast medical history:\n\n- Type II Diabetes Mellitus (since 1988)\n- Neuropathy due to type 2 diabetes mellitus (since 1994)\n- Prediabetes (since 2000) -Diabetic retinopathy associated with type II diabetes mellitus (since 2007)\n\n-Dot\n\n- Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (since 2011) Chronic Kidney Disease Stage I (since 2015)\n\nChr\n\n-Macular edema and retinopathy due to type 2 diabetes mellitus (since 2015)\n\n- No history of asthma or COPD. Course in hospital: Admitted for covid-19. Managed with supportive care and monitoring. Condition improved and stable at discharge.",
+   "confidence": {
+    "mean": 0.9622,
+    "min": 0.402,
+    "scored_items": 25
+   }
+  },
+  {
+   "page": 2,
+   "method": "ocr",
+   "status": "completed",
+   "content": "# Nallamala Synthetic Family Clinic\n\nUppal, Hyderabad, Telangana\n\n## DISCHARGE SUMMARY (continued)\n\nAllergies:\n\n- NKDA (no known drug allergies) Medications at discharge:\n\nInj. Insulin Human Isophane 70 units as directed (units per chart) Stopped: Tab. Metformin 500 mg - discontinued at discharge.\n\nFollow-up:\n\nReview in outpatient clinic after 2 weeks with blood reports.",
+   "confidence": {
+    "mean": 0.9927,
+    "min": 0.986,
+    "scored_items": 12
+   }
+  }
+ ]
+}

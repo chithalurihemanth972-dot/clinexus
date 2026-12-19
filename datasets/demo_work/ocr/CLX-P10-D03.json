@@ -1,0 +1,16 @@
+{
+ "doc_id": "CLX-P10-D03",
+ "pages": [
+  {
+   "page": 1,
+   "method": "ocr",
+   "status": "completed",
+   "content": "## GODAVARI SYNTHETIC GENERAL HOSPITAL\n\nKUKATPALLY, HYDERABAD (A.P./TELANGANA) PRESCRIPTION Patient: Srinivas Chowdary Age/Sex: 62 / M Date of birth: 20/09/1955 Hospital No: GS-165828 Date: 17/07/2018 Consultant: Dr. R. Chandrasekhar\n\nDiagnosis: T2DM\n\nRx\n\n1. Tab. Metformin 500 mg - 1-0-1 after food - 30 days\n\nSignature:\n\n# DUPLICATE COPY",
+   "confidence": {
+    "mean": 0.9839,
+    "min": 0.962,
+    "scored_items": 13
+   }
+  }
+ ]
+}

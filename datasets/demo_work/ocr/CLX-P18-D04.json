@@ -1,0 +1,12 @@
+{
+ "doc_id": "CLX-P18-D04",
+ "pages": [
+  {
+   "page": 1,
+   "method": "digital_pdf",
+   "status": "completed",
+   "content": "SYNTHETIC DOCUMENT - generated test data, not a real patient record\nGolconda Synthetic Diagnostics Laboratory\nMadhapur, Hyderabad, Telangana\nLABORATORY REPORT\nPatient: Madhavi Naidu Age/Sex: 65 / F\nDate of birth: 24-Aug-1958 Hospital No: GS-609256\nDate: 01-Jul-2024 Consultant: Dr. N. Deepthi\nSample collected: 01-Jul-2024 Report status: Final\nTest\nResult\nUnits\nReference range\nFlag\nHbA1c\n4.0\n%\n4.0 - 5.6\nGlucose (fasting)\n124.7\nmg/dL\n70 - 100\nH\nTotal cholesterol\n228.8\nmg/dL\n< 200\nH\nLDL cholesterol\n146.3\nmg/dL\n< 100\nH\nHDL cholesterol\n45.2\nmg/dL\n> 40\nTriglycerides\n186.8\nmg/dL\n< 150\nH\neGFR\n82.8\nmL/min/1.73m2\n> 60\nVerified by: Lab-in-charge (synthetic)\nCLX-P18-D04  |  page 1 of 1  |  synthetic data derived from Synthea (Apache-2.0)\n",
+   "confidence": null
+  }
+ ]
+}
